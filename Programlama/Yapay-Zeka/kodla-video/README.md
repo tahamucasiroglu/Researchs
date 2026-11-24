@@ -27,6 +27,7 @@ HTML anlatım: [index.html](index.html) (yerelde tarayıcıda açılır)
 - [Görüntü Netleştirme](../goruntu-netlestirme/) — yerel görsel büyütme/yüz düzeltme modelleri; videodaki kareler için de kullanılabilir.
 - [Yerel Çok Dilli TTS](../yerel-tts/) — yerel TTS modellerinin daha yeni (Kasım 2026) ve ayrıntılı araştırması; bu sayfadaki yerel TTS bölümüyle (Ekim 2026) çelişen yerde o araştırmaya bakılır.
 - [JavaScript / TypeScript](../../JavaScript-TypeScript/) — Remotion bir React çatısıdır; React temeli için.
+- [Repolar / Video Üretimi](../../../Repolar/Video-Uretimi/) — Remotion Agent Skills (harita becerisi dahil), raea, ReelMimic gibi kodla video araçlarının tek tek kayıtları.
 
 ## Kaynakça
 

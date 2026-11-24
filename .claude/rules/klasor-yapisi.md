@@ -22,6 +22,9 @@
 │  ├─ Sosyal-Medya/  Mesajlasma/  Canli-Yayin-ve-Video/  Gelistirici-Platformlari/  Haber/
 │  ├─ Kripto-Borsalari/  Finans-ve-Ekonomi/  Hava-Durumu/  Turkiye-Kamu-ve-Acik-Veri/  API-Kaynaklari/
 │  └─ Reklam/  Arama-Motorlari/
+├─ Repolar/             Depo/araç kataloğu, kategori başına klasör, araç başına tek .md (şablon: _sablonlar/repo-kaydi.md)
+│  ├─ Video-Uretimi/  Klip-Uretimi/  Altyazi/  Indirme-Yoneticileri/  Arayuz-Tasarim-Sistemleri/
+│  └─ Guvenlik/  Not-ve-Bilgi-Yonetimi/  3B-Grafik/  Harita-Verisi/  Ses-Hizalama/
 └─ Rehberler/
    ├─ Issizlik/           Türkiye'de işsizlik hakları — genel rehber
    ├─ Sirket-Kurma/       Türkiye'de şirket kurma — genel rehber (+ ödeme/e-fatura ek sayfaları)

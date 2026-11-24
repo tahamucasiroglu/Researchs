@@ -6,6 +6,8 @@ Ne zaman ne çalıştığımın kısa kaydı. Tarihler, çalışmanın yapıldı
 
 ## Kasım 2026
 
+- **24.11.2026** — Repolar: klip üretimi, altyazı, canlı akış, kodla video, harita verisi, 3B ve tasarım sistemi kayıtlarına kaynak kod incelemesinden "nasıl çalışıyor" bölümleri eklendi (eskiyen bilgiler düzeltildi); yeni Ses Hizalama kategorisi (audalign, syncstart, audio-offset-finder) ve Streamlink kaydı → [Repolar](Repolar/)
+- **24.11.2026** — Depo: Repolar bölümü açıldı (kategorili depo/araç kataloğu, araç başına tek .md, `_sablonlar/repo-kaydi.md`); Instagram gönderilerinden ve bir depo incelemesinden 18 kayıt eklendi: kodla video, klip üretimi, altyazı, indirme yöneticileri, tasarım sistemi, güvenlik, not yönetimi, 3B, tarihî harita verisi → [Repolar](Repolar/)
 - **17.11.2026** — ANEW (AI-Native Engineering Workspace) skill/komut şablonu incelemesi: ilk kurulum, 12 komut ve 7 betik, sonradan özellik ekleme, kurtarma senaryoları, örnek senaryo (kaynak: repo v1.26.1 ve yazarın YouTube videosu) → [Yapay-Zeka/ai-native-engineering-workspace](Programlama/Yapay-Zeka/ai-native-engineering-workspace/)
 - **07.11.2026** — Yerel çok dilli TTS modelleri araştırması (Türkçe desteği, ses klonlama, ağırlık lisansları ve ticari kullanım, sherpa-onnx / ONNX Runtime / GGUF yolları) → [Yapay-Zeka/yerel-tts](Programlama/Yapay-Zeka/yerel-tts/)
 - **06.11.2026** — Depo: Programlama altında Veritabanı ve SQL alanı açıldı; SQL mülakat rehberi Rehberler altından buraya taşındı → [Programlama/Veritabani-SQL](Programlama/Veritabani-SQL/)

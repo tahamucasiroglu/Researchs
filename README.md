@@ -58,6 +58,23 @@ Proje yazmadan önce bakılacak güncel, Türkçe API başvurusu: erişim seviye
 | [Arama Motorları](API/Arama-Motorlari/) | IndexNow, Google Search Console ve Indexing API, PageSpeed Insights ve CrUX: URL bildirimi, arama performansı ve sayfa hızı. |
 | [API Kaynakları](API/API-Kaynaklari/) | API dizinleri, resmî Postman/OpenAPI koleksiyonları ve uç nokta keşif yöntemleri. |
 
+### [Repolar](Repolar/)
+
+Karşılaşılan açık kaynak depoların ve araçların kategorili, repo repo kataloğu: ne yapar, ne çözer, nasıl kurulur, ne zaman işe yarar, alternatifler, lisans ve ücret.
+
+| Kategori | Açıklama |
+|---|---|
+| [Video Üretimi](Repolar/Video-Uretimi/) | Kodla video ve yapay zekâ ile animasyon / reklam üretimi: Remotion Agent Skills, raea, ReelMimic, Starpop. |
+| [Klip Üretimi](Repolar/Klip-Uretimi/) | Uzun videodan dikey shorts çıkaran araçlar: OpenShorts, SupoClip, Cutawan, Clips Kitty. |
+| [Altyazı](Repolar/Altyazi/) | Altyazı zaman eşitleme: FFsubsync. |
+| [İndirme Yöneticileri](Repolar/Indirme-Yoneticileri/) | Dosya, video, torrent ve canlı akış indiricileri: Mister Download Manager, Ghost Downloader 3, N_m3u8DL-RE, Streamlink. |
+| [Ses Hizalama](Repolar/Ses-Hizalama/) | Birden çok kaydı sesinden eşitleme: audalign, syncstart, audio-offset-finder. |
+| [Arayüz ve Tasarım Sistemleri](Repolar/Arayuz-Tasarim-Sistemleri/) | Hazır arayüz bileşen kütüphaneleri: Astryx. |
+| [Güvenlik](Repolar/Guvenlik/) | Sızma testi ve güvenlik otomasyonu: Pentest Agent Suite. |
+| [Not ve Bilgi Yönetimi](Repolar/Not-ve-Bilgi-Yonetimi/) | Notları bağlantılı bilgi tabanına çeviren araçlar: claude-obsidian. |
+| [3B Grafik](Repolar/3B-Grafik/) | Ajanla sürülen 3B motorlar: Crucible. |
+| [Harita Verisi](Repolar/Harita-Verisi/) | Tarihî sınır veri setleri: Cliopatria, historical-basemaps. |
+
 ### [Rehberler](Rehberler/)
 
 Belirli bir durumla karşılaşıldığında okunacak genel rehberler: Türkiye mevzuatına dayanan hukuki ve mali konular, dijital yayın ve gelir, kariyer ve teknik başvuru konuları. Rakamlar ve kurallar yazıldıkları tarihe dayanır; karar vermeden önce resmi kaynaktan teyit edin. Hukuki, mali veya yatırım danışmanlığı yerine geçmez.
