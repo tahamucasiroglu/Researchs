@@ -64,16 +64,24 @@ Karşılaşılan açık kaynak depoların ve araçların kategorili, repo repo k
 
 | Kategori | Açıklama |
 |---|---|
-| [Video Üretimi](Repolar/Video-Uretimi/) | Kodla video ve yapay zekâ ile animasyon / reklam üretimi: Remotion Agent Skills, raea, ReelMimic, Starpop. |
-| [Klip Üretimi](Repolar/Klip-Uretimi/) | Uzun videodan dikey shorts çıkaran araçlar: OpenShorts, SupoClip, Cutawan, Clips Kitty. |
+| [Video Üretimi](Repolar/Video-Uretimi/) | Kodla video, yapay zekâ ile animasyon / reklam üretimi ve video modelleri: Remotion Agent Skills, raea, ReelMimic, Starpop, rea-video, MiniMax H3, VideoTurko, FreeVideo, Higgsfield. |
+| [Klip Üretimi](Repolar/Klip-Uretimi/) | Uzun videodan dikey shorts çıkaran araçlar: OpenShorts, SupoClip, Cutawan, Clips Kitty, SPclips, Void Studio. |
 | [Altyazı](Repolar/Altyazi/) | Altyazı zaman eşitleme: FFsubsync. |
 | [İndirme Yöneticileri](Repolar/Indirme-Yoneticileri/) | Dosya, video, torrent ve canlı akış indiricileri: Mister Download Manager, Ghost Downloader 3, N_m3u8DL-RE, Streamlink. |
 | [Ses Hizalama](Repolar/Ses-Hizalama/) | Birden çok kaydı sesinden eşitleme: audalign, syncstart, audio-offset-finder. |
 | [Arayüz ve Tasarım Sistemleri](Repolar/Arayuz-Tasarim-Sistemleri/) | Hazır arayüz bileşen kütüphaneleri: Astryx. |
 | [Güvenlik](Repolar/Guvenlik/) | Sızma testi ve güvenlik otomasyonu: Pentest Agent Suite. |
 | [Not ve Bilgi Yönetimi](Repolar/Not-ve-Bilgi-Yonetimi/) | Notları bağlantılı bilgi tabanına çeviren araçlar: claude-obsidian. |
-| [3B Grafik](Repolar/3B-Grafik/) | Ajanla sürülen 3B motorlar: Crucible. |
+| [3B Grafik](Repolar/3B-Grafik/) | Ajanla sürülen 3B motorlar: Crucible, Estella. |
 | [Harita Verisi](Repolar/Harita-Verisi/) | Tarihî sınır veri setleri: Cliopatria, historical-basemaps. |
+| [Yerel Model Çalıştırma](Repolar/Yerel-Model-Calistirma/) | Modelleri kendi bilgisayarında çalıştıran motorlar: stable-diffusion.cpp, freeimage-local, FreeToken, Edge0, colibri. |
+| [Yeşil Ekran ve Maskeleme](Repolar/Yesil-Ekran-ve-Maskeleme/) | Chroma key, bölütleme ve matting: SAM 2, BiRefNet, rembg, RVM, MatAnyone, ffmpeg süzgeçleri, Murdoink, CapCut. |
+| [Sosyal Medya Paylaşımı](Repolar/Paylasim/) | Çok platforma zamanlı paylaşım: Postiz. |
+| [Ajan Araçları](Repolar/Ajan-Araclari/) | Kodlama ajanlarına yeni yetenek kazandıran araçlar: phone-harness. |
+| [Bulut Altyapı](Repolar/Bulut-Altyapi/) | Saatlik GPU kiralama: RunPod. |
+| [Ağ Araçları](Repolar/Ag-Araclari/) | P2P dosya aktarımı ve DPI engeli atlatma: AlterSend, zapret. |
+| [Finans](Repolar/Finans/) | Piyasa takip panelleri: OpenTerminal. |
+| [Sağlık ve Spor](Repolar/Saglik-ve-Spor/) | Antrenman takibi: openGym. |
 
 ### [Rehberler](Rehberler/)
 

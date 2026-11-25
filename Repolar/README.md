@@ -24,16 +24,24 @@ Karşılaşılan açık kaynak depoların ve araçların **kategorili, repo repo
 
 | Kategori | İçerik |
 |---|---|
-| [Video Üretimi](Video-Uretimi/) | Kodla video, yapay zekâ ajanıyla animasyon ve reklam üretimi: Remotion Agent Skills, raea, ReelMimic, Starpop. |
-| [Klip Üretimi](Klip-Uretimi/) | Uzun videodan / yayından dikey shorts çıkaran araçlar: OpenShorts, SupoClip, Cutawan, Clips Kitty. |
+| [Video Üretimi](Video-Uretimi/) | Kodla video, yapay zekâ ajanıyla animasyon ve reklam üretimi, video modelleri: Remotion Agent Skills, raea, ReelMimic, Starpop, rea-video, MiniMax H3, VideoTurko, FreeVideo, Higgsfield. |
+| [Klip Üretimi](Klip-Uretimi/) | Uzun videodan / yayından dikey shorts çıkaran araçlar: OpenShorts, SupoClip, Cutawan, Clips Kitty, SPclips, Void Studio. |
 | [Altyazı](Altyazi/) | Altyazı zamanlama ve eşitleme: FFsubsync. |
 | [İndirme Yöneticileri](Indirme-Yoneticileri/) | Dosya, video, torrent ve canlı akış indiricileri: Mister Download Manager, Ghost Downloader 3, N_m3u8DL-RE, Streamlink. |
 | [Ses Hizalama](Ses-Hizalama/) | Birden çok kaydı sesinden eşitleme: audalign, syncstart, audio-offset-finder. |
 | [Arayüz ve Tasarım Sistemleri](Arayuz-Tasarim-Sistemleri/) | Hazır arayüz bileşen kütüphaneleri: Astryx. |
 | [Güvenlik](Guvenlik/) | Sızma testi ve güvenlik otomasyonu: Pentest Agent Suite. |
 | [Not ve Bilgi Yönetimi](Not-ve-Bilgi-Yonetimi/) | Notları bağlantılı bilgi tabanına çeviren araçlar: claude-obsidian. |
-| [3B Grafik](3B-Grafik/) | 3B motorlar ve sahne üretimi: Crucible. |
+| [3B Grafik](3B-Grafik/) | 3B motorlar ve sahne üretimi: Crucible, Estella. |
 | [Harita Verisi](Harita-Verisi/) | Harita ve tarihî sınır veri setleri: Cliopatria, historical-basemaps. |
+| [Yerel Model Çalıştırma](Yerel-Model-Calistirma/) | Dil, görsel ve video modellerini kendi bilgisayarında çalıştıran motorlar: stable-diffusion.cpp, freeimage-local, FreeToken, Edge0, colibri. |
+| [Yeşil Ekran ve Maskeleme](Yesil-Ekran-ve-Maskeleme/) | Chroma key, bölütleme ve matting: SAM 2, BiRefNet, rembg, RobustVideoMatting, MatAnyone, ffmpeg süzgeçleri, Murdoink, CapCut. |
+| [Sosyal Medya Paylaşımı](Paylasim/) | Çok platforma zamanlı paylaşım: Postiz. |
+| [Ajan Araçları](Ajan-Araclari/) | Kodlama ajanlarına yeni yetenek kazandıran araçlar: phone-harness. |
+| [Bulut Altyapı](Bulut-Altyapi/) | Saatlik GPU kiralama ve kalıcı disk: RunPod. |
+| [Ağ Araçları](Ag-Araclari/) | P2P dosya aktarımı ve DPI engeli atlatma: AlterSend, zapret. |
+| [Finans](Finans/) | Piyasa takip panelleri: OpenTerminal. |
+| [Sağlık ve Spor](Saglik-ve-Spor/) | Antrenman takibi: openGym. |
 
 ## Tüm kayıtlar
 
@@ -61,6 +69,34 @@ Karşılaşılan açık kaynak depoların ve araçların **kategorili, repo repo
 | [Crucible](3B-Grafik/crucible.md) | 3B Grafik | MIT | Ücretsiz | 24.11.2026 |
 | [Cliopatria](Harita-Verisi/cliopatria.md) | Harita Verisi | CC BY 4.0 | Ücretsiz | 24.11.2026 |
 | [historical-basemaps](Harita-Verisi/historical-basemaps.md) | Harita Verisi | GPL-3.0 | Ücretsiz | 24.11.2026 |
+| [rea-video](Video-Uretimi/rea-video.md) | Video Üretimi | Apache-2.0 | Ücretsiz | 25.11.2026 |
+| [MiniMax H3](Video-Uretimi/minimax-h3.md) | Video Üretimi | Bölge kısıtlı topluluk lisansı | Ücretsiz (API ücretli) | 25.11.2026 |
+| [VideoTurko](Video-Uretimi/videoturko.md) | Video Üretimi | MIT (model kısıtlı) | Ücretsiz | 25.11.2026 |
+| [FreeVideo](Video-Uretimi/freevideo.md) | Video Üretimi | Apache-2.0 + GPL/ticari-dışı bileşenler | Ücretsiz | 25.11.2026 |
+| [Higgsfield](Video-Uretimi/higgsfield.md) | Video Üretimi | Kapalı servis | 19 $/ay'dan | 25.11.2026 |
+| [SPclips](Klip-Uretimi/spclips.md) | Klip Üretimi | Kapalı servis | 0–9,99 €/ay | 25.11.2026 |
+| [Void Studio](Klip-Uretimi/void-studio.md) | Klip Üretimi | Kapalı | Ücretsiz katman / 25 $ | 25.11.2026 |
+| [Estella](3B-Grafik/estella.md) | 3B Grafik | Motor Apache-2.0, editör kapalı | Ücretsiz | 25.11.2026 |
+| [stable-diffusion.cpp](Yerel-Model-Calistirma/stable-diffusion-cpp.md) | Yerel Model Çalıştırma | MIT | Ücretsiz | 25.11.2026 |
+| [freeimage-local](Yerel-Model-Calistirma/freeimage-local.md) | Yerel Model Çalıştırma | MIT | Ücretsiz | 25.11.2026 |
+| [FreeToken](Yerel-Model-Calistirma/freetoken.md) | Yerel Model Çalıştırma | Apache-2.0 | Ücretsiz | 25.11.2026 |
+| [Edge0](Yerel-Model-Calistirma/edge0.md) | Yerel Model Çalıştırma | Apache-2.0 (modeller kısıtlı) | Ücretsiz | 25.11.2026 |
+| [colibri](Yerel-Model-Calistirma/colibri.md) | Yerel Model Çalıştırma | Apache-2.0 | Ücretsiz | 25.11.2026 |
+| [SAM 2 / 2.1](Yesil-Ekran-ve-Maskeleme/sam2.md) | Yeşil Ekran ve Maskeleme | Apache-2.0 | Ücretsiz | 25.11.2026 |
+| [BiRefNet](Yesil-Ekran-ve-Maskeleme/birefnet.md) | Yeşil Ekran ve Maskeleme | MIT | Ücretsiz | 25.11.2026 |
+| [rembg](Yesil-Ekran-ve-Maskeleme/rembg.md) | Yeşil Ekran ve Maskeleme | MIT (varsayılan model ticari değil) | Ücretsiz | 25.11.2026 |
+| [RobustVideoMatting](Yesil-Ekran-ve-Maskeleme/robustvideomatting.md) | Yeşil Ekran ve Maskeleme | GPL-3.0 | Ücretsiz | 25.11.2026 |
+| [MatAnyone / MatAnyone 2](Yesil-Ekran-ve-Maskeleme/matanyone.md) | Yeşil Ekran ve Maskeleme | S-Lab (ticari değil) | Ücretsiz | 25.11.2026 |
+| [ffmpeg anahtarlama süzgeçleri](Yesil-Ekran-ve-Maskeleme/ffmpeg-anahtarlama.md) | Yeşil Ekran ve Maskeleme | LGPL (perspective GPL) | Ücretsiz | 25.11.2026 |
+| [Murdoink yeşil ekran dizini](Yesil-Ekran-ve-Maskeleme/murdoink-green.md) | Yeşil Ekran ve Maskeleme | Lisans yok | Ücretsiz / sipariş | 25.11.2026 |
+| [CapCut chroma key](Yesil-Ekran-ve-Maskeleme/capcut-chroma-key.md) | Yeşil Ekran ve Maskeleme | Tescilli | Uygulama içi | 25.11.2026 |
+| [Postiz](Paylasim/postiz.md) | Sosyal Medya Paylaşımı | AGPL-3.0 | Ücretsiz / bulut ücretli | 25.11.2026 |
+| [phone-harness](Ajan-Araclari/phone-harness.md) | Ajan Araçları | MIT | Ücretsiz + ücretli bulut | 25.11.2026 |
+| [RunPod](Bulut-Altyapi/runpod.md) | Bulut Altyapı | Ticari hizmet; SDK MIT | Saatlik | 25.11.2026 |
+| [AlterSend](Ag-Araclari/altersend.md) | Ağ Araçları | Apache-2.0 | Ücretsiz | 25.11.2026 |
+| [zapret](Ag-Araclari/zapret.md) | Ağ Araçları | MIT | Ücretsiz | 25.11.2026 |
+| [OpenTerminal](Finans/openterminal.md) | Finans | MIT | Ücretsiz | 25.11.2026 |
+| [openGym](Saglik-ve-Spor/opengym.md) | Sağlık ve Spor | AGPL-3.0 | Ücretsiz | 25.11.2026 |
 
 ## İlgili bölümler
 

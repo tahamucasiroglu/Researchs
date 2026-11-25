@@ -7,6 +7,7 @@
 | Kayıt | Ne yapar | Lisans | Ücret | Son doğrulama |
 |---|---|---|---|---|
 | [Crucible](crucible.md) | Ajanın sürdüğü web 3B motoru; JSON sahne tarifleri, WebGL2 çizici, ışın izleyici, MCP sunucusu, PNG/MP4 render. 1.0 öncesi. | MIT | Ücretsiz | 24.11.2026 |
+| [Estella](estella.md) | Ajanın 181 araçla görsel editörü sürdüğü 2B/3B oyun motoru; her çağrı tek geri alma adımı. Editör kapalı kaynak. | Motor Apache-2.0, editör kapalı | Ücretsiz | 25.11.2026 |
 
 ## İlgili konular
 

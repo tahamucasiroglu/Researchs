@@ -24,7 +24,8 @@
 │  └─ Reklam/  Arama-Motorlari/
 ├─ Repolar/             Depo/araç kataloğu, kategori başına klasör, araç başına tek .md (şablon: _sablonlar/repo-kaydi.md)
 │  ├─ Video-Uretimi/  Klip-Uretimi/  Altyazi/  Indirme-Yoneticileri/  Arayuz-Tasarim-Sistemleri/
-│  └─ Guvenlik/  Not-ve-Bilgi-Yonetimi/  3B-Grafik/  Harita-Verisi/  Ses-Hizalama/
+│  ├─ Guvenlik/  Not-ve-Bilgi-Yonetimi/  3B-Grafik/  Harita-Verisi/  Ses-Hizalama/
+│  └─ Yerel-Model-Calistirma/  Yesil-Ekran-ve-Maskeleme/  Paylasim/  Ajan-Araclari/  Bulut-Altyapi/  Ag-Araclari/  Finans/  Saglik-ve-Spor/
 └─ Rehberler/
    ├─ Issizlik/           Türkiye'de işsizlik hakları — genel rehber
    ├─ Sirket-Kurma/       Türkiye'de şirket kurma — genel rehber (+ ödeme/e-fatura ek sayfaları)

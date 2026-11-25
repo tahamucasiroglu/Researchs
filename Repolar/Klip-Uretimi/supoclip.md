@@ -9,7 +9,7 @@
 | Lisans | **SupoClip Noncommercial Source License v1.1** (Shiori LLC): bireysel içerik üreticisi kendi (para kazanan) kanalı için kurabilir; şirket, ajans, ekip ve ücretli barındırma yazılı izin ister. Açık kaynak sayılmaz |
 | Ücret | Kendin kurarsan ücretsiz; AssemblyAI ve model kullanımı kendi hesabından. supoclip.com ve iOS uygulaması ayrı abonelik |
 | Yerel mi | Kendi sunucunda (Docker); deşifre varsayılan bulutta (AssemblyAI), Soniox / yerel Whisper / YouTube altyazısı da seçilebilir |
-| Popülerlik | ≈4,1k yıldız (Kasım 2026) |
+| Popülerlik | ≈4,2k yıldız, ≈1,0k çatal (25.11.2026) |
 
 ## Ne yapar
 
@@ -60,7 +60,12 @@ Klip araçları için "adayları yan yana karşılaştırıp yeniden sıralama" 
 
 ## Keşif kaynağı
 
-Instagram karusel gönderisi (@ai.byarsh), 24.11.2026. Gönderide lisans "AGPL-3.0" yazıyor; depo şu an ticari olmayan kaynak lisansında [ÇELİŞKİLİ].
+Instagram karusel gönderisi (@ai.byarsh), 24.11.2026. Gönderide lisans "AGPL-3.0" yazıyor; depo şu an ticari olmayan kaynak lisansında [ÇELİŞKİLİ]. 25.11.2026'da aynı gönderi yeniden görüldü.
+
+**25.11.2026 notları:**
+
+- Lisans dosyasının başlığı "Version 1.1 (November 19, 2026)"; README "önceki sürümler yayımlandıkları lisansla kalır" diyor, yani gönderideki AGPL-3.0 eski bir sürüme ait olabilir (hangi commit'e kadar AGPL olduğu doğrulanmadı). [RESMÎ — LICENSE, README]
+- PR #573 (24.11.2026): ana ekranda "Pebble" adlı sohbet ajanı (Claude Sonnet 5.5; SupoClip'in kendi rotalarını kullanıcı adına çağırır, Free planda kilitli), ilk klip ücretsiz önizlemeli karşılama, paylaşım takvimi ve sürükle-bırak yeniden zamanlama. [RESMÎ — commit akışı]
 
 ## Kaynaklar
 

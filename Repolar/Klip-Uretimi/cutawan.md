@@ -9,7 +9,7 @@
 | Lisans | MIT |
 | Ücret | Ücretsiz; API kullanımı kendi hesabından (README tahmini: video saati başına ≈0,36 $ Whisper deşifresi + birkaç sent model) |
 | Yerel mi | Masaüstü (Windows `.exe`, macOS Apple Silicon, Linux AppImage); deşifre API ya da yerel faster-whisper; an seçimi API ister |
-| Popülerlik | ≈94 yıldız (Kasım 2026) |
+| Popülerlik | ≈97 yıldız, 24 çatal (25.11.2026); son sürüm v0.16.0 (22.11.2026) |
 
 ## Ne yapar
 
@@ -56,7 +56,13 @@ Otomatik shorts düzeni (konuşanı büyüt, birden çok kamera) yapan araçlar 
 
 ## Keşif kaynağı
 
-Instagram karusel gönderisi (@ai.byarsh), 24.11.2026. Gönderide "12 caption styles" yazıyor; toplam 17 (12 karaoke + 5 animasyonlu).
+Instagram karusel gönderisi (@ai.byarsh), 24.11.2026. Gönderide "12 caption styles" yazıyor; toplam 17 (12 karaoke + 5 animasyonlu). 25.11.2026'da aynı gönderi yeniden görüldü.
+
+**25.11.2026 notları:**
+
+- LR-ASD README'sine göre ağırlıklar **AVA-ActiveSpeaker** verisinde eğitilmiş (TalkSet / LRS3 TalkNet'e ait); yukarıdaki "TalkSet (VoxCeleb2 + LRS3)" notu bu kaynakla çelişiyor [ÇELİŞKİLİ]. LR-ASD kodu MIT (Copyright 2025); AVA-ActiveSpeaker veri lisansı doğrulanmadı. [RESMÎ — LR-ASD README, LICENSE]
+- README yüz bulucu olarak yalnız UltraFace'i anıyor; YuNet kod okumasından. [RESMÎ — README]
+- `docs/speaker-diarization.md`: konuşmacı ayrıştırma 3D-Speaker CAM++ (belgeye göre Apache-2.0, sherpa-onnx ONNX; boyut + SHA-256 sabitli); 1,5 sn pencere, 0,75 sn adım, kosinüs uzaklığında kümeleme (kesim 0,6). Modelsiz tepki tespiti: çarpma, alkış, kahkaha, müzik (50 ms karede ses yüksekliği, spektral akı ve düzlük). Belge "gerçek kayıtlarda doğrulanmadı" diyor. [RESMÎ]
 
 ## Kaynaklar
 

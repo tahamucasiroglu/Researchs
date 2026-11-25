@@ -9,7 +9,7 @@
 | Lisans | Uygulama AGPL-3.0-or-later; eklenti SDK'sı ve örnek eklentiler MIT; katalog dosyası CC0-1.0 |
 | Ücret | Ücretsiz; bulut model ve paylaşım servisleri kullanılırsa kendi hesabından |
 | Yerel mi | Yerel · Windows 10/11 · en az RTX 2060 6 GB, 16 GB RAM, ≈20 GB disk (önerilen RTX 3060 12 GB) |
-| Popülerlik | ≈628 yıldız (Kasım 2026; Ekim başında 93) |
+| Popülerlik | ≈658 yıldız, 142 çatal (25.11.2026; Ekim başında 93) |
 
 ## Ne yapar
 
@@ -56,7 +56,12 @@ Yerelde, yayın VOD'undan klip çıkaran araçlar için en yakın açık kaynak 
 
 ## Keşif kaynağı
 
-Instagram karusel gönderisi (@ai.byarsh), 24.11.2026.
+Instagram karusel gönderisi (@ai.byarsh), 24.11.2026; 25.11.2026'da aynı gönderi yeniden görüldü.
+
+**25.11.2026 notları:**
+
+- Son sürüm "2.1: Basketball, and a Marketplace for new pipelines"; yakın commitler: MCP'ye `start_queue` ve `clip_posts` araçları (#288), FFmpeg 9 ile klip üretimi ve "bütün klipler başarısızsa işi başarısız say" (#286). [RESMÎ — commit akışı]
+- NOTICE: ultralytics/YOLOv8 AGPL-3.0, TalkNet-ASD MIT, faster-whisper MIT; basketbol modeli E-BARD (YOLOv8n) CC BY 4.0, ultralytics ile çalıştığı için YOLOv8 ağırlıklarına AGPL koşulları uygulanıyor. Yeşil ekran / chroma key özelliği yok. [RESMÎ — NOTICE, README]
 
 ## Kaynaklar
 

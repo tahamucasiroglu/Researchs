@@ -9,7 +9,7 @@
 | Lisans | Çekirdek MIT; `cloud/` klasörü ayrı "OpenShorts Commercial License" (okunabilir, kendin kullanabilirsin; başkasına ücretli servis olarak sunamazsın) |
 | Ücret | Kendin kurarsan ücretsiz (Gemini / fal / ElevenLabs / Upload-Post kullanımı kendi hesabından). Bulut sürümü 12 $/ay'dan; ücretsiz bulut planında filigran |
 | Yerel mi | Kendi sunucunda (Docker) · 8 GB+ RAM; NVIDIA kart isteğe bağlı |
-| Popülerlik | ≈9,8k yıldız (Kasım 2026; Ekim'de ≈6,3k) |
+| Popülerlik | ≈9,8k yıldız, ≈2,1k çatal (25.11.2026; Ekim'de ≈6,3k) |
 
 ## Ne yapar
 
@@ -65,7 +65,13 @@ Uzun yayın ya da videodan klip çıkaran araçlar için doğrudan rakip ve düz
 
 ## Keşif kaynağı
 
-Instagram karusel gönderisi (@ai.byarsh, "GTA 6 creators, these 4 open-source AI tools…"), 24.11.2026.
+Instagram karusel gönderisi (@ai.byarsh, "GTA 6 creators, these 4 open-source AI tools…"), 24.11.2026; 25.11.2026'da aynı gönderi yeniden görüldü.
+
+**25.11.2026 notları:**
+
+- GitHub depoyu [kamilstanuch/Autocrop-vertical](https://github.com/kamilstanuch/Autocrop-vertical)'ın çatalı olarak gösteriyor; üst depoda lisans dosyası yok (bütün hakları saklı). OpenShorts'ta o koddan ne kaldığı doğrulanmadı; kırpma kodunu kopyalamadan önce dikkat. [RESMÎ — GitHub sayfası]
+- `requirements.txt`'te `ultralytics==8.4.46` (YOLOv8, AGPL-3.0) ve `transnetv2-pytorch==1.0.5` var; README sahne sınırı için yalnız PySceneDetect diyor. [RESMÎ]
+- Son commitler (24.11.2026): isteğe bağlı konuşma dili yoklaması; ekran kartı belleği doluyken deşifrenin hata vermek yerine yer açılmasını beklemesi. Yayımlanmış sürüm yok (749 commit). [RESMÎ — commit akışı]
 
 ## Kaynaklar
 

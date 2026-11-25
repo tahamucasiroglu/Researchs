@@ -10,6 +10,8 @@ Uzun bir videodan (podcast, yayın, VOD, röportaj) kısa dikey klipler (Shorts,
 | [SupoClip](supoclip.md) | Kick/Twitch/YouTube VOD'dan puanlı klip, performans döngüsü; AssemblyAI ile deşifre. | Ticari olmayan kaynak lisansı | Ücretsiz (bireysel) | 24.11.2026 |
 | [Cutawan](cutawan.md) | Docker'sız masaüstü uygulaması; konuşan kişi takibi (YuNet + LR-ASD), 17 altyazı stili. | MIT | Ücretsiz + API kullanımı | 24.11.2026 |
 | [Clips Kitty](clips-kitty.md) | Windows'ta tamamen yerel (Whisper + Ollama) yayın klipçisi; 19 dil, dublaj, MCP, eklentiler. | AGPL-3.0 | Ücretsiz | 24.11.2026 |
+| [SPclips](spclips.md) | Twitch/Kick klibini tarayıcıda kamera + oyun düzeninde dikey videoya çeviren SaaS; karaoke altyazı, sohbet katmanı. | Kapalı | 0 / 4,99 / 9,99 €/ay | 25.11.2026 |
+| [Void Studio](void-studio.md) | Klipleme, kayıt, gürültü temizleme ve kapağı toplayan yerel Windows uygulaması; çok erken sürüm. | Kapalı | Ücretsiz katman / 25 $ ömür boyu | 25.11.2026 |
 
 ## Bu kategoride dikkat edilecekler
 
