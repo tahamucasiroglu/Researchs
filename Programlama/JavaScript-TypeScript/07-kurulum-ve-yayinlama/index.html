@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kurulum, İlk Projeler ve Yayınlama</title>
+<meta name="description" content="React, Next.js ve Expo için kurulum, ilk proje iskeletleri ve yayınlama yolları.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<style>
+  .content .ozet { border-left: 3px solid var(--accent); background: var(--accent-wash); padding: .6rem .9rem; margin: 1rem 0; border-radius: var(--radius); }
+  .content .ozet::before { content: "Özet: "; font-weight: 600; color: var(--accent-ink); }
+  .content .kural { border: 1px solid var(--accent); background: var(--paper-raise); padding: .6rem .9rem; margin: 1rem 0; border-radius: var(--radius); }
+  .content .dikkat { border-left: 3px solid var(--flag); background: var(--flag-wash); padding: .6rem .9rem; margin: 1rem 0; border-radius: var(--radius); }
+  .content .dikkat::before { content: "Dikkat: "; font-weight: 600; color: var(--flag); }
+  .content .tr { color: var(--ink-soft); font-style: italic; }
+  .content .en { font-weight: 600; }
+  .content .dogru { color: var(--accent); font-weight: 600; }
+  .content .yanlis { color: var(--flag); text-decoration: line-through; }
+  .content .iki-sutun { columns: 2; column-gap: 1.4rem; }
+  .content .uc-sutun { columns: 3; column-gap: 1.1rem; }
+  .content .iki-sutun li, .content .uc-sutun li { break-inside: avoid; }
+  .content details.soru { border: 1px dashed var(--rule-strong); padding: .35rem .7rem; margin: .4rem 0; border-radius: var(--radius); }
+  .content details.soru summary { cursor: pointer; font-weight: 600; }
+  .content .cevap { color: var(--accent); }
+  .content .etiket { display: inline-block; font-family: var(--f-mono); font-size: .72rem; padding: 0 .35rem; border: 1px solid var(--rule-strong); border-radius: var(--radius); color: var(--ink-soft); }
+  .content pre { margin: 1rem 0 1.4rem; padding: .9rem 1rem; background: var(--paper-sink); border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: var(--radius); overflow-x: auto; font-size: .82rem; line-height: 1.5; }
+  .content pre code { background: none; border: 0; padding: 0; font-size: inherit; white-space: pre; }
+  .content table.data th { text-transform: none; }
+  @media (max-width: 640px) { .content .iki-sutun, .content .uc-sutun { columns: 1; } }
+  @media print { .content details.soru > * { display: block; } }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <button class="iconbtn" type="button" data-menu-toggle aria-expanded="false" aria-controls="sidebar">İÇİNDEKİLER</button>
+  <span class="topbar__title">Kurulum ve Yayınlama</span>
+</div>
+
+<div class="layout">
+
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="../index.html">
+      <span class="brand__mark">Programlama · JavaScript / TypeScript</span>
+      <span class="brand__name">JavaScript ve TypeScript Anahtar Listesi</span>
+      <span class="brand__sub">JS → TS → React → Araçlar</span>
+    </a>
+
+    <nav aria-label="Bölümler">
+      <div class="nav-group">
+        <div class="nav-group__title">Başlangıç</div>
+        <ul class="nav-list">
+          <li><a class="nav-item" href="../index.html"><span class="nav-num">00</span><span>Genel Bakış</span></a></li>
+        </ul>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-group__title">Dil</div>
+        <ul class="nav-list">
+          <li><a class="nav-item" href="../01-javascript/index.html"><span class="nav-num">01</span><span>JavaScript</span></a></li>
+          <li><a class="nav-item" href="../02-typescript/index.html"><span class="nav-num">02</span><span>TypeScript</span></a></li>
+        </ul>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-group__title">Kütüphane ve araçlar</div>
+        <ul class="nav-list">
+          <li><a class="nav-item" href="../03-react/index.html"><span class="nav-num">03</span><span>React</span></a></li>
+          <li><a class="nav-item" href="../04-ekosistem-ve-araclar/index.html"><span class="nav-num">04</span><span>Ekosistem ve Araçlar</span></a></li>
+          <li><a class="nav-item" href="../05-react-next-yol-haritasi/index.html"><span class="nav-num">05</span><span>React · Next.js Yol Haritası</span></a></li>
+          <li><a class="nav-item" href="../06-turkce-egitimler/index.html"><span class="nav-num">06</span><span>Türkçe Eğitimler</span></a></li>
+          <li><a class="nav-item" href="index.html"><span class="nav-num">07</span><span>Kurulum ve Yayınlama</span></a></li>
+        </ul>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-group__title">Kütüphaneler</div>
+        <ul class="nav-list">
+          <li><a class="nav-item" href="../kutuphaneler/index.html"><span class="nav-num">08</span><span>Kütüphaneler</span></a></li>
+          <li><a class="nav-item" href="../kutuphaneler/image-to-pixel/index.html"><span class="nav-num">·</span><span>Image-to-Pixel</span></a></li>
+          <li><a class="nav-item" href="../kutuphaneler/react-next-kutuphane-secimi/index.html"><span class="nav-num">·</span><span>React / Next Kütüphane Seçimi</span></a></li>
+        </ul>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-group__title">Diğer dosyalar</div>
+        <ul class="nav-list">
+          <li><a class="nav-item" href="../../index.html"><span class="nav-num">&larr;</span><span>Programlama (ana sayfa)</span></a></li>
+          <li><a class="nav-item" href="../../HTML-CSS/index.html"><span class="nav-num">&larr;</span><span>HTML ve CSS</span></a></li>
+          <li><a class="nav-item" href="../../CSharp-DotNet/index.html"><span class="nav-num">&larr;</span><span>.NET</span></a></li>
+          <li><a class="nav-item" href="../../Java/index.html"><span class="nav-num">&larr;</span><span>Java</span></a></li>
+          <li><a class="nav-item" href="../../Python/index.html"><span class="nav-num">&larr;</span><span>Python</span></a></li>
+          <li><a class="nav-item" href="../../Go/index.html"><span class="nav-num">&larr;</span><span>Go</span></a></li>
+          <li><a class="nav-item" href="../../Rust/index.html"><span class="nav-num">&larr;</span><span>Rust</span></a></li>
+          <li><a class="nav-item" href="../../Blockchain/index.html"><span class="nav-num">&larr;</span><span>Blockchain</span></a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="sidebar__foot">
+Sıralı bir yol haritası: React'a doğrudan atlamak yerine altındaki dili kurar. Anlatım yok, araştırma başlığı var. Ön koşul: HTML ve CSS bölümü.
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="wrap">
+
+      <header class="page-head">
+        <div class="eyebrow">Bölüm 07 · Uygulama</div>
+        <h1 class="page-title">Kurulum, ilk projeler ve <em>yayınlama</em></h1>
+        <p class="lede">Windows'ta geliştirme ortamı kontrolü, VS Code eklentileri, Vite / Next.js / Expo ilk iskeletleri, sık komutlar, sunucuya yayın (standalone + PM2 + Nginx, Docker, IIS, Vite SPA, EAS Build) ve sorun giderme.</p>
+        <div class="head-meta">Araştırma tarihi 26 Kasım 2026 &middot; Sürüm numaraları hızla eskir</div>
+      </header>
+
+      <div class="content">
+
+<h2 id="01-ortam-durumu"><span class="h-num">§ 1</span>Ortam kontrolü ve gerekenler (26 Kas 2026)</h2>
+<p class="ozet">React, Next.js ve Expo (web/Expo Go) için <b>Node.js LTS + npm + Git + VS Code</b> yeterlidir: Node 26.13.0 (LTS "Lithium") üç aracın da istediği sürüm aralığında. Ek paket yöneticisine (pnpm/bun/yarn) gerek yok, npm yeterli. Bunların dışındakiler yalnız ileride lazım olur: <b>Node güvenlik yaması (26.13.1)</b>, <b>Docker</b> (+WSL), Android'de yerel derleme için <b>Android Studio + SDK</b> ve JS/React VS Code eklentileri. Aşağıdaki liste öneridir.</p>
+
+<h3>Kontrol listesi (hangi komutla bakılır)</h3>
+<div class="tablewrap"><table class="data">
+<tr><th>Araç</th><th>Komut</th><th>Ne görülmeli</th><th>Gerekli mi</th></tr>
+<tr><td>Node.js</td><td><code>node -v</code></td><td>Aşağıdaki tablodaki aralığa uyan bir LTS sürümü (ör. v26.13.x)</td><td class="dogru">Zorunlu</td></tr>
+<tr><td>npm / npx</td><td><code>npm -v</code>, <code>npx --version</code></td><td>Sürüm numarası (Node ile birlikte gelir)</td><td class="dogru">Zorunlu</td></tr>
+<tr><td>Git</td><td><code>git --version</code></td><td>Sürüm numarası</td><td class="dogru">Zorunlu</td></tr>
+<tr><td>VS Code</td><td><code>code --version</code></td><td>Sürüm numarası</td><td class="dogru">Önerilir</td></tr>
+<tr><td>Java</td><td><code>java -version</code></td><td>JDK sürümü ve <code>JAVA_HOME</code></td><td>Yalnız yerel Android derlemesi için; Expo dokümanı JDK 17 kurduruyor</td></tr>
+<tr><td>pnpm / bun / yarn / corepack</td><td><code>pnpm -v</code> …</td><td>Kurulu olmayabilir</td><td>Gerek yok</td></tr>
+<tr><td>Docker</td><td><code>docker --version</code></td><td>Sürüm numarası (Windows'ta WSL 2 ile birlikte)</td><td>Yayın çalışması için önerilir</td></tr>
+<tr><td>Android SDK / adb</td><td><code>%LOCALAPPDATA%\Android\Sdk</code>, <code>adb</code></td><td>SDK klasörü var, <code>ANDROID_HOME</code> tanımlı, <code>adb</code> çalışıyor</td><td>Yalnız yerel APK/emülatör için</td></tr>
+</table></div>
+
+<h3>Node sürüm uyumu (<code>npm view &lt;paket&gt; engines</code>, 26 Kas 2026)</h3>
+<div class="tablewrap"><table class="data">
+<tr><th>Paket (güncel)</th><th>İstenen Node</th><th>26.13 uygun mu</th></tr>
+<tr><td>next / create-next-app 16.4.6</td><td><code>&gt;=20.9.0</code></td><td class="dogru">Evet</td></tr>
+<tr><td>vite 8.4.0 / create-vite 9.4.0 / @vitejs/plugin-react 6.3.0</td><td><code>^20.19.0 || &gt;=22.12.0</code></td><td class="dogru">Evet</td></tr>
+<tr><td>expo 58.1.0</td><td><code>^22.13.0 || ^24.3.0 || ^26.0.0 || &gt;=27.0.0</code></td><td class="dogru">Evet</td></tr>
+<tr><td>react-native 0.88.1</td><td><code>^22.13.0 || ^24.3.0 || &gt;= 26.0.0</code></td><td class="dogru">Evet</td></tr>
+<tr><td>create-expo-app 5.0.0 / eas-cli 27.11.0</td><td><code>&gt;=20.0.0</code> / <code>^20.18.3 || &gt;=22.0.0</code></td><td class="dogru">Evet</td></tr>
+<tr><td>pm2 7.1.2 / typescript 7.0.2</td><td><code>&gt;=18.0.0</code> / <code>&gt;=16.20.0</code></td><td class="dogru">Evet</td></tr>
+</table></div>
+<p>Node 26 hattı 28 Eki 2026'da (26.13.0) LTS oldu (kod adı Lithium); 26.13.1 ise 10 Kas 2026 tarihli <b>güvenlik</b> sürümü (nodejs.org/dist/index.json, <code>security: true</code>).</p>
+
+<h3>Kurulması önerilenler (ihtiyaca göre)</h3>
+<div class="tablewrap"><table class="data">
+<tr><th>Ne</th><th>Neden</th><th>Nasıl (öneri)</th></tr>
+<tr><td>Node 26.13.1</td><td>Güvenlik yaması; aynı LTS hattı, uyum sorunu beklenmez</td><td>nodejs.org'dan Windows x64 MSI ile üstüne kur ya da <code>winget upgrade OpenJS.NodeJS.LTS</code> (winget kimliğini kurmadan önce <code>winget list node</code> ile kontrol et)</td></tr>
+<tr><td>VS Code eklentileri</td><td>Lint/biçim/Tailwind/Expo desteği (bölüm 2)</td><td><code>code --install-extension …</code></td></tr>
+<tr><td>Docker Desktop (+ WSL 2)</td><td>Sunucuya konteyner ile yayın denemesi; resmî Next.js Dockerfile'ı yerelde çalıştırmak</td><td>docker.com'dan Docker Desktop; WSL için yönetici PowerShell'de <code>wsl --install</code> (yeniden başlatma ister)</td></tr>
+<tr><td>Android Studio + SDK Platform 36 + Emulator</td><td>Yalnız <code>npx expo run:android</code> (yerel derleme) ve emülatör için. Expo Go + EAS Build ile <b>gerekmez</b></td><td>developer.android.com/studio; <code>ANDROID_HOME=%LOCALAPPDATA%\Android\Sdk</code>, PATH'e <code>platform-tools</code> (PATH değişikliği sistem ayarıdır)</td></tr>
+<tr><td>JDK 17</td><td>Expo ortam rehberi Windows için <code>microsoft-openjdk17</code> kurduruyor; daha yeni JDK'larla (21/25) Gradle uyumu doğrulanmadı</td><td>Yalnız Android Studio aşamasında; Android Studio kendi JDK'sını (JBR) da getirir</td></tr>
+<tr><td>Expo Go (telefona)</td><td>Expo projesini telefonda QR ile açmak</td><td>Play Store / App Store; Expo hesabı gerekebilir (doğrulanmadı)</td></tr>
+</table></div>
+<div class="dikkat">Global kurulum, PATH değişikliği ve program kurulumu tüm sistemi etkiler; bilinçli karar verilerek yapılır. Proje klasörü içindeki <code>npm install</code> yalnız o projeyi etkiler.</div>
+
+<h2 id="02-vscode-eklentileri"><span class="h-num">§ 2</span>VS Code eklentileri</h2>
+<p class="ozet">VS Code başka diller (C#, Python, C++ vb.) için kurulmuşsa JS/React eklentileri büyük olasılıkla yoktur. Asgari set: <b>ESLint</b> (hata yakalar), <b>Prettier</b> (biçimlendirir), <b>Tailwind CSS IntelliSense</b> (sınıf tamamlar), <b>Pretty TypeScript Errors</b> + <b>Error Lens</b> (hatayı okunur gösterir). Mobil başlayınca <b>Expo Tools</b>. TypeScript desteği VS Code'da yerleşik, ayrı eklenti gerekmez.</p>
+
+<h3>Kurulu eklentileri görme</h3>
+<p><code>code --list-extensions</code> kurulu eklentilerin kimliklerini listeler; aşağıdaki tablodaki kimlikler listede yoksa kurulur.</p>
+
+<h3>Önerilen (Marketplace'te 26 Kas 2026 doğrulandı)</h3>
+<div class="tablewrap"><table class="data">
+<tr><th>Eklenti</th><th>Kimlik</th><th>Ne işe yarar</th><th>Son güncelleme</th><th>Öncelik</th></tr>
+<tr><td>ESLint</td><td><code>dbaeumer.vscode-eslint</code></td><td><code>eslint.config.*</code> kurallarını yazarken gösterir (hooks kuralları dahil)</td><td>16 Tem 2026</td><td>★</td></tr>
+<tr><td>Prettier</td><td><code>esbenp.prettier-vscode</code></td><td>Kaydedince biçimlendirir (≈ <code>dotnet format</code>)</td><td>16 Mar 2026</td><td>★</td></tr>
+<tr><td>Tailwind CSS IntelliSense</td><td><code>bradlc.vscode-tailwindcss</code></td><td>Sınıf tamamlama, renk önizleme, hatalı sınıf uyarısı</td><td>23 Kas 2026</td><td>★</td></tr>
+<tr><td>Pretty TypeScript Errors</td><td><code>yoavbls.pretty-ts-errors</code></td><td>Uzun TS hatalarını okunur hale getirir</td><td>29 Mar 2026</td><td>★</td></tr>
+<tr><td>Error Lens</td><td><code>usernamehw.errorlens</code></td><td>Hatayı satırın yanında yazar</td><td>22 Eki 2026</td><td>★</td></tr>
+<tr><td>Expo Tools</td><td><code>expo.vscode-expo-tools</code></td><td><code>app.json</code> tamamlama, Expo hata ayıklama (Expo şablonu da öneriyor)</td><td>21 May 2026</td><td>◆ mobilde</td></tr>
+<tr><td>ES7+ React snippets</td><td><code>dsznajder.es7-react-js-snippets</code></td><td><code>rafce</code> gibi kısayollarla bileşen iskeleti</td><td>18 Şub 2022 (bakımsız)</td><td>○ isteğe bağlı</td></tr>
+<tr><td>Path Intellisense</td><td><code>christian-kohler.path-intellisense</code></td><td>Dosya yolu tamamlama</td><td>29 Kas 2024</td><td>○</td></tr>
+<tr><td>Container Tools</td><td><code>ms-azuretools.vscode-containers</code></td><td>Dockerfile/compose desteği (eski "Docker" eklentisinin yerini aldı)</td><td>19 Eki 2026</td><td>◆ Docker kurulursa</td></tr>
+<tr><td>Oxc</td><td><code>oxc.oxc-vscode</code></td><td>Oxlint kullanan Vite projeleri için (bizim Vite iskeleti ESLint ile kuruldu)</td><td>15 Eki 2026</td><td>○</td></tr>
+</table></div>
+<div class="dikkat">ES7+ snippets 2022'den beri güncellenmiyor; çalışıyor ama öğrenirken bileşeni elle yazmak daha öğretici. "React Native Tools" (<code>msjsdiag.vscode-react-native</code>) da Mart 2024'ten beri güncellenmedi; Expo Tools yeterli.</div>
+
+<h3>Kurulum komutu (öneri)</h3>
+<pre><code>code --install-extension dbaeumer.vscode-eslint
+code --install-extension esbenp.prettier-vscode
+code --install-extension bradlc.vscode-tailwindcss
+code --install-extension yoavbls.pretty-ts-errors
+code --install-extension usernamehw.errorlens
+code --install-extension expo.vscode-expo-tools</code></pre>
+
+<h3>Önerilen ayar (kullanıcı <code>settings.json</code> ya da proje <code>.vscode/settings.json</code>)</h3>
+<pre><code>{
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.codeActionsOnSave": { "source.fixAll.eslint": "explicit" },
+  "[csharp]": { "editor.defaultFormatter": "ms-dotnettools.csharp" }
+}</code></pre>
+<p>Son satır C# dosyalarının Prettier'a gitmesini engeller (aynı VS Code'da .NET projeleri de açılıyorsa).</p>
+
+<h2 id="03-iskeletler"><span class="h-num">§ 3</span>Üç ilk proje: kurulum ve klasör yapısı</h2>
+<p class="ozet">Üç iskelet kuruldu ve çalıştı: <code>React\ilk-proje</code> (Vite), <code>NextJS\ilk-proje</code> (Next.js 16.4.6), <code>ReactNative\ilk-proje</code> (Expo SDK 58). Hepsi tek komutla, soru sormadan kuruldu; derleme ve <code>npm run dev</code> → HTTP 200 doğrulandı. Ortak fikir (C#/.NET'ten geliyorsan): <code>package.json</code> ≈ <code>.csproj</code>, <code>node_modules</code> ≈ NuGet önbelleği, <code>npm run dev</code> ≈ <code>dotnet watch</code>, <code>npm run build</code> ≈ <code>dotnet publish</code>.</p>
+
+<h3>Doğrulama sonuçları</h3>
+<div class="tablewrap"><table class="data">
+<tr><th>İskelet</th><th>Derleme</th><th>Dev sunucu</th><th>Lint / tip</th></tr>
+<tr><td>React (Vite)</td><td><code>npm run build</code> → <code>dist/</code>, 203 ms, JS 222 kB (gzip 69 kB)</td><td>:5173 → 200 (1,2 sn)</td><td>eslint temiz</td></tr>
+<tr><td>Next.js</td><td><code>npm run build</code> → "Compiled successfully in 2.8s", <code>/</code> statik; <code>output:'standalone'</code> denemesi → <code>node server.js</code> 200</td><td>:3000 → 200 (3,6 sn)</td><td>eslint temiz</td></tr>
+<tr><td>Expo</td><td><code>npx expo export --platform web</code> → <code>dist/</code>; <code>npx expo-doctor</code> 20/20</td><td>:8081 → 200 (13 sn, web)</td><td><code>tsc</code>: 1 şablon hatası (<code>app-tabs.web.tsx</code>, çalışmayı etkilemiyor)</td></tr>
+</table></div>
+
+<h3>3.1 React + Vite + TypeScript</h3>
+<pre><code>cd React
+npx --yes create-vite@latest ilk-proje --template react-ts --eslint --no-immediate --no-interactive
+cd ilk-proje
+npm install
+npm run dev        # http://localhost:5173</code></pre>
+<p><code>--no-interactive</code> soru sormaz; <code>--eslint</code> gerekli çünkü create-vite 9'da React şablonunun varsayılan linter'ı artık Oxlint. Sürümler: vite 8.4, react 19.3.1, TypeScript ~6.0.3 (şablon TS 7'yi seçmiyor).</p>
+<div class="tablewrap"><table class="data">
+<tr><th>Dosya</th><th>Görev</th><th>.NET karşılığı</th></tr>
+<tr><td><code>index.html</code></td><td>Tek sayfa; <code>&lt;div id="root"&gt;</code> + betik</td><td>Blazor WASM <code>wwwroot/index.html</code></td></tr>
+<tr><td><code>src/main.tsx</code></td><td>Giriş: <code>createRoot(...).render(&lt;App/&gt;)</code></td><td><code>Program.cs</code></td></tr>
+<tr><td><code>src/App.tsx</code></td><td>İlk bileşen</td><td><code>App.razor</code></td></tr>
+<tr><td><code>public/</code> · <code>src/assets/</code></td><td>Olduğu gibi kopyalanan / import edilip hash'lenen dosyalar</td><td><code>wwwroot/</code></td></tr>
+<tr><td><code>vite.config.ts</code> · <code>tsconfig*.json</code> · <code>eslint.config.js</code></td><td>Derleyici, TS, lint ayarı</td><td><code>.csproj</code> ayarları, analizörler</td></tr>
+<tr><td><code>dist/</code></td><td>Build çıktısı (statik)</td><td><code>publish/</code></td></tr>
+</table></div>
+
+<h3>3.2 Next.js (App Router)</h3>
+<pre><code>cd NextJS
+npx --yes create-next-app@latest ilk-proje --ts --tailwind --eslint --app --src-dir \
+  --import-alias "@/*" --use-npm --disable-git --no-agent-feedback --yes
+cd ilk-proje
+npm run dev        # http://localhost:3000</code></pre>
+<p>Bayraklar <code>--help</code> ile doğrulandı. <code>--yes</code> verilmeyenlerde varsayılanı alır: Turbopack, Cache Components (<code>cacheComponents: true</code>), Partial Prefetching, AGENTS.md açık; React Compiler kapalı. Tailwind 4.3 artık PostCSS yerine <code>@tailwindcss/turbopack</code> yükleyicisiyle geliyor. Kurulumda <code>eslint@9</code> "deprecated" uyarısı çıkıyor; engellemez.</p>
+<div class="tablewrap"><table class="data">
+<tr><th>Dosya</th><th>Görev</th><th>.NET karşılığı</th></tr>
+<tr><td><code>src/app/</code></td><td>Yönlendirme: klasör = URL</td><td><code>Pages/</code></td></tr>
+<tr><td><code>src/app/page.tsx</code></td><td><code>/</code> sayfası (Server Component)</td><td><code>Index.cshtml</code></td></tr>
+<tr><td><code>src/app/layout.tsx</code></td><td><code>&lt;html&gt;/&lt;body&gt;</code>, font, metadata</td><td><code>_Layout.cshtml</code></td></tr>
+<tr><td><code>src/app/globals.css</code></td><td><code>@import "tailwindcss"</code> + genel stil</td><td><code>site.css</code></td></tr>
+<tr><td><code>next.config.ts</code></td><td>Çerçeve ayarı (output, headers, önbellek)</td><td><code>Program.cs</code> yapılandırma</td></tr>
+<tr><td><code>public/</code></td><td>Statik dosyalar</td><td><code>wwwroot/</code></td></tr>
+<tr><td><code>.next/</code> · <code>next-env.d.ts</code></td><td>Derleme çıktısı / otomatik tipler</td><td><code>bin/ obj/</code></td></tr>
+<tr><td><code>AGENTS.md</code></td><td>AI asistanına güncel doküman talimatı</td><td>—</td></tr>
+</table></div>
+<p>İleride: <code>src/app/randevular/[id]/page.tsx</code> → <code>/randevular/42</code>; <code>src/app/api/saglik/route.ts</code> → <code>GET /api/saglik</code> (≈ <code>app.MapGet</code>).</p>
+
+<h3>3.3 React Native + Expo</h3>
+<pre><code>mkdir ReactNative &amp;&amp; cd ReactNative
+npx --yes create-expo-app@latest ilk-proje --yes
+cd ilk-proje
+npx expo-doctor
+npx expo start      # QR → telefonda Expo Go; w → tarayıcı</code></pre>
+<div class="dikkat">create-expo-app soru sormadan <b>git deposu açıp ilk commit'i atıyor</b> ve kapatacak bayrağı yok; istenmiyorsa <code>.git</code> klasörü kurulumdan sonra silinir. Ayrıca <code>.claude/settings.json</code> (Expo'nun Claude eklentisini açar; istenmezse <code>--no-agents-md</code>) ve <code>.vscode/</code> ekliyor. <code>npm audit</code> 3 orta düzey uyarı veriyor; <code>npm audit fix --force</code> <b>yapma</b> (expo'yu 52'ye düşürür).</div>
+<div class="tablewrap"><table class="data">
+<tr><th>Dosya</th><th>Görev</th><th>.NET karşılığı</th></tr>
+<tr><td><code>app.json</code></td><td>Ad, simge, splash, Android/iOS ayarı, eklentiler</td><td>MAUI uygulama özellikleri / manifest</td></tr>
+<tr><td><code>src/app/_layout.tsx</code></td><td>Kök düzen + sekme gezgini (Expo Router)</td><td><code>AppShell.xaml</code></td></tr>
+<tr><td><code>src/app/index.tsx</code>, <code>explore.tsx</code></td><td>Ekranlar (dosya = rota)</td><td><code>ContentPage</code></td></tr>
+<tr><td><code>src/components/*.web.tsx</code></td><td>Yalnız web'de kullanılan sürüm (platform uzantısı)</td><td><code>#if ANDROID</code> benzeri</td></tr>
+<tr><td><code>assets/</code></td><td>Simge/resim, <code>@2x/@3x</code></td><td><code>Resources/Images</code></td></tr>
+<tr><td><code>scripts/reset-project.js</code></td><td>Örnek kodu temizler (<code>npm run reset-project</code>)</td><td>—</td></tr>
+</table></div>
+<p>Sürümler: expo ~58.1.0, expo-router ~58.0.33, react-native 0.88.1, react 19.3.0. Paket eklerken <code>npm install</code> değil <b><code>npx expo install &lt;paket&gt;</code></b> (SDK'ya uyan sürümü seçer).</p>
+
+<h2 id="04-sik-komutlar"><span class="h-num">§ 4</span>Sık komutlar ve ortam değişkenleri</h2>
+<p class="ozet"><code>npm run &lt;ad&gt;</code>, <code>package.json</code> içindeki <code>scripts</code>'i çalıştırır. Geliştirirken <code>dev</code>, yayına hazırlarken <code>build</code>, Next'te sunucuyu <code>start</code>. Paket eklemek <code>npm i</code>; sunucuda/CI'da kilit dosyasına birebir kurmak <code>npm ci</code>. Gizli ayarlar <code>.env.local</code>'a; tarayıcıya gidecekler özel önekle (<code>NEXT_PUBLIC_</code>, <code>VITE_</code>, <code>EXPO_PUBLIC_</code>) ve bunlar <b>derleme anında koda gömülür</b>.</p>
+
+<h3>npm / npx</h3>
+<div class="tablewrap"><table class="data">
+<tr><th>Komut</th><th>Ne yapar</th><th>.NET karşılığı</th></tr>
+<tr><td><code>npm run dev</code></td><td>Geliştirme sunucusu, kaydedince yenilenir (HMR)</td><td><code>dotnet watch run</code></td></tr>
+<tr><td><code>npm run build</code></td><td>Üretim derlemesi (tip kontrolü + paketleme)</td><td><code>dotnet publish -c Release</code></td></tr>
+<tr><td><code>npm run start</code> (Next)</td><td>Derlenmiş uygulamayı üretim modunda başlatır</td><td><code>dotnet App.dll</code></td></tr>
+<tr><td><code>npm run preview</code> (Vite)</td><td><code>dist/</code>'i yerelde dener; üretim sunucusu değil</td><td>—</td></tr>
+<tr><td><code>npm run lint</code></td><td>ESLint</td><td>analizör uyarıları</td></tr>
+<tr><td><code>npm i paket</code> / <code>npm i -D paket</code></td><td>Bağımlılık / yalnız geliştirme bağımlılığı ekler, kilidi günceller</td><td><code>dotnet add package</code></td></tr>
+<tr><td><code>npm ci</code></td><td><code>node_modules</code>'u silip <code>package-lock.json</code>'a <b>birebir</b> kurar; kilit uyuşmazsa hata verir. Sunucu, Docker, CI için</td><td><code>dotnet restore --locked-mode</code></td></tr>
+<tr><td><code>npm outdated</code> / <code>npm update</code></td><td>Eski paketleri listeler / izin verilen aralıkta günceller</td><td><code>dotnet list package --outdated</code></td></tr>
+<tr><td><code>npm audit</code></td><td>Bilinen açıkları listeler (<code>--force</code> ile düzeltme kırabilir)</td><td><code>dotnet list package --vulnerable</code></td></tr>
+<tr><td><code>npx araç</code></td><td>Paketi kurmadan (ya da projedekini) çalıştırır</td><td><code>dotnet tool run</code> / <code>dnx</code></td></tr>
+<tr><td><code>npx expo install x</code></td><td>Expo SDK'ya uyumlu sürümü kurar</td><td>—</td></tr>
+</table></div>
+<div class="kural"><b>Sürüm işaretleri:</b> <code>^19.3.1</code> = 19.x içinde yükselebilir · <code>~6.0.3</code> = yalnız 6.0.x · <code>16.4.6</code> = sabit. <code>package-lock.json</code> git'e girer, <code>node_modules</code> girmez.</div>
+
+<h3>Ortam değişkenleri (.env)</h3>
+<div class="tablewrap"><table class="data">
+<tr><th></th><th>Next.js</th><th>Vite</th><th>Expo</th></tr>
+<tr><td>Dosyalar</td><td><code>.env</code>, <code>.env.local</code>, <code>.env.development</code>, <code>.env.production</code></td><td>aynı adlar</td><td><code>.env</code>, <code>.env.local</code></td></tr>
+<tr><td>Yalnız sunucu</td><td>öneksiz: <code>DATABASE_URL</code> → <code>process.env.DATABASE_URL</code> (Server Component / Route Handler / Server Action)</td><td>yok (SPA'da sunucu yok)</td><td>yok (uygulama telefonda)</td></tr>
+<tr><td>Tarayıcıya / uygulamaya gömülen</td><td><code>NEXT_PUBLIC_…</code></td><td><code>VITE_…</code> → <code>import.meta.env.VITE_…</code></td><td><code>EXPO_PUBLIC_…</code></td></tr>
+<tr><td>Ne zaman okunur</td><td>Öneksiz: çalışma anında · NEXT_PUBLIC: <b>build</b> anında</td><td>build anında</td><td>paketleme anında</td></tr>
+</table></div>
+<div class="dikkat">Önekli değişkenler son kullanıcının indirdiği JS'e açık metin olarak girer: API anahtarı, veritabanı şifresi, WhatsApp token'ı asla <code>NEXT_PUBLIC_/VITE_/EXPO_PUBLIC_</code> ile yazılmaz. <code>.env*.local</code> git'e girmez (şablonların <code>.gitignore</code>'u bunu zaten yapıyor). Sunucuda değerler dosya yerine servis/konteyner ortam değişkeni olarak verilir.</div>
+
+<h2 id="05-yayinlama"><span class="h-num">§ 5</span>Sunucuya kurulum / yayınlama</h2>
+<p class="ozet">Next.js bir <b>Node.js uygulamasıdır</b>: sunucuda <code>node server.js</code> olarak çalışır ve 3000 gibi bir portu dinler; önüne <b>Nginx</b> (Linux) ya da <b>IIS</b> (Windows) ters vekil (reverse proxy) konur, HTTPS orada biter. Süreci ayakta tutmak için <b>PM2</b>, systemd ya da <b>Docker</b>. Örneklerdeki senaryo: bir kurumun (ör. bir hastanenin) kendi sunucusunda çalışan iç uygulaması; adlar ve alan adı yer tutucudur. Vite SPA ise yalnız statik dosyadır (<code>dist/</code>), Node gerekmez. Expo mobil uygulaması sunucuya değil telefona gider: <b>EAS Build</b> ile APK/AAB. .NET'ten geliyorsan karşılığı: Kestrel = <code>next start</code>, Nginx/IIS önde, systemd/Windows Service = PM2.</p>
+
+<h3>5.1 Seçenekler (nextjs.org/docs/app/getting-started/deploying, 6 Ağu 2026)</h3>
+<div class="tablewrap"><table class="data">
+<tr><th>Yol</th><th>Özellik desteği</th><th>Örnek senaryo (kurum içi uygulama)</th></tr>
+<tr><td>Node.js sunucusu (<code>next build</code> + <code>next start</code> ya da standalone)</td><td>Hepsi</td><td>★ Kendi sunucusu, en basit</td></tr>
+<tr><td>Docker konteyneri</td><td>Hepsi</td><td>◆ Birden çok ortam/sunucu varsa</td></tr>
+<tr><td>Statik export (<code>output: 'export'</code>)</td><td>Sınırlı: sunucu gerektiren özellikler (Server Action, Route Handler'ın dinamiği, ISR) yok</td><td>Yalnız salt-statik site</td></tr>
+<tr><td>Adaptörler (Vercel, Bun; Cloudflare/Netlify kendi entegrasyonu)</td><td>Değişir</td><td>Hassas veri (ör. hasta verisi) için dış bulut tercih edilmeyebilir</td></tr>
+</table></div>
+
+<h3>5.2 Standalone çıktı (önerilen paket biçimi)</h3>
+<pre><code>// next.config.ts
+const nextConfig: NextConfig = {
+  output: "standalone",
+};</code></pre>
+<p><code>next build</code> → <code>.next/standalone/</code> oluşur: küçük bir <code>server.js</code> + yalnız gereken <code>node_modules</code> parçası (denenen boş iskelette 24 MB). <code>public/</code> ve <code>.next/static/</code> <b>kopyalanmaz</b>, elle kopyalanır:</p>
+<pre><code>npm ci
+npm run build
+cp -r public .next/standalone/
+cp -r .next/static .next/standalone/.next/
+PORT=3000 HOSTNAME=127.0.0.1 node .next/standalone/server.js</code></pre>
+<p>Windows'ta denendi: PowerShell ile <code>$env:PORT="3100"</code> → <code>node server.js</code> → HTTP 200, <code>/next.svg</code> 200. <code>.env</code> ve <code>.env.production</code> standalone klasörüne kopyalanır; gizli değerleri başlatırken ortam değişkeniyle ver ve kopyaları sil (resmî doküman böyle öneriyor).</p>
+<div class="dikkat">Windows'ta standalone derlemesi dizin sembolik bağı (symlink) oluşturur; yönetici hakkı ya da Geliştirici Modu gerekebilir, aksi halde junction'a düşer ve çıktı "taşınamaz" olur (resmî doküman). Çözüm: derlemeyi hedef sunucuda yap, ya da Linux/Docker içinde derle.</div>
+
+<h3>5.3 Linux: PM2 + Nginx</h3>
+<p><b>PM2</b> (7.1.2) Node süreç yöneticisidir: çökerse yeniden başlatır, log tutar, açılışta başlatır (≈ Windows Service / systemd).</p>
+<pre><code># sunucuda (global kurulum — sunucu yöneticisiyle karar)
+npm install pm2@latest -g
+pm2 start .next/standalone/server.js --name kurum-web
+pm2 save          # süreç listesini dondur
+pm2 startup       # açılışta başlatma betiğini üretir (systemd)
+pm2 logs kurum-web --lines 200    # loglar: ~/.pm2/logs</code></pre>
+<pre><code>// ecosystem.config.js (tekrarlanabilir ayar)
+module.exports = {
+  apps: [{
+    name: "kurum-web",
+    script: ".next/standalone/server.js",
+    env_production: { NODE_ENV: "production", PORT: 3000, HOSTNAME: "127.0.0.1" },
+  }],
+};
+// pm2 start ecosystem.config.js --env production</code></pre>
+<p><b>Nginx</b> dış dünyadan 443'ü alır, Next'e iletir. Resmî doküman Next'i doğrudan açmak yerine önüne Nginx koymayı önerir (hatalı istek, yavaş bağlantı saldırısı, boyut sınırı, hız sınırı için).</p>
+<pre><code># /etc/nginx/sites-available/kurum
+server {
+    listen 443 ssl;
+    server_name portal.example.com;
+    ssl_certificate     /etc/letsencrypt/live/portal.example.com/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/portal.example.com/privkey.pem;
+    client_max_body_size 10m;
+
+    location /_next/static/ {            # derlemede hash'li, uzun önbellek güvenli
+        proxy_pass http://127.0.0.1:3000;
+        add_header Cache-Control "public, max-age=31536000, immutable";
+    }
+    location / {
+        proxy_pass http://127.0.0.1:3000;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_set_header Upgrade $http_upgrade;    # WebSocket (ör. canlı panel)
+        proxy_set_header Connection "upgrade";
+    }
+}
+server { listen 80; server_name portal.example.com; return 301 https://$host$request_uri; }</code></pre>
+<p><b>Streaming</b> (loading.tsx, Suspense) için Nginx tamponlamayı kapatmalı; resmî öneri yanıta <code>X-Accel-Buffering: no</code> başlığı eklemek:</p>
+<pre><code>// next.config.ts
+async headers() {
+  return [{ source: "/:path*{/}?", headers: [{ key: "X-Accel-Buffering", value: "no" }] }];
+}</code></pre>
+<p><b>HTTPS:</b> Let's Encrypt, <code>sudo certbot --nginx -d portal.example.com</code> (sertifikayı alır, Nginx'e yazar, yenilemeyi zamanlar). Yalnız iç ağdaysa kurumun kendi sertifikası kullanılır (Let's Encrypt dışarıdan erişilebilir alan adı ister).</p>
+
+<h3>5.4 Docker (resmî örnek: <code>vercel/next.js/examples/with-docker</code>)</h3>
+<p>Resmî Dockerfile üç aşamalı ve <code>output: "standalone"</code> ister. Mantığı (sadeleştirilmiş):</p>
+<pre><code>ARG NODE_VERSION=24.13.0-slim
+FROM node:${NODE_VERSION} AS dependencies
+WORKDIR /app
+COPY package.json package-lock.json ./
+RUN npm ci
+
+FROM node:${NODE_VERSION} AS builder
+WORKDIR /app
+COPY --from=dependencies /app/node_modules ./node_modules
+COPY . .
+ENV NODE_ENV=production
+RUN npm run build
+
+FROM node:${NODE_VERSION} AS runner
+WORKDIR /app
+ENV NODE_ENV=production PORT=3000 HOSTNAME="0.0.0.0"
+COPY --from=builder /app/public ./public
+COPY --from=builder --chown=node:node /app/.next/standalone ./
+COPY --from=builder --chown=node:node /app/.next/static ./.next/static
+USER node
+EXPOSE 3000
+CMD ["node", "server.js"]</code></pre>
+<pre><code>docker build -t kurum-web .
+docker run -d --name kurum-web -p 3000:3000 --restart unless-stopped \
+  -e DATABASE_URL="..." kurum-web
+docker logs -f kurum-web</code></pre>
+<p>Örnekteki Node 24 imajını kendi sürümünle (ör. <code>26-slim</code>) değiştirebilirsin. <code>.env</code> <code>.dockerignore</code> ile dışarıda tutulur; gizli değer <code>-e</code> ile çalışma anında verilir. <code>NEXT_PUBLIC_*</code> build anında gömüldüğü için <code>--build-arg</code> ister; gizli değeri build-arg ile verme. Nginx yine önde durur.</p>
+
+<h3>5.5 Windows Server + IIS</h3>
+<p>Sunucu Windows/IIS ise iki yol:</p>
+<div class="tablewrap"><table class="data">
+<tr><th>Yol</th><th>Nasıl</th><th>Not</th></tr>
+<tr><td><b>A. IIS ters vekil</b> (önerilen)</td><td>Next'i Windows hizmeti olarak çalıştır (PM2 + <code>pm2-installer</code>, ya da WinSW/NSSM gibi bir hizmet sarmalayıcı); IIS'e <b>URL Rewrite + Application Request Routing (ARR)</b> kur, tüm istekleri <code>http://127.0.0.1:3000</code>'e yönlendir</td><td>Nginx yapısının aynısı; IIS sertifikayı ve 443'ü tutar</td></tr>
+<tr><td><b>B. HttpPlatformHandler</b></td><td>IIS'in kendisi <code>node.exe server.js</code>'yi başlatır, port verir, istekleri iletir (IIS 8+ modülü)</td><td>Süreç yönetimi IIS'te; ayrı hizmet gerekmez. Resmî Node örneği yok (aşağıdaki şablon <b>doğrulanmadı</b>)</td></tr>
+</table></div>
+<pre><code>&lt;!-- B yolu, .next\standalone\web.config (doğrulanmadı) --&gt;
+&lt;configuration&gt;
+  &lt;system.webServer&gt;
+    &lt;handlers&gt;
+      &lt;add name="httpplatformhandler" path="*" verb="*" modules="httpPlatformHandler" resourceType="Unspecified" /&gt;
+    &lt;/handlers&gt;
+    &lt;httpPlatform processPath="C:\Program Files\nodejs\node.exe" arguments="server.js"
+                  stdoutLogEnabled="true" stdoutLogFile=".\logs\node" startupTimeLimit="60"&gt;
+      &lt;environmentVariables&gt;
+        &lt;environmentVariable name="PORT" value="%HTTP_PLATFORM_PORT%" /&gt;
+        &lt;environmentVariable name="HOSTNAME" value="127.0.0.1" /&gt;
+        &lt;environmentVariable name="NODE_ENV" value="production" /&gt;
+      &lt;/environmentVariables&gt;
+    &lt;/httpPlatform&gt;
+  &lt;/system.webServer&gt;
+&lt;/configuration&gt;</code></pre>
+<div class="dikkat"><b>iisnode kullanma:</b> <code>Azure/iisnode</code> deposunun son commit'i 24 Oca 2023 (GitHub API, 26 Kas 2026); arşivlenmemiş ama bakımsız. <code>pm2 startup</code> Windows'u desteklemiyor; PM2 dokümanı Windows için üçüncü taraf <code>pm2-installer</code>'ı gösteriyor. IIS'te HTTPS için <b>win-acme</b> (v2.4.1, 10 Kas 2026) Let's Encrypt sertifikasını alıp IIS bağlamasına yazar ve yeniler.</div>
+
+<h3>5.6 Birden çok sunucu, sürüm, kapanış</h3>
+<ul>
+<li>Önbellek (ISR, <code>'use cache'</code>) varsayılan olarak <b>sunucunun diskinde + bellekte</b> (50 MB). Birden çok örnek varsa ortak <code>cacheHandler</code> (Redis vb.) ve tüm örneklerde aynı <code>NEXT_SERVER_ACTIONS_ENCRYPTION_KEY</code> gerekir.</li>
+<li>Aynı build'i her yerde kullan; gerekiyorsa <code>generateBuildId</code> ve <code>deploymentId</code> (sürüm kayması olunca tarayıcı tam yeniler).</li>
+<li>SIGTERM gelince Next eldeki istekleri ve <code>after()</code> işlerini bitirir; resmî öneri 10–30 sn boşaltma süresi.</li>
+<li><code>next/image</code> <code>next start</code>/standalone ile ayarsız çalışır.</li>
+<li><b>Loglar:</b> Next stdout/stderr'e yazar → PM2 (<code>~/.pm2/logs</code>), <code>docker logs</code>, HttpPlatformHandler <code>stdoutLogFile</code>, ya da <code>journalctl</code>. Kişisel/hassas veriyi (ör. hasta verisi) loga yazma.</li>
+</ul>
+
+<h3>5.7 Vite SPA'nın yayını</h3>
+<p><code>npm run build</code> → <code>dist/</code> (index.html + hash'li JS/CSS). Node gerekmez; Nginx/IIS dosyaları doğrudan sunar. <code>vite preview</code> resmî dokümana göre üretim sunucusu <b>değildir</b>. React Router kullanılıyorsa bilinmeyen yollar <code>index.html</code>'e döndürülmeli:</p>
+<pre><code># Nginx
+location / { root /var/www/kurum-spa; try_files $uri $uri/ /index.html; }
+
+&lt;!-- IIS web.config (URL Rewrite modülü gerekir) --&gt;
+&lt;rewrite&gt;&lt;rules&gt;
+  &lt;rule name="SPA" stopProcessing="true"&gt;
+    &lt;match url=".*" /&gt;
+    &lt;conditions logicalGrouping="MatchAll"&gt;
+      &lt;add input="{REQUEST_FILENAME}" matchType="IsFile" negate="true" /&gt;
+      &lt;add input="{REQUEST_FILENAME}" matchType="IsDirectory" negate="true" /&gt;
+    &lt;/conditions&gt;
+    &lt;action type="Rewrite" url="/index.html" /&gt;
+  &lt;/rule&gt;
+&lt;/rules&gt;&lt;/rewrite&gt;</code></pre>
+<p>SPA + .NET API birlikteyse <code>dist/</code> doğrudan ASP.NET Core'un <code>wwwroot</code>'una da konabilir (<code>UseStaticFiles</code> + <code>MapFallbackToFile("index.html")</code>); böylece CORS da gerekmez.</p>
+
+<h3>5.8 Expo: APK ve mağaza (EAS Build)</h3>
+<pre><code>npx eas-cli@latest login            # Expo hesabı gerekir (ücretsiz plan da yeterli)
+npx eas-cli@latest build:configure  # eas.json oluşturur
+npx eas-cli@latest build -p android --profile preview</code></pre>
+<pre><code>// eas.json — "preview" profilini APK yap (varsayılan çıktı AAB, doğrudan kurulamaz)
+{ "build": { "preview": { "android": { "buildType": "apk" } } } }</code></pre>
+<p>Derleme Expo'nun bulutunda yapılır, makinede Android SDK gerekmez; çıkan APK bağlantıyla indirilip telefona kurulur (<code>adb install dosya.apk</code> ya da <code>eas build:run -p android</code>). Play Store için AAB + Google Play hesabı (tek sefer 25 $), App Store için Apple Developer (yıllık 99 $). Yerel derleme (<code>npx expo run:android</code>) Android Studio + SDK 36 + JDK 17 ister. Uygulamanın konuşacağı API adresi <code>EXPO_PUBLIC_API_URL</code> ile verilir.</p>
+
+<h3>Kaynaklar (26 Kas 2026'da okundu)</h3>
+<ul>
+<li>nextjs.org/docs/app/getting-started/deploying (güncelleme 6 Ağu 2026)</li>
+<li>nextjs.org/docs/app/guides/self-hosting (15 Eki 2026)</li>
+<li>nextjs.org/docs/app/api-reference/config/next-config-js/output (18 Kas 2026)</li>
+<li>github.com/vercel/next.js/tree/canary/examples/with-docker</li>
+<li>pm2.keymetrics.io/docs/usage/quick-start/ · …/startup/ · …/log-management/</li>
+<li>learn.microsoft.com/en-us/iis/extensions/httpplatformhandler/httpplatformhandler-configuration-reference</li>
+<li>vite.dev/guide/static-deploy · docs.expo.dev/build/setup/ · docs.expo.dev/build-reference/apk/</li>
+<li>github.com/win-acme/win-acme · github.com/Azure/iisnode (bakım durumu)</li>
+</ul>
+
+<h2 id="06-sorun-giderme"><span class="h-num">§ 6</span>Sorun giderme</h2>
+<p class="ozet">En sık dört dert: <b>port dolu</b> (eski süreç açık kalmış), <b>izin hatası</b> (EACCES/EPERM: dosya kilitli ya da global kurulum), <b>Windows yol uzunluğu / Türkçe karakter</b> ve <b>telefonun Expo dev sunucusuna bağlanamaması</b>. Önce hata mesajının ilk satırını oku, sonra bu tabloya bak.</p>
+
+<div class="tablewrap"><table class="data">
+<tr><th>Belirti</th><th>Neden</th><th>Çözüm</th></tr>
+<tr><td><code>EADDRINUSE: address already in use :::3000</code>; ya da dev sunucusu beklenmedik portta (3001, 5174) açıldı</td><td>Önceki süreç kapanmamış. Dev modunda Next ve Vite dolu portu atlayıp sonrakine geçer; <code>next start</code>/<code>server.js</code> ise hata verir</td><td>Hangi süreç: <code>Get-NetTCPConnection -LocalPort 3000 -State Listen</code> → <code>Stop-Process -Id &lt;OwningProcess&gt;</code>. Ya da port ver: <code>npm run dev -- -p 3001</code> (Next), <code>-- --port 5174</code> (Vite), <code>PORT=3001</code> (server.js)</td></tr>
+<tr><td><code>EPERM: operation not permitted, rename/unlink … node_modules</code></td><td>Windows'ta dosya kilitli: açık dev sunucusu, VS Code, antivirüs</td><td>Dev sunucusunu durdur, tekrar <code>npm install</code>. Sürerse proje klasörünü Defender taramasından hariç tutmayı değerlendir (yönetici yetkisi gerektirir)</td></tr>
+<tr><td><code>EACCES</code> / global kurulumda izin hatası</td><td>Global klasöre yazma izni</td><td>Global kurma, <code>npx</code> kullan. Yönetici terminali ile <code>npm -g</code> yapma</td></tr>
+<tr><td>Uzun yol hatası (<code>ENAMETOOLONG</code>, Gradle/Android'de "path too long")</td><td>Windows 260 karakter sınırı; <code>node_modules</code> derin</td><td>Projeyi kısa yola koy (ör. <code>C:\dev\proje</code>); Windows uzun yol desteği (<code>LongPathsEnabled</code> kayıt değeri) ve <code>git config core.longpaths true</code> — sistem ayarıdır, yönetici yetkisi gerektirir</td></tr>
+<tr><td>Garip araç hataları, Android derlemesinde yol sorunu</td><td>Yolda boşluk ve Türkçe karakter (ör. "Çalışma Klasörü")</td><td>Vite, Next ve Expo web böyle bir yolda sorunsuz çalıştı. Android yerel derleme (Gradle) için projeyi ASCII ve boşluksuz kısa yola kopyalamak daha güvenli (denenmedi)</td></tr>
+<tr><td>Telefonda Expo Go: "Could not connect to development server"</td><td>Telefon ve PC aynı ağda değil, Windows Güvenlik Duvarı 8081'i engelliyor, misafir Wi-Fi istemci yalıtımı</td><td>Aynı Wi-Fi; ilk <code>expo start</code>'ta Windows "erişime izin ver" sorusunu <b>Özel ağ</b> için onayla; olmazsa <code>npx expo start --tunnel</code></td></tr>
+<tr><td>Expo Go "project is incompatible with this version"</td><td>Telefondaki Expo Go başka SDK için</td><td>Expo Go'yu güncelle; SDK 58 projesi SDK 58 Expo Go ister</td></tr>
+<tr><td>Expo'da paket sürüm uyarıları</td><td><code>npm install</code> ile SDK dışı sürüm kurulmuş</td><td><code>npx expo install --fix</code>, sonra <code>npx expo-doctor</code></td></tr>
+<tr><td>Next: "Module not found: Can't resolve '@/...'"</td><td><code>@/</code> kısayolu <code>src/</code>'u gösterir</td><td>Dosya <code>src/</code> altında mı, <code>tsconfig.json</code> <code>paths</code> doğru mu bak; VS Code'da "TypeScript: Restart TS Server"</td></tr>
+<tr><td>Next: "You're importing a component that needs useState…"</td><td>Hook Server Component'te kullanılmış</td><td>Dosyanın en üstüne <code>'use client'</code>; ya da etkileşimli parçayı ayrı bileşene ayır</td></tr>
+<tr><td>Değişiklik görünmüyor / eski sayfa</td><td>Önbellek</td><td>Dev sunucusunu durdur, <code>.next/</code> (Next) ya da <code>npx expo start -c</code> (Expo, Metro önbelleği) ile temizle</td></tr>
+<tr><td><code>npm audit</code> uyarıları</td><td>Alt bağımlılıkta bilinen açık</td><td>Önce oku; <code>--force</code> ana paketi eski sürüme düşürebilir (Expo şablonunda 58 → 52 öneriyor)</td></tr>
+<tr><td>Sunucuda 502 Bad Gateway</td><td>Node süreci kapalı ya da yanlış porta yönlendirme</td><td><code>pm2 status</code> / <code>docker ps</code>, <code>pm2 logs</code>; Nginx <code>proxy_pass</code> portu = <code>PORT</code></td></tr>
+</table></div>
+
+<details class="soru"><summary>Soru: <code>npm i</code> ile <code>npm ci</code> farkı nedir, sunucuda hangisi?</summary><p class="cevap"><code>npm ci</code>: kilit dosyasına birebir, temiz kurulum, kilidi değiştirmez → sunucu/Docker/CI. <code>npm i</code>: geliştirirken paket eklemek için, kilidi günceller.</p></details>
+<details class="soru"><summary>Soru: Next uygulamasını neden doğrudan 80/443'te açmıyoruz?</summary><p class="cevap">Resmî öneri önüne Nginx/IIS koymak: HTTPS, hatalı/yavaş istek koruması, boyut ve hız sınırı, statik dosya önbelleği orada yapılır. .NET'te Kestrel'in önüne IIS/Nginx koymanın aynısı.</p></details>
+<details class="soru"><summary>Soru: <code>NEXT_PUBLIC_API_URL</code>'i sunucuda değiştirdim, tarayıcı eski adresi kullanıyor. Neden?</summary><p class="cevap"><code>NEXT_PUBLIC_</code> değerleri <code>next build</code> anında JS'e gömülür; değiştirince yeniden derlemek gerekir. Öneksiz (sunucu) değişkenler çalışma anında okunur.</p></details>
+
+      </div>
+
+    </div>
+  </main>
+</div>
+
+<script src="../../../assets/app.js"></script>
+</body>
+</html>

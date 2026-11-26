@@ -29,7 +29,7 @@ Dile ve platforma göre ayrılmış anahtar kelime listeleri: her başlık için
 |---|---|
 | [C# / .NET](Programlama/CSharp-DotNet/) | C# dili, ASP.NET Core Web API, EF Core, mimari desenler, mesajlaşma, test, DevOps, Blazor/MAUI, Aspire ve NuGet kütüphaneleri. |
 | [Java](Programlama/Java/) | Java dili, Spring Boot, JPA/Hibernate ve mesajlaşma, Maven/Gradle/JUnit ekosistemi; ilk dil olarak da okunabilir, C#'tan geliyorsan .NET karşılıkları ek bilgi olarak verilmiştir. |
-| [JavaScript / TypeScript](Programlama/JavaScript-TypeScript/) | JavaScript dili, TypeScript tip sistemi, React ve Vite/Next.js gibi ekosistem araçları. |
+| [JavaScript / TypeScript](Programlama/JavaScript-TypeScript/) | JavaScript dili, TypeScript tip sistemi, React ve Vite/Next.js gibi ekosistem araçları; React · Next.js · React Native yol haritası, Türkçe eğitimler, kurulum ve yayınlama, kütüphane seçimi. |
 | [HTML / CSS](Programlama/HTML-CSS/) | Web'in temel katmanı: semantik HTML, formlar, erişilebilirlik; CSS kutu modeli, flexbox, grid ve responsive tasarım. |
 | [Python](Programlama/Python/) | Dil temelleri, veri bilimi ve yapay zekâ yığını, web çatıları, otomasyon ve test. |
 | [Go](Programlama/Go/) | Sade sözdizimi, goroutine/channel eşzamanlılık modeli, standart kütüphane ve bulut araçlarındaki yeri. |

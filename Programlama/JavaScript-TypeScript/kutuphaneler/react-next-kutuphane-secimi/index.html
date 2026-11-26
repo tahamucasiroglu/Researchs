@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>React · Next.js · React Native: Kütüphaneler ve Repolar</title>
+<meta name="description" content="React, Next.js ve React Native için kanıtlı kütüphane seçimi ve önerilen yığın.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap">
+<link rel="stylesheet" href="../../../../assets/style.css">
+<style>
+  .content .ozet { border-left: 3px solid var(--accent); background: var(--accent-wash); padding: .6rem .9rem; margin: 1rem 0; border-radius: var(--radius); }
+  .content .ozet::before { content: "Özet: "; font-weight: 600; color: var(--accent-ink); }
+  .content .kural { border: 1px solid var(--accent); background: var(--paper-raise); padding: .6rem .9rem; margin: 1rem 0; border-radius: var(--radius); }
+  .content .dikkat { border-left: 3px solid var(--flag); background: var(--flag-wash); padding: .6rem .9rem; margin: 1rem 0; border-radius: var(--radius); }
+  .content .dikkat::before { content: "Dikkat: "; font-weight: 600; color: var(--flag); }
+  .content .tr { color: var(--ink-soft); font-style: italic; }
+  .content .en { font-weight: 600; }
+  .content .dogru { color: var(--accent); font-weight: 600; }
+  .content .yanlis { color: var(--flag); text-decoration: line-through; }
+  .content .iki-sutun { columns: 2; column-gap: 1.4rem; }
+  .content .uc-sutun { columns: 3; column-gap: 1.1rem; }
+  .content .iki-sutun li, .content .uc-sutun li { break-inside: avoid; }
+  .content details.soru { border: 1px dashed var(--rule-strong); padding: .35rem .7rem; margin: .4rem 0; border-radius: var(--radius); }
+  .content details.soru summary { cursor: pointer; font-weight: 600; }
+  .content .cevap { color: var(--accent); }
+  .content .etiket { display: inline-block; font-family: var(--f-mono); font-size: .72rem; padding: 0 .35rem; border: 1px solid var(--rule-strong); border-radius: var(--radius); color: var(--ink-soft); }
+  .content pre { margin: 1rem 0 1.4rem; padding: .9rem 1rem; background: var(--paper-sink); border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: var(--radius); overflow-x: auto; font-size: .82rem; line-height: 1.5; }
+  .content pre code { background: none; border: 0; padding: 0; font-size: inherit; white-space: pre; }
+  .content table.data th { text-transform: none; }
+  @media (max-width: 640px) { .content .iki-sutun, .content .uc-sutun { columns: 1; } }
+  @media print { .content details.soru > * { display: block; } }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <button class="iconbtn" type="button" data-menu-toggle aria-expanded="false" aria-controls="sidebar">İÇİNDEKİLER</button>
+  <span class="topbar__title">React / Next Kütüphane Seçimi</span>
+</div>
+
+<div class="layout">
+
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="../../index.html">
+      <span class="brand__mark">Programlama · JavaScript / TypeScript</span>
+      <span class="brand__name">JavaScript ve TypeScript Anahtar Listesi</span>
+      <span class="brand__sub">JS → TS → React → Araçlar</span>
+    </a>
+
+    <nav aria-label="Bölümler">
+      <div class="nav-group">
+        <div class="nav-group__title">Başlangıç</div>
+        <ul class="nav-list">
+          <li><a class="nav-item" href="../../index.html"><span class="nav-num">00</span><span>Genel Bakış</span></a></li>
+        </ul>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-group__title">Dil</div>
+        <ul class="nav-list">
+          <li><a class="nav-item" href="../../01-javascript/index.html"><span class="nav-num">01</span><span>JavaScript</span></a></li>
+          <li><a class="nav-item" href="../../02-typescript/index.html"><span class="nav-num">02</span><span>TypeScript</span></a></li>
+        </ul>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-group__title">Kütüphane ve araçlar</div>
+        <ul class="nav-list">
+          <li><a class="nav-item" href="../../03-react/index.html"><span class="nav-num">03</span><span>React</span></a></li>
+          <li><a class="nav-item" href="../../04-ekosistem-ve-araclar/index.html"><span class="nav-num">04</span><span>Ekosistem ve Araçlar</span></a></li>
+          <li><a class="nav-item" href="../../05-react-next-yol-haritasi/index.html"><span class="nav-num">05</span><span>React · Next.js Yol Haritası</span></a></li>
+          <li><a class="nav-item" href="../../06-turkce-egitimler/index.html"><span class="nav-num">06</span><span>Türkçe Eğitimler</span></a></li>
+          <li><a class="nav-item" href="../../07-kurulum-ve-yayinlama/index.html"><span class="nav-num">07</span><span>Kurulum ve Yayınlama</span></a></li>
+        </ul>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-group__title">Kütüphaneler</div>
+        <ul class="nav-list">
+          <li><a class="nav-item" href="../../kutuphaneler/index.html"><span class="nav-num">08</span><span>Kütüphaneler</span></a></li>
+          <li><a class="nav-item" href="../../kutuphaneler/image-to-pixel/index.html"><span class="nav-num">·</span><span>Image-to-Pixel</span></a></li>
+          <li><a class="nav-item" href="index.html"><span class="nav-num">·</span><span>React / Next Kütüphane Seçimi</span></a></li>
+        </ul>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-group__title">Diğer dosyalar</div>
+        <ul class="nav-list">
+          <li><a class="nav-item" href="../../../index.html"><span class="nav-num">&larr;</span><span>Programlama (ana sayfa)</span></a></li>
+          <li><a class="nav-item" href="../../../HTML-CSS/index.html"><span class="nav-num">&larr;</span><span>HTML ve CSS</span></a></li>
+          <li><a class="nav-item" href="../../../CSharp-DotNet/index.html"><span class="nav-num">&larr;</span><span>.NET</span></a></li>
+          <li><a class="nav-item" href="../../../Java/index.html"><span class="nav-num">&larr;</span><span>Java</span></a></li>
+          <li><a class="nav-item" href="../../../Python/index.html"><span class="nav-num">&larr;</span><span>Python</span></a></li>
+          <li><a class="nav-item" href="../../../Go/index.html"><span class="nav-num">&larr;</span><span>Go</span></a></li>
+          <li><a class="nav-item" href="../../../Rust/index.html"><span class="nav-num">&larr;</span><span>Rust</span></a></li>
+          <li><a class="nav-item" href="../../../Blockchain/index.html"><span class="nav-num">&larr;</span><span>Blockchain</span></a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="sidebar__foot">
+Sıralı bir yol haritası: React'a doğrudan atlamak yerine altındaki dili kurar. Anlatım yok, araştırma başlığı var. Ön koşul: HTML ve CSS bölümü.
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="wrap">
+
+      <header class="page-head">
+        <div class="eyebrow">Kütüphaneler · Seçim rehberi</div>
+        <h1 class="page-title">React, Next.js ve React Native için <em>kütüphane seçimi</em></h1>
+        <p class="lede">Kurum içi bir uygulama (örnek senaryo) için React / Next.js / React Native kütüphane seçimi: lisans, son commit ve yıldız kanıtlı karşılaştırma, önerilen yığın ve resmî olmayan mesajlaşma kütüphanelerindeki hesap kapatma riski.</p>
+        <div class="head-meta">Araştırma tarihi 26 Kasım 2026 &middot; Lisans ve bakım durumu değişir; kullanmadan önce depodan doğrula</div>
+      </header>
+
+      <div class="content">
+
+<h2 id="01-onerilen-yigin"><span class="h-num">§ 1</span>Önerilen hazır yığın (yeni projeye buradan başla)</h2>
+<p class="ozet">Web: <b>Next.js 16 + shadcn/ui (Radix + Tailwind 4) + React Hook Form/Zod + TanStack Query/Table + Zustand + Recharts + react-big-calendar + date-fns + Better Auth + Prisma 7 + next-intl + Vercel AI SDK</b>. Mobil: <b>Expo SDK 58 (Expo Router) + NativeWind + aynı TanStack Query/Zod/Zustand</b>. Hepsi MIT/Apache, hepsi son 3 ayda sürüm çıkardı, hepsi React 19 peer aralığında. WhatsApp için yalnız <b>resmî Cloud API</b>; Baileys / whatsapp-web.js <b>yasak</b>.</p>
+<p>Veriler 26 Kas 2026'da toplandı: yıldız / lisans / son push = GitHub REST API (<code>api.github.com</code>, search + repos), sürüm / tarih / peer = <code>npm view</code>. "Son push" depoya herhangi bir dala yapılan son gönderimdir (≈ son commit). Örnekler tek bir örnek senaryo üzerinden verilir: bir kurumun (ör. bir hastanenin) iç yazılımı.</p>
+
+<h3>1.1 Tek tablo — web (Next.js)</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>İş</th><th>Paket (sürüm, 26 Kas)</th><th>Lisans</th><th>Neden</th></tr></thead>
+<tr><td>Çerçeve</td><td>next 16.4.6 · react 19.3.1</td><td>MIT</td><td>Rehberin temel aldığı çerçeve</td></tr>
+<tr><td>UI</td><td>shadcn CLI 4.23.1 → radix-ui 1.8.1, lucide-react 1.81.0, sonner 2.0.8</td><td>MIT / ISC</td><td>Kod projeye kopyalanır, kilit yok; erişilebilir (Radix)</td></tr>
+<tr><td>Stil</td><td>tailwindcss 4.3.5</td><td>MIT</td><td>create-next-app varsayılanı</td></tr>
+<tr><td>Form</td><td>react-hook-form 7.92.0 · zod 4.6.7 · @hookform/resolvers 7.0.9</td><td>MIT</td><td>Aynı Zod şeması istemci + Server Action'da</td></tr>
+<tr><td>Veri (istemci)</td><td>@tanstack/react-query 5.108.4</td><td>MIT</td><td>Önbellek, yeniden deneme, hasta arama</td></tr>
+<tr><td>URL durumu</td><td>nuqs 2.10.3</td><td>MIT</td><td>Arama filtreleri URL'de (paylaşılabilir)</td></tr>
+<tr><td>Durum</td><td>zustand 5.1.0</td><td>MIT</td><td>Küçük, sağlayıcı (Provider) gerektirmez</td></tr>
+<tr><td>Tablo</td><td>@tanstack/react-table 9.3.1</td><td>MIT</td><td>shadcn "data table" bununla kurulur</td></tr>
+<tr><td>Grafik</td><td>recharts 3.11.1 (shadcn chart)</td><td>MIT</td><td>Dashboard kartları</td></tr>
+<tr><td>Takvim</td><td>react-big-calendar 1.20.0</td><td>MIT</td><td>Doktor sütunları (resources) ücretsiz</td></tr>
+<tr><td>Tarih</td><td>date-fns 4.4.0 · @date-fns/tz 1.5.0</td><td>MIT</td><td><code>tr</code> yereli, Europe/Istanbul</td></tr>
+<tr><td>Kimlik</td><td>better-auth 1.7.28</td><td>MIT</td><td>Self-host, veri kendi DB'de (KVKK)</td></tr>
+<tr><td>ORM</td><td>prisma / @prisma/client 7.10.1 (SABİTLE) · @prisma/adapter-pg</td><td>Apache-2.0</td><td>PostgreSQL + SQL Server; Oracle YOK → <code>oracledb</code></td></tr>
+<tr><td>i18n</td><td>next-intl 4.16.2</td><td>MIT</td><td>TR/EN/RU/DE, App Router uyumlu</td></tr>
+<tr><td>AI</td><td>ai 7.0.183 · @ai-sdk/react · @ai-sdk/anthropic / @ai-sdk/openai</td><td>Apache-2.0</td><td>Sağlayıcı değiştirmek tek satır</td></tr>
+<tr><td>Test</td><td>vitest 5.1.2 · @testing-library/react 16.3.3 · @playwright/test 1.65.1</td><td>MIT / Apache</td><td>Birim + bileşen + uçtan uca</td></tr>
+</table></div>
+<pre>npx create-next-app@latest ornek-panel
+cd ornek-panel
+npx shadcn@latest init
+npx shadcn@latest add button input form table dialog calendar chart sonner
+npm i react-hook-form zod @hookform/resolvers @tanstack/react-query @tanstack/react-table zustand nuqs recharts react-big-calendar date-fns @date-fns/tz better-auth next-intl ai @ai-sdk/react @ai-sdk/anthropic
+npm i prisma@7.10.1 @prisma/client@7.10.1 @prisma/adapter-pg@7.10.1 pg
+npm i -D vitest @testing-library/react @testing-library/dom jsdom @playwright/test</pre>
+<div class="dikkat"><code>npm i prisma</code> sürümsüz yazılırsa <b>8.0.0-rc.36</b> (aday sürüm) gelir; npm'de <code>latest</code> etiketi şu an RC'ye bakıyor. Mutlaka <code>@7.10.1</code> yaz.</div>
+
+<h3>1.2 Tek tablo — mobil (Expo)</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>İş</th><th>Paket</th><th>Not</th></tr></thead>
+<tr><td>Çerçeve + yönlendirme</td><td>expo 58 · expo-router 58.0.33 · react-native 0.88</td><td>create-expo-app şablonunda gelir</td></tr>
+<tr><td>Stil</td><td>nativewind 4.2.7 (+ tailwindcss 3.x)</td><td>v5 yalnız RC (Tailwind 4 ister); kararlı v4 kullan</td></tr>
+<tr><td>Animasyon</td><td>react-native-reanimated 4.8.0</td><td>peer: RN 0.87–0.89</td></tr>
+<tr><td>Bildirim / güvenli depo / dil</td><td>expo-notifications · expo-secure-store · expo-localization</td><td><code>npx expo install</code> ile (SDK'ya uygun sürüm)</td></tr>
+<tr><td>Ortak</td><td>@tanstack/react-query · zod · react-hook-form · zustand · date-fns · i18next + react-i18next</td><td>Web'le aynı bilgi</td></tr>
+<tr><td>Test</td><td>jest-expo 58.0.16 · @testing-library/react-native 14.1.0</td><td>Expo'da Jest varsayılan</td></tr>
+</table></div>
+<pre>npx create-expo-app@latest ornek-mobil
+cd ornek-mobil
+npx expo install expo-notifications expo-secure-store expo-localization
+npm i @tanstack/react-query zod react-hook-form zustand date-fns i18next react-i18next nativewind
+npm i -D tailwindcss@3 jest-expo @testing-library/react-native</pre>
+
+<h3>1.3 En önemli uyarılar</h3>
+<ul>
+<li><b>WhatsApp:</b> Baileys ve whatsapp-web.js resmî değil; kendi README'leri "engellenmeyeceğiniz garanti değil / WhatsApp bot ve resmî olmayan istemcilere izin vermez" diyor. Kurumun hattı (ör. bir hastanenin randevu hattı) banlanırsa iletişim kesilir → yalnız <b>WhatsApp Cloud API</b> (Bölüm 8).</li>
+<li><b>Oracle:</b> Prisma Oracle'ı desteklemiyor (istek #2853 "not planned" kapatıldı, 6 Ara 2024); Drizzle'da da Oracle sürücüsü yok. Oracle'a <code>oracledb</code> (Oracle'ın resmî sürücüsü) ya da mevcut .NET API üzerinden gidilir (Bölüm 6).</li>
+<li><b>"Ücretsiz çekirdek + ücretli Pro":</b> AG Grid Enterprise, MUI X Pro/Premium, FullCalendar premium (resource-timeline), react-admin Enterprise — ücretli kısma yanlışlıkla bağımlı olma.</li>
+<li><b>Bakımsız:</b> Tremor (npm paketi son sürüm 13 Oca 2025; peer yalnız React 18), Soketi (AGPL, son push 3 Mar 2025), Meta'nın WhatsApp Node SDK'sı (arşivli, 2023). Telegraf'ın son sürümü 29 Şub 2024 → grammY.</li>
+<li><b>KVKK:</b> Sağlık verisi özel nitelikli kişisel veridir. Clerk (SaaS), yurt dışı AI API'leri ve barındırılan gerçek zamanlı servisler veriyi yurt dışına taşır; hasta verisi göndermeden önce kurumun uyum ekibine sor. Self-host seçenekleri her kategoride ayrıca belirtildi.</li>
+</ul>
+
+<h2 id="02-yontem-ve-awesome-listeler"><span class="h-num">§ 2</span>Yöntem ve "awesome" listeler</h2>
+<p class="ozet">Awesome listeler <b>keşif</b> için iyidir, <b>seçim</b> için değil: içlerinde yıllardır güncellenmeyen paketler de durur. Her adayı ayrıca yıldız + lisans + son push + son npm sürümü + React 19 peer aralığıyla süzdük. 12 aydan uzun süredir push yoksa (26 Kas 2025 öncesi) <b>bakımsız</b>.</p>
+
+<h3>2.1 Ölçütler</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Ölçüt</th><th>Nereden</th><th>Eşik</th></tr></thead>
+<tr><td>Yıldız, lisans, son push, arşiv</td><td>GitHub REST API (search/repositories, repos/…)</td><td>Arşivli ya da &gt;12 ay push yok → ele</td></tr>
+<tr><td>Son sürüm ve tarihi, npm lisansı</td><td><code>npm view &lt;paket&gt; version license time</code></td><td>&gt;12 ay sürüm yok → "sürüm bakımsız" notu</td></tr>
+<tr><td>React 19 / Next 16 / RN uyumu</td><td><code>peerDependencies</code></td><td>Peer aralığında React 19 yoksa → uyarı</td></tr>
+<tr><td>Haftalık indirme</td><td>api.npmjs.org/downloads (son hafta)</td><td>Yalnız bilgi; seçimde ikincil</td></tr>
+<tr><td>Lisans</td><td>GitHub + npm</td><td>MIT/Apache/ISC serbest; AGPL ve "Commercial / SEE LICENSE" → dikkat</td></tr>
+</table></div>
+
+<h3>2.2 Kaynak listeler</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Ad</th><th>Ne işe yarar</th><th>Lisans</th><th>Yıldız</th><th>Son push</th><th>Durum</th><th>Not</th></tr></thead>
+<tr><td><a href="https://github.com/enaqx/awesome-react">enaqx/awesome-react</a></td><td>React ekosistemi genel liste</td><td>tespit edilmedi</td><td>75,4k</td><td>2026-09-04</td><td>Bakımlı</td><td>İlk bakılacak yer; kategoriler geniş</td></tr>
+<tr><td><a href="https://github.com/brillout/awesome-react-components">brillout/awesome-react-components</a></td><td>Bileşen kataloğu (tablo, takvim, grafik…)</td><td>CC0-1.0</td><td>49,0k</td><td>2026-01-26</td><td>Yavaş (10 ay)</td><td>Bileşen bulmak için en iyisi; eski girdileri ayrıca kontrol et</td></tr>
+<tr><td><a href="https://github.com/jondot/awesome-react-native">jondot/awesome-react-native</a></td><td>React Native bileşen, araç, haber</td><td>tespit edilmedi</td><td>35,7k</td><td>2026-08-26</td><td>Bakımlı</td><td>Expo öncesi döneme ait çok girdi var</td></tr>
+<tr><td><a href="https://github.com/unicodeveloper/awesome-nextjs">unicodeveloper/awesome-nextjs</a></td><td>Next.js kaynak, şablon, örnek</td><td>tespit edilmedi</td><td>11,1k</td><td>2026-11-02</td><td>Bakımlı</td><td>Pages Router dönemi içerik çok; App Router olanları seç</td></tr>
+</table></div>
+<div class="dikkat">GitHub "lisans tespit edilmedi" = depoda tanınan LICENSE dosyası yok. Liste okumak için sorun değil; içerik kopyalanmaz.</div>
+
+<h3>2.3 Bu kitapta "durum" etiketleri</h3>
+<p><span class="etiket">Önerilen</span> ilk seçim · <span class="etiket">Alternatif</span> geçerli ama ikinci · <span class="etiket">Dikkat</span> lisans / uyumsuzluk / yasal risk · <span class="etiket">Bakımsız</span> &gt;12 ay push yok ya da arşivli.</p>
+
+<h2 id="03-arayuz-ve-stil"><span class="h-num">§ 3</span>Arayüz bileşenleri ve stil</h2>
+<p class="ozet"><b>shadcn/ui</b> paket değil, bileşen kodunu projene kopyalayan bir CLI; altında <b>Radix</b> (erişilebilirlik) ve <b>Tailwind</b> (stil) var. Next 16 Server Component modeline en sorunsuz uyan yol bu. Hazır, "tak çalıştır" kurumsal kit istenirse <b>Mantine</b> (React 19.2+ şart) ya da <b>Ant Design</b>.</p>
+
+<h3>3.1 Bileşen kütüphaneleri</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Ad</th><th>Ne işe yarar</th><th>Lisans</th><th>Yıldız</th><th>Son push</th><th>Durum</th><th>Not</th></tr></thead>
+<tr><td><a href="https://github.com/shadcn-ui/ui">shadcn-ui/ui</a></td><td>Kopyala-yapıştır bileşenler (CLI <code>shadcn</code> 4.23.1)</td><td>MIT</td><td>129,2k</td><td>2026-11-26</td><td><span class="etiket">Önerilen</span></td><td>Tablo, form, takvim, grafik blokları hazır; kod senin</td></tr>
+<tr><td><a href="https://github.com/radix-ui/primitives">radix-ui/primitives</a></td><td>Stilsiz, erişilebilir temel bileşenler (<code>radix-ui</code> 1.8.1)</td><td>MIT</td><td>19,6k</td><td>2026-10-14</td><td>Önerilen (shadcn içinde)</td><td>Peer: React 16.8–19; doğrudan kullanmaya gerek yok</td></tr>
+<tr><td><a href="https://github.com/mantinedev/mantine">mantinedev/mantine</a></td><td>Tam donanımlı kit + hook'lar, tarih seçici (<code>@mantine/core</code> 9.8.2)</td><td>MIT</td><td>32,0k</td><td>2026-11-23</td><td><span class="etiket">Alternatif</span></td><td>Peer <b>react ^19.2</b> — eski React'ta kurulmaz</td></tr>
+<tr><td><a href="https://github.com/mui/material-ui">mui/material-ui</a></td><td>Material Design kit (<code>@mui/material</code> 9.6.0)</td><td>MIT</td><td>99,4k</td><td>2026-11-26</td><td>Alternatif</td><td>App Router için <code>@mui/material-nextjs</code> 9.6.0 gerekir; görünüm "Google" kokar</td></tr>
+<tr><td><a href="https://github.com/ant-design/ant-design">ant-design/ant-design</a></td><td>Kurumsal/admin kit, zengin tablo-form (<code>antd</code> 6.7.2)</td><td>MIT</td><td>100,4k</td><td>2026-11-26</td><td>Alternatif</td><td>App Router için <code>@ant-design/nextjs-registry</code> 1.3.0; tr_TR yereli var</td></tr>
+</table></div>
+
+<h3>3.2 Stil ve yardımcılar</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Ad</th><th>Ne işe yarar</th><th>Lisans</th><th>Yıldız</th><th>Son push</th><th>Durum</th><th>Not</th></tr></thead>
+<tr><td><a href="https://github.com/tailwindlabs/tailwindcss">tailwindlabs/tailwindcss</a></td><td>Yardımcı sınıf CSS (4.3.5)</td><td>MIT</td><td>98,8k</td><td>2026-11-25</td><td><span class="etiket">Önerilen</span></td><td>v4: yapılandırma CSS içinde (<code>@theme</code>), tailwind.config.js isteğe bağlı</td></tr>
+<tr><td>lucide-react (shadcn ikonları)</td><td>İkon seti (1.81.0)</td><td>ISC</td><td>—</td><td>npm 2026-11-26</td><td>Önerilen</td><td>Haftalık ~139 M indirme</td></tr>
+<tr><td>sonner</td><td>Bildirim (toast) (2.0.8)</td><td>MIT</td><td>—</td><td>npm 2026-08-09</td><td>Önerilen</td><td>"Randevu kaydedildi" mesajları</td></tr>
+</table></div>
+<div class="kural"><b>Seçim kuralı:</b> Tasarım dosyası verilmemişse → shadcn/ui. Çok sayıda karmaşık form/tablo ve hızlı teslim istenirse → Mantine ya da Ant Design (tek kütüphane, az kod). İki kiti <b>karıştırma</b> (iki tema sistemi, iki CSS yaklaşımı).</div>
+<div class="dikkat">MUI ve Ant Design CSS-in-JS (çalışma anında stil üretimi) kullanır; App Router'da stillerin sunucu render'ında doğru basılması için yukarıdaki ek "registry / cache provider" paketleri gerekir. shadcn/Tailwind'de bu adım yok.</div>
+
+<h2 id="04-form-veri-durum"><span class="h-num">§ 4</span>Form, veri çekme ve durum yönetimi</h2>
+<p class="ozet">Form: <b>React Hook Form + Zod</b> (shadcn Form bunu kullanır). Sunucu verisi (hasta listesi, randevular): <b>TanStack Query</b>. Paylaşılan istemci durumu (seçili şube, panel ayarı): <b>Zustand</b>. Next Server Component'te veri için kütüphane gerekmez: doğrudan <code>await</code> ORM/fetch.</p>
+
+<h3>4.1 Form ve doğrulama</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Ad</th><th>Ne işe yarar</th><th>Lisans</th><th>Yıldız</th><th>Son push</th><th>Durum</th><th>Not</th></tr></thead>
+<tr><td><a href="https://github.com/react-hook-form/react-hook-form">react-hook-form</a></td><td>Form durumu, az yeniden render (7.92.0)</td><td>MIT</td><td>44,9k</td><td>2026-11-26</td><td><span class="etiket">Önerilen</span></td><td>Peer React 16.8–19; RN'de de çalışır. ~66 M/hafta</td></tr>
+<tr><td><a href="https://github.com/colinhacks/zod">colinhacks/zod</a></td><td>Şema doğrulama + TS tipi çıkarımı (4.6.7)</td><td>MIT</td><td>44,4k</td><td>2026-11-22</td><td><span class="etiket">Önerilen</span></td><td>Aynı şema: form + Server Action + API. ~463 M/hafta</td></tr>
+<tr><td>@hookform/resolvers</td><td>RHF ↔ Zod köprüsü (7.0.9)</td><td>MIT</td><td>—</td><td>npm 2026-11-24</td><td>Önerilen</td><td><code>zodResolver(schema)</code></td></tr>
+<tr><td><a href="https://github.com/TanStack/form">TanStack/form</a></td><td>Tip güvenli başsız form (<code>@tanstack/react-form</code> 1.33.6)</td><td>MIT</td><td>6,8k</td><td>2026-11-26</td><td><span class="etiket">Alternatif</span></td><td>Daha yeni, örnek/kurs az; RHF bilinince öğrenilir</td></tr>
+</table></div>
+
+<h3>4.2 Veri çekme</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Ad</th><th>Ne işe yarar</th><th>Lisans</th><th>Yıldız</th><th>Son push</th><th>Durum</th><th>Not</th></tr></thead>
+<tr><td><a href="https://github.com/TanStack/query">TanStack/query</a></td><td>Sunucu durumu: önbellek, yeniden deneme, mutation (5.108.4)</td><td>MIT</td><td>50,7k</td><td>2026-11-26</td><td><span class="etiket">Önerilen</span></td><td>Peer React 18/19; web + RN aynı API. ~90 M/hafta</td></tr>
+<tr><td><a href="https://github.com/vercel/swr">vercel/swr</a></td><td>Hafif veri çekme hook'u (2.5.1)</td><td>MIT</td><td>32,5k</td><td>2026-10-16</td><td>Alternatif</td><td>Mutation/sonsuz liste desteği Query kadar güçlü değil</td></tr>
+<tr><td><a href="https://github.com/axios/axios">axios/axios</a></td><td>HTTP istemcisi (1.21.1)</td><td>MIT</td><td>109,5k</td><td>2026-11-26</td><td>İsteğe bağlı</td><td>Yerleşik <code>fetch</code> yeterli; interceptor (token yenileme) gerekirse</td></tr>
+<tr><td>ky</td><td>fetch üstü küçük sarmalayıcı (2.2.0)</td><td>MIT</td><td>—</td><td>npm 2026-10-09</td><td>Alternatif</td><td>axios'a hafif seçenek</td></tr>
+</table></div>
+
+<h3>4.3 Durum (state)</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Ad</th><th>Ne işe yarar</th><th>Lisans</th><th>Yıldız</th><th>Son push</th><th>Durum</th><th>Not</th></tr></thead>
+<tr><td><a href="https://github.com/pmndrs/zustand">pmndrs/zustand</a></td><td>Küçük global store (5.1.0)</td><td>MIT</td><td>59,0k</td><td>2026-11-23</td><td><span class="etiket">Önerilen</span></td><td>Provider yok; RN'de aynı. ~95 M/hafta</td></tr>
+<tr><td><a href="https://github.com/pmndrs/jotai">pmndrs/jotai</a></td><td>Atom tabanlı durum (3.0.2)</td><td>MIT</td><td>21,4k</td><td>2026-11-25</td><td>Alternatif</td><td>v3 yeni ana sürüm; eski örnekler v2</td></tr>
+<tr><td><a href="https://github.com/reduxjs/redux-toolkit">reduxjs/redux-toolkit</a></td><td>Redux'un resmî aracı + RTK Query (2.15.0)</td><td>MIT</td><td>11,2k</td><td>2026-11-26</td><td>Alternatif</td><td>Büyük ekip/kurumsal kod tabanında sık; küçük proje için ağır</td></tr>
+<tr><td>nuqs</td><td>Durumu URL sorgu parametresinde tutar (2.10.3)</td><td>MIT</td><td>—</td><td>npm 2026-11-10</td><td>Önerilen</td><td>Peer next ≥14.2; hasta arama filtresi/sayfa no için</td></tr>
+</table></div>
+<div class="kural"><b>Hangi veri nerede?</b> Sunucudan gelen veri → TanStack Query (ya da Server Component). Filtre/sayfa → URL (nuqs). Birden çok bileşenin paylaştığı arayüz durumu → Zustand. Tek bileşen → <code>useState</code>. Sunucu verisini Zustand'a kopyalama.</div>
+
+<h2 id="05-tablo-grafik-takvim-tarih"><span class="h-num">§ 5</span>Tablo, grafik, takvim ve tarih</h2>
+<p class="ozet">Hasta listesi: <b>TanStack Table</b> (shadcn data table). Dashboard: <b>Recharts</b> (shadcn chart). Randevu takvimi: <b>react-big-calendar</b> (doktor sütunu ücretsiz). Tarih: <b>date-fns</b> + <code>@date-fns/tz</code>. Bu kategorideki en büyük tuzak <b>"community ücretsiz, enterprise ücretli"</b> ayrımı.</p>
+
+<h3>5.1 Tablo / data grid</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Ad</th><th>Ne işe yarar</th><th>Lisans</th><th>Yıldız</th><th>Son push</th><th>Durum</th><th>Not</th></tr></thead>
+<tr><td><a href="https://github.com/TanStack/table">TanStack/table</a></td><td>Başsız tablo mantığı: sıralama, filtre, sayfalama (<code>@tanstack/react-table</code> 9.3.1)</td><td>MIT</td><td>28,6k</td><td>2026-11-24</td><td><span class="etiket">Önerilen</span></td><td>v9.0.0: 4 Ağu 2026 — çoğu örnek/eğitim hâlâ v8 (shadcn-admin v8 kullanıyor). Büyük liste: <code>@tanstack/react-virtual</code></td></tr>
+<tr><td><a href="https://github.com/ag-grid/ag-grid">ag-grid/ag-grid</a></td><td>Hazır kurumsal grid (36.3.0)</td><td>Community MIT · <b>Enterprise ticari</b></td><td>15,7k</td><td>2026-11-26</td><td><span class="etiket">Dikkat</span></td><td><code>ag-grid-enterprise</code> npm lisansı "Commercial"; gruplama, sunucu taraflı satır modeli, Excel dışa aktarma ücretli tarafta</td></tr>
+<tr><td><a href="https://github.com/mui/mui-x">mui/mui-x</a></td><td>MUI Data Grid / Date Pickers (9.18.0)</td><td><code>x-data-grid</code> MIT · <b>Pro/Premium ticari</b></td><td>5,9k</td><td>2026-11-26</td><td>Dikkat</td><td><code>x-data-grid-pro</code> "SEE LICENSE IN LICENSE"; yalnız MUI kullanıyorsan anlamlı</td></tr>
+</table></div>
+
+<h3>5.2 Grafik / dashboard</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Ad</th><th>Ne işe yarar</th><th>Lisans</th><th>Yıldız</th><th>Son push</th><th>Durum</th><th>Not</th></tr></thead>
+<tr><td><a href="https://github.com/recharts/recharts">recharts/recharts</a></td><td>React + D3 bileşen grafikleri (3.11.1)</td><td>MIT</td><td>27,8k</td><td>2026-11-26</td><td><span class="etiket">Önerilen</span></td><td>shadcn <code>chart</code> bunun üstünde; peer React 16.8–19. ~69 M/hafta</td></tr>
+<tr><td><a href="https://github.com/apache/echarts">apache/echarts</a> + <a href="https://github.com/hustcc/echarts-for-react">echarts-for-react</a></td><td>Çok büyük veri, ısı haritası, gösterge (6.1.0 / 3.1.0)</td><td>Apache-2.0 / MIT</td><td>67,8k / 5,0k</td><td>2026-11-25 / 2026-11-17</td><td>Alternatif</td><td>Binlerce noktalı canlı grafik gerekirse; Canvas tabanlı</td></tr>
+<tr><td><a href="https://github.com/tremorlabs/tremor-npm">tremorlabs/tremor-npm</a> (<code>@tremor/react</code>)</td><td>Dashboard bileşenleri (3.18.7)</td><td>Apache-2.0</td><td>16,5k</td><td>2025-01-13</td><td><span class="etiket">Bakımsız</span></td><td>Son sürüm 13 Oca 2025; peer <b>yalnız react ^18</b> → React 19'da peer hatası</td></tr>
+<tr><td><a href="https://github.com/tremorlabs/tremor">tremorlabs/tremor</a></td><td>Tremor'un kopyala-yapıştır sürümü</td><td>Apache-2.0</td><td>3,7k</td><td>2025-10-10</td><td>Bakımsız</td><td>13,5 aydır push yok; tasarımına ilham için bakılabilir</td></tr>
+</table></div>
+
+<h3>5.3 Takvim / randevu</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Ad</th><th>Ne işe yarar</th><th>Lisans</th><th>Yıldız</th><th>Son push</th><th>Durum</th><th>Not</th></tr></thead>
+<tr><td><a href="https://github.com/jquense/react-big-calendar">react-big-calendar</a> (artık bigcalendar/react-big-calendar)</td><td>Ay/hafta/gün görünümü, sürükle-bırak eklentisi (1.20.0)</td><td>MIT</td><td>8,8k</td><td>2026-06-01</td><td><span class="etiket">Önerilen</span></td><td><code>resources</code> ile doktor başına sütun ücretsiz; date-fns/dayjs yerelleştiricisi; peer React 16.14–19. Tempo yavaş (6 ay)</td></tr>
+<tr><td><a href="https://github.com/fullcalendar/fullcalendar">fullcalendar/fullcalendar</a></td><td>En olgun takvim (<code>@fullcalendar/react</code> 7.1.5)</td><td>Çekirdek MIT · <b>premium ayrı lisans</b></td><td>20,8k</td><td>2026-11-12</td><td>Alternatif / Dikkat</td><td><code>@fullcalendar/resource-timeline</code> lisansı "SEE LICENSE IN LICENSE.md" (MIT değil) — kaynak/doktor zaman çizelgesi ücretli tarafta</td></tr>
+<tr><td><a href="https://github.com/schedule-x/schedule-x">schedule-x/schedule-x</a></td><td>Modern takvim (<code>@schedule-x/react</code> 4.1.0)</td><td>MIT</td><td>2,6k</td><td>2026-11-25</td><td>Alternatif</td><td>React paketi son sürüm 21 Oca 2026; ücretli eklenti olup olmadığı <b>doğrulanmadı</b></td></tr>
+</table></div>
+<div class="kural">Basit "doktor + gün + boş saat" randevusu için takvim kütüphanesi şart değil: shadcn <code>calendar</code> (gün seçici) + saat düğmeleri ızgarası yeterli ve küçük projede daha temiz görünür. Haftalık doktor ajandası gerekiyorsa react-big-calendar.</div>
+
+<h3>5.4 Tarih</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Ad</th><th>Ne işe yarar</th><th>Lisans</th><th>Yıldız</th><th>Son push</th><th>Durum</th><th>Not</th></tr></thead>
+<tr><td><a href="https://github.com/date-fns/date-fns">date-fns/date-fns</a></td><td>Fonksiyon tabanlı tarih araçları (4.4.0) + <code>@date-fns/tz</code> 1.5.0</td><td>MIT (npm)</td><td>36,7k</td><td>2026-10-26</td><td><span class="etiket">Önerilen</span></td><td>Ağaç sallanır (yalnız kullandığın gelir); <code>tr</code>, <code>ru</code>, <code>de</code> yerelleri var</td></tr>
+<tr><td><a href="https://github.com/iamkun/dayjs">iamkun/dayjs</a></td><td>Moment benzeri 2 kB API (1.11.23)</td><td>MIT</td><td>48,6k</td><td>2026-11-06</td><td>Alternatif</td><td>Ant Design ile gelir; saat dilimi eklentiyle</td></tr>
+</table></div>
+<div class="dikkat">Randevu saatlerini veritabanında UTC (<code>timestamptz</code>) sakla, ekranda <code>Europe/Istanbul</code> göster. Sağlık turizmi hastası farklı saat diliminden bakabilir.</div>
+
+<h2 id="06-kimlik-orm-veritabani"><span class="h-num">§ 6</span>Kimlik doğrulama, ORM ve veritabanı sürücüleri</h2>
+<p class="ozet">Kimlik: <b>Better Auth</b> (self-host, kullanıcı tablosu kendi DB'nde; Auth.js ekibi Eyl 2025'te ona katıldı). ORM: <b>Prisma 7.10.1</b> (PostgreSQL + SQL Server; sürüm sabitlenmeli) ya da daha hafif <b>Drizzle</b>. <b>Oracle'ı ikisi de desteklemiyor</b> → kurumun mevcut Oracle veritabanına (ör. bir hastanenin HBYS'si) <code>oracledb</code> ile ya da .NET API üzerinden gidilir.</p>
+
+<h3>6.1 Kimlik doğrulama</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Ad</th><th>Ne işe yarar</th><th>Lisans</th><th>Yıldız</th><th>Son push</th><th>Durum</th><th>Not</th></tr></thead>
+<tr><td><a href="https://github.com/better-auth/better-auth">better-auth/better-auth</a></td><td>E-posta/şifre, OAuth, 2FA, organizasyon/rol eklentileri (1.7.28)</td><td>MIT</td><td>30,9k</td><td>2026-11-26</td><td><span class="etiket">Önerilen</span></td><td>Peer next 14–16, React 18/19; Prisma/Drizzle/Kysely bağdaştırıcısı. Vercel'e katıldı (7 Tem 2026), lisans MIT kaldı</td></tr>
+<tr><td><a href="https://github.com/nextauthjs/next-auth">nextauthjs/next-auth</a> (Auth.js)</td><td>OAuth ağırlıklı oturum (latest 4.24.15, v5 = 5.0.0-beta.32)</td><td>ISC</td><td>28,4k</td><td>2026-07-22</td><td>Alternatif</td><td>v5 hâlâ beta; ekip Better Auth'a katıldı → yeni projede ikinci tercih. 4 aydır push yok</td></tr>
+<tr><td><a href="https://github.com/clerk/javascript">clerk/javascript</a></td><td>Barındırılan (SaaS) kimlik + hazır UI (<code>@clerk/nextjs</code> 7.10.10)</td><td>SDK MIT · <b>servis ücretli</b></td><td>1,8k</td><td>2026-11-26</td><td><span class="etiket">Dikkat</span></td><td>Kullanıcı verisi Clerk sunucularında (yurt dışı) → sağlık verisi/KVKK için uygun değil; demo için en hızlısı</td></tr>
+</table></div>
+<div class="dikkat"><b>KVKK:</b> Sağlık verisi "özel nitelikli kişisel veri" (KVKK m.6), yurt dışı aktarım ayrı şartlara bağlı (m.9). Personel girişi bile olsa kimlik verisini kurum içinde tutan self-host çözüm (Better Auth) savunması kolay seçimdir. Kurum zaten Active Directory / Entra ID kullanıyorsa Better Auth'un OAuth/OIDC sağlayıcısıyla bağlanılır.</div>
+
+<h3>6.2 ORM</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Ad</th><th>Ne işe yarar</th><th>Lisans</th><th>Yıldız</th><th>Son push</th><th>Durum</th><th>Not</th></tr></thead>
+<tr><td><a href="https://github.com/prisma/prisma">prisma/prisma</a> (artık prisma/orm)</td><td>Şema dosyası + üretilen tip güvenli istemci (kararlı 7.10.1)</td><td>Apache-2.0</td><td>47,8k</td><td>2026-11-26</td><td><span class="etiket">Önerilen</span></td><td>PostgreSQL <code>@prisma/adapter-pg</code>, SQL Server <code>@prisma/adapter-mssql</code> (7.10.1). npm <code>latest</code> = 8.0.0-rc.36 → <b>sürüm sabitle</b></td></tr>
+<tr><td><a href="https://github.com/drizzle-team/drizzle-orm">drizzle-team/drizzle-orm</a></td><td>SQL'e yakın, TS ile şema (0.45.4)</td><td>Apache-2.0</td><td>36,4k</td><td>2026-11-25</td><td>Alternatif</td><td>Kararlı sürüm: PostgreSQL/MySQL/SQLite. SQL Server yalnız 1.0 beta'da (1.0.0-beta.22 peer'inde <code>mssql</code>)</td></tr>
+<tr><td>TypeORM (<code>typeorm</code> 1.1.3) / Sequelize (6.37.8) / Kysely + <code>kysely-oracledb</code> 3.1.2</td><td>Oracle sürücüsü olan ORM / sorgu kurucular</td><td>MIT</td><td>—</td><td>npm 2026-11 / 2026-03 / 2026-11</td><td>Yalnız Oracle gerekirse</td><td>TypeORM ve Sequelize peer listesinde <code>oracledb</code> var; Kysely'nin Oracle diyalekti topluluk paketi</td></tr>
+</table></div>
+
+<h3>6.3 Veritabanı sürücüleri</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Ad</th><th>Ne işe yarar</th><th>Lisans</th><th>Yıldız</th><th>Son push</th><th>Durum</th><th>Not</th></tr></thead>
+<tr><td><a href="https://github.com/brianc/node-postgres">brianc/node-postgres</a> (<code>pg</code>)</td><td>PostgreSQL sürücüsü (8.23.1)</td><td>MIT</td><td>13,2k</td><td>2026-10-23</td><td>Önerilen</td><td>Proje kendi DB'sini gerektirirse PostgreSQL</td></tr>
+<tr><td><a href="https://github.com/oracle/node-oracledb">oracle/node-oracledb</a> (<code>oracledb</code>)</td><td>Oracle'ın resmî Node sürücüsü (26.0.0)</td><td>Apache-2.0 veya UPL-1.0</td><td>2,4k</td><td>2026-11-25</td><td><span class="etiket">Önerilen (Oracle)</span></td><td>Thin modda Oracle Instant Client gerekmez. Yalnız sunucuda (Server Component / Route Handler / Server Action) kullanılır</td></tr>
+<tr><td><a href="https://github.com/tediousjs/node-mssql">tediousjs/node-mssql</a> (<code>mssql</code>)</td><td>SQL Server sürücüsü (12.8.1)</td><td>MIT</td><td>2,3k</td><td>2026-11-24</td><td>Gerekirse</td><td>Yerelde SQL Server kuruluysa deneme kolay</td></tr>
+</table></div>
+<div class="kural"><b>Örnek senaryo — hastane ve Oracle:</b> HBYS (hastane bilgi yönetim sistemi) Oracle'daysa Next'ten doğrudan yazmak yerine <b>okuma</b> için <code>oracledb</code> ile ince bir veri katmanı (<code>import 'server-only'</code>) ya da mevcut/yeni <b>.NET API</b> (Oracle.ManagedDataAccess / EF Core Oracle sağlayıcısı) tercih edilir. Uygulamanın kendi verisi (WhatsApp mesajları, oturumlar) ayrı PostgreSQL'de Prisma ile tutulabilir.</div>
+
+<h2 id="07-gercek-zamanli-ve-i18n"><span class="h-num">§ 7</span>Gerçek zamanlı iletişim ve çok dillilik (i18n)</h2>
+<p class="ozet">Panelde "yeni WhatsApp mesajı geldi" gibi <b>tek yönlü</b> bildirim için kütüphane gerekmez: Next Route Handler'dan <b>SSE</b> (Server-Sent Events). Çift yönlü (sohbet, "yazıyor…", operatör atama) için <b>Socket.IO</b> ayrı Node sunucusunda. Ölçek/çok sunucu için self-host <b>Centrifugo</b>. Dil: web <b>next-intl</b>, mobil <b>i18next + react-i18next</b>.</p>
+
+<h3>7.1 Gerçek zamanlı</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Ad</th><th>Ne işe yarar</th><th>Lisans</th><th>Yıldız</th><th>Son push</th><th>Durum</th><th>Not</th></tr></thead>
+<tr><td>SSE (tarayıcı <code>EventSource</code> + Route Handler <code>ReadableStream</code>)</td><td>Sunucudan istemciye akış</td><td>Web standardı</td><td>—</td><td>—</td><td><span class="etiket">Önerilen</span> (tek yön)</td><td>Ek paket yok; HTTP üzerinden, proxy dostu. Kesilince tarayıcı yeniden bağlanır</td></tr>
+<tr><td><a href="https://github.com/socketio/socket.io">socketio/socket.io</a></td><td>WebSocket + yedek taşıma, oda/namespace (4.8.4)</td><td>MIT</td><td>63,3k</td><td>2026-11-23</td><td><span class="etiket">Önerilen</span> (çift yön)</td><td>Next uygulamasından ayrı Node süreci (ya da özel sunucu); çok sunucuda Redis adaptörü. RN istemcisi aynı (<code>socket.io-client</code>)</td></tr>
+<tr><td><a href="https://github.com/centrifugal/centrifugo">centrifugal/centrifugo</a></td><td>Self-host gerçek zamanlı mesaj sunucusu (Go); JS istemcisi <code>centrifuge</code> 5.8.0</td><td>Apache-2.0 (sunucu) · MIT (istemci)</td><td>11,0k</td><td>2026-11-26</td><td>Alternatif</td><td>Pusher/Ably'nin self-host karşılığı; veri kurum içinde kalır (KVKK)</td></tr>
+<tr><td><a href="https://github.com/soketi/soketi">soketi/soketi</a></td><td>Pusher uyumlu WebSocket sunucusu</td><td><b>AGPL-3.0</b></td><td>5,6k</td><td>2025-03-03</td><td><span class="etiket">Bakımsız</span></td><td>20 aydır push yok + AGPL (değiştirip ağdan sunarsan kaynağı açma yükümlülüğü) → ele</td></tr>
+</table></div>
+<div class="dikkat">Pusher / Ably barındırılan servislerdir; mesaj içeriği (hasta adı, telefon) yurt dışı sunuculardan geçer. Bildirimde yalnız kimlik (ör. <code>{"konusmaId": 42}</code>) gönder, içeriği istemci kendi API'nden çeksin — hangi taşıma kullanılırsa kullanılsın iyi bir alışkanlık.</div>
+
+<h3>7.2 i18n (TR / EN / RU / DE)</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Ad</th><th>Ne işe yarar</th><th>Lisans</th><th>Yıldız</th><th>Son push</th><th>Durum</th><th>Not</th></tr></thead>
+<tr><td><a href="https://github.com/amannn/next-intl">amannn/next-intl</a></td><td>Next App Router çevirisi, <code>[locale]</code> yönlendirme, tarih/sayı biçimi (4.16.2)</td><td>MIT</td><td>4,4k</td><td>2026-11-25</td><td><span class="etiket">Önerilen</span> (web)</td><td>Peer next 12–16; Server Component'te <code>getTranslations</code>. ~9,9 M/hafta</td></tr>
+<tr><td><a href="https://github.com/i18next/react-i18next">i18next/react-i18next</a> + i18next</td><td>Genel React/RN çevirisi (18.0.3 / 27.2.9)</td><td>MIT</td><td>10,1k</td><td>2026-11-22</td><td><span class="etiket">Önerilen</span> (mobil)</td><td>Expo'da cihaz dili <code>expo-localization</code> (58.0.5) ile</td></tr>
+</table></div>
+<div class="kural">Çeviri dosyalarını (<code>messages/tr.json</code>, <code>en.json</code>, <code>ru.json</code>, <code>de.json</code>) web ve mobilde <b>aynı anahtar yapısıyla</b> tut; tıbbi terimleri makine çevirisiyle bırakma, kurumun ilgili uzman birimine (ör. bir hastanede uluslararası hasta birimi) onaylat. Çoğul kuralları dillere göre farklıdır (Rusçada 3 biçim) — ICU <code>plural</code> kullan.</div>
+
+<h2 id="08-ai-ses-whatsapp-telegram"><span class="h-num">§ 8</span>AI / sesli asistan, WhatsApp ve Telegram</h2>
+<p class="ozet">AI sohbet/araç çağırma için <b>Vercel AI SDK</b> (<code>ai</code>) — sağlayıcı (Anthropic, OpenAI) tek satırla değişir, <code>useChat</code> akışı hazır. Sesli asistan için <b>LiveKit Agents</b> (self-host edilebilir). WhatsApp çok hat paneli <b>yalnız resmî WhatsApp Cloud API</b> ile; resmî Node SDK'sı arşivli, düz <code>fetch</code> + webhook yeterli. Telegram: <b>grammY</b>.</p>
+
+<h3>8.1 AI ve ses</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Ad</th><th>Ne işe yarar</th><th>Lisans</th><th>Yıldız</th><th>Son push</th><th>Durum</th><th>Not</th></tr></thead>
+<tr><td><a href="https://github.com/vercel/ai">vercel/ai</a> (<code>ai</code> 7.0.183, <code>@ai-sdk/react</code> 4.0.188)</td><td>Sağlayıcıdan bağımsız metin/akış/araç çağırma + React hook'ları</td><td>Apache-2.0 (npm)</td><td>28,2k</td><td>2026-11-26</td><td><span class="etiket">Önerilen</span></td><td>Sağlayıcılar: <code>@ai-sdk/anthropic</code> 4.0.110, <code>@ai-sdk/openai</code> 4.0.125. Peer React 18/19. Çok sık sürüm → sabitle</td></tr>
+<tr><td><a href="https://github.com/anthropics/anthropic-sdk-typescript">anthropics/anthropic-sdk-typescript</a> (<code>@anthropic-ai/sdk</code> 1.14.0)</td><td>Claude API resmî istemcisi</td><td>Apache-2.0</td><td>2,2k</td><td>2026-11-24</td><td>Alternatif</td><td>Sağlayıcıya özel özellik (ör. önbellek ayarları) gerekirse doğrudan</td></tr>
+<tr><td><a href="https://github.com/openai/openai-node">openai/openai-node</a> (<code>openai</code> 7.65.0)</td><td>OpenAI API resmî istemcisi (Realtime ses dahil)</td><td>Apache-2.0</td><td>11,3k</td><td>2026-11-26</td><td>Alternatif</td><td>Ses/konuşma API'leri için doğrudan</td></tr>
+<tr><td><a href="https://github.com/livekit/agents-js">livekit/agents-js</a> (<code>@livekit/agents</code> 1.11.0)</td><td>Gerçek zamanlı sesli AI ajanı (STT → LLM → TTS), telefon (SIP)</td><td>Apache-2.0</td><td>1,0k</td><td>2026-11-26</td><td>Sesli asistan için</td><td>LiveKit sunucusu self-host edilebilir; istemci <code>livekit-client</code> 2.25.0</td></tr>
+</table></div>
+<div class="dikkat">AI anahtarı yalnız sunucuda (Route Handler / Server Action); <code>NEXT_PUBLIC_</code> önekiyle asla. Hasta adı, TC kimlik no, tanı gibi veriyi yurt dışı AI API'sine göndermeden önce maskele ve kurumun KVKK onayını al.</div>
+
+<h3>8.2 WhatsApp — resmî ve resmî olmayan</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Ad</th><th>Ne işe yarar</th><th>Lisans</th><th>Yıldız</th><th>Son push</th><th>Durum</th><th>Not</th></tr></thead>
+<tr><td><a href="https://developers.facebook.com/docs/whatsapp/cloud-api">WhatsApp Cloud API</a> (Meta, HTTP)</td><td>Resmî iş mesajlaşması: gönderim <code>POST /{phone-number-id}/messages</code>, gelen mesaj webhook</td><td>Meta ticari şartları (mesaj başı ücret)</td><td>—</td><td>—</td><td><span class="etiket">Önerilen</span> (tek yasal yol)</td><td>Her hat ayrı <code>phone_number_id</code> → çok hat paneli = aynı kodda hat seçimi. 24 saat penceresi dışında yalnız onaylı şablon. Hat sayısı sınırları <b>doğrulanmadı</b></td></tr>
+<tr><td><a href="https://github.com/WhatsApp/WhatsApp-Nodejs-SDK">WhatsApp/WhatsApp-Nodejs-SDK</a> (npm <code>whatsapp</code> 0.0.5-Alpha)</td><td>Meta'nın resmî Node SDK'sı</td><td>Meta lisansı</td><td>274</td><td>2023-06-07</td><td><span class="etiket">Bakımsız</span></td><td><b>Arşivli</b>; npm son sürüm 11 Nis 2023. Kullanma — düz <code>fetch</code> yaz</td></tr>
+<tr><td><a href="https://github.com/WhiskeySockets/Baileys">WhiskeySockets/Baileys</a> (7.0.0-rc14)</td><td>WhatsApp Web protokolünü taklit eden soket istemcisi</td><td>MIT</td><td>11,7k</td><td>2026-11-22</td><td><span class="etiket">Dikkat — YASAK</span></td><td>README: "WhatsApp ile bağlantılı değil… toplu ya da otomatik mesajlaşmayı önermiyoruz"</td></tr>
+<tr><td><a href="https://github.com/pedroslopez/whatsapp-web.js">whatsapp-web.js</a> (artık wwebjs/…; 1.34.8)</td><td>Puppeteer ile WhatsApp Web'i süren kütüphane</td><td>Apache-2.0</td><td>23,0k</td><td>2026-11-24</td><td><span class="etiket">Dikkat — YASAK</span></td><td>README: "engellenmeyeceğiniz garanti değil; WhatsApp bot ve resmî olmayan istemcilere izin vermez"</td></tr>
+</table></div>
+<div class="dikkat"><b>BAN RİSKİ:</b> Baileys ve whatsapp-web.js normal bir telefon numarasını "WhatsApp Web oturumu" gibi kullanır. Bu, WhatsApp kullanım şartlarına aykırıdır; numara uyarısız kalıcı olarak kapatılabilir. Kurumun bilinen hattı (ör. bir hastanenin randevu/çağrı merkezi hattı) kapanırsa geri almak garanti değildir ve iletişim kesilir. Ayrıca mesajlar kurumun denetiminden çıkar (kayıt, KVKK). "Hızlı olsun diye Baileys" önerme; Cloud API'yi seç ve nedenini belgeleyebil.</div>
+<div class="kural"><b>Çok hat panel iskeleti:</b> <code>app/api/whatsapp/webhook/route.ts</code> — GET: <code>hub.verify_token</code> doğrula, <code>hub.challenge</code> döndür; POST: <code>X-Hub-Signature-256</code> imzasını uygulama sırrıyla doğrula, mesajı DB'ye yaz, SSE ile panele bildir. Gönderim: Server Action → <code>fetch("https://graph.facebook.com/&lt;sürüm&gt;/&lt;phone_number_id&gt;/messages")</code>. Tablolar: <code>hat</code>, <code>konusma</code>, <code>mesaj</code>, <code>operator_atama</code>.</div>
+
+<h3>8.3 Telegram</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Ad</th><th>Ne işe yarar</th><th>Lisans</th><th>Yıldız</th><th>Son push</th><th>Durum</th><th>Not</th></tr></thead>
+<tr><td><a href="https://github.com/grammyjs/grammY">grammyjs/grammY</a> (<code>grammy</code> 1.48.0)</td><td>Telegram Bot API çerçevesi (resmî Bot API üzerinde)</td><td>MIT</td><td>3,8k</td><td>2026-11-25</td><td><span class="etiket">Önerilen</span></td><td>TS öncelikli; webhook adaptörüyle Next Route Handler'da çalışır. Son sürüm 22 Kas 2026</td></tr>
+<tr><td><a href="https://github.com/telegraf/telegraf">telegraf/telegraf</a> (4.16.3)</td><td>Eski popüler bot çerçevesi</td><td>MIT</td><td>9,2k</td><td>2026-11-16</td><td>Dikkat</td><td>Repo hareketli ama npm'de son sürüm <b>29 Şub 2024</b> (33 ay) → sürüm bakımsız</td></tr>
+</table></div>
+<p>Telegram botları resmî Bot API'yi kullandığı için WhatsApp'taki ban riski yoktur (bot hesabı ayrı ve izinlidir).</p>
+
+<h2 id="09-react-native"><span class="h-num">§ 9</span>React Native (Expo) kütüphaneleri</h2>
+<p class="ozet">Expo SDK 58 (RN 0.88, yalnız New Architecture) temeldir; <b>Expo Router</b> dosya tabanlı yönlendirme verir (Next <code>app/</code> mantığına benzer). Stil için <b>NativeWind 4</b> (Tailwind bilgisi mobile taşınır). Hazır bileşen kiti gerekirse <b>gluestack-ui</b> (kopyala-yapıştır, shadcn benzeri) ya da <b>Tamagui</b>. Expo paketlerini <code>npx expo install</code> ile kur — SDK'ya uyan sürümü seçer.</p>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Ad</th><th>Ne işe yarar</th><th>Lisans</th><th>Yıldız</th><th>Son push</th><th>Durum</th><th>Not</th></tr></thead>
+<tr><td><a href="https://github.com/expo/expo">expo/expo</a> (expo-router 58.0.33)</td><td>Çerçeve + dosya tabanlı yönlendirme</td><td>MIT</td><td>53,8k</td><td>2026-11-26</td><td><span class="etiket">Önerilen</span></td><td>Expo Router expo monoreposunda; ~12 M/hafta</td></tr>
+<tr><td><a href="https://github.com/nativewind/nativewind">nativewind/nativewind</a> (4.2.7)</td><td>Tailwind sınıflarıyla RN stili</td><td>MIT</td><td>8,1k</td><td>2026-11-23</td><td><span class="etiket">Önerilen</span></td><td>v4 peer <code>tailwindcss &gt;3.3</code> (Tailwind 3). v5 = 5.0.0-rc.1, Tailwind ≥4.1.11 ister — RC, kullanma</td></tr>
+<tr><td><a href="https://github.com/gluestack/gluestack-ui">gluestack/gluestack-ui</a> (<code>@gluestack-ui/core</code> 5.0.15)</td><td>Kopyala-yapıştır RN + web bileşenleri (NativeWind tabanlı)</td><td>MIT (npm)</td><td>5,4k</td><td>2026-11-17</td><td>Alternatif</td><td>Eski <code>@gluestack-ui/themed</code> (1.1.73, son 8 Nis 2025) <b>eski nesil</b>; yeni kurulum CLI ile. Paket son sürümü 25 Haz 2026</td></tr>
+<tr><td><a href="https://github.com/tamagui/tamagui">tamagui/tamagui</a> (3.3.3)</td><td>Derleyicili stil sistemi + UI kiti (web + RN)</td><td>MIT</td><td>14,3k</td><td>2026-11-26</td><td>Alternatif</td><td>Peer React ≥19; öğrenme eğrisi dik, tek başına bir ekosistem</td></tr>
+<tr><td><a href="https://github.com/software-mansion/react-native-reanimated">software-mansion/react-native-reanimated</a> (4.8.0)</td><td>UI iş parçacığında akıcı animasyon/jest</td><td>MIT</td><td>11,1k</td><td>2026-11-26</td><td>Önerilen (gerekirse)</td><td>Peer <code>react-native 0.87–0.89</code>; worklet'ler ayrı paket <code>react-native-worklets</code> (0.14.0). Expo şablonunda gelir</td></tr>
+<tr><td>expo-notifications (58.1.10)</td><td>Push / yerel bildirim (randevu hatırlatma)</td><td>MIT</td><td>(expo)</td><td>npm 2026-11-26</td><td>Önerilen</td><td>Uzak push için geliştirme derlemesi (dev build) gerekir</td></tr>
+<tr><td>expo-secure-store (58.0.3)</td><td>Token'ı Keychain/Keystore'da saklar</td><td>MIT</td><td>(expo)</td><td>npm 2026-11-25</td><td>Önerilen</td><td>AsyncStorage'a token koyma</td></tr>
+</table></div>
+<div class="dikkat">RN 0.82'den beri eski mimari kapatılamıyor; New Architecture'ı desteklemeyen eski yerel paketler çalışmaz. Paket seçerken <a href="https://reactnative.directory">https://reactnative.directory</a> üzerindeki "New Architecture" işaretine bak.</div>
+
+<h2 id="10-test-ve-admin-sablonlari"><span class="h-num">§ 10</span>Test araçları ve admin / dashboard şablonları</h2>
+<p class="ozet">Test: <b>Vitest</b> (birim) + <b>Testing Library</b> (bileşen) + <b>Playwright</b> (uçtan uca, "randevu al" akışı). Mobilde Expo varsayılanı <b>jest-expo</b>. Şablon: Next 16 + shadcn tabanlı <b>next-shadcn-dashboard-starter</b> incelenmeye değer; ama şablonu olduğu gibi teslim etme, yapıyı öğrenip kendin kur.</p>
+
+<h3>10.1 Test</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Ad</th><th>Ne işe yarar</th><th>Lisans</th><th>Yıldız</th><th>Son push</th><th>Durum</th><th>Not</th></tr></thead>
+<tr><td><a href="https://github.com/vitest-dev/vitest">vitest-dev/vitest</a> (5.1.2)</td><td>Vite tabanlı birim test (Jest uyumlu API)</td><td>MIT</td><td>17,5k</td><td>2026-11-26</td><td><span class="etiket">Önerilen</span></td><td>~190 M/hafta; Zod şemaları, yardımcı fonksiyonlar</td></tr>
+<tr><td><a href="https://github.com/testing-library/react-testing-library">testing-library/react-testing-library</a> (16.3.3)</td><td>Bileşeni kullanıcı gibi test etme</td><td>MIT</td><td>19,7k</td><td>2026-08-27</td><td><span class="etiket">Önerilen</span></td><td>Peer React 18/19; <code>@testing-library/dom</code> ayrıca kurulur. Async Server Component'i birim testle sınamak sınırlı → E2E</td></tr>
+<tr><td><a href="https://github.com/microsoft/playwright">microsoft/playwright</a> (<code>@playwright/test</code> 1.65.1)</td><td>Gerçek tarayıcıda uçtan uca test</td><td>Apache-2.0</td><td>101,1k</td><td>2026-11-26</td><td><span class="etiket">Önerilen</span></td><td>Giriş → hasta ara → randevu oluştur senaryosu</td></tr>
+<tr><td>jest-expo (58.0.16) + @testing-library/react-native (14.1.0)</td><td>Expo/RN birim ve bileşen testi</td><td>MIT</td><td>—</td><td>npm 2026-11</td><td>Önerilen (mobil)</td><td>Expo'nun resmî Jest ön ayarı</td></tr>
+</table></div>
+
+<h3>10.2 Admin çerçeveleri ve şablonlar</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Ad</th><th>Ne işe yarar</th><th>Lisans</th><th>Yıldız</th><th>Son push</th><th>Durum</th><th>Not</th></tr></thead>
+<tr><td><a href="https://github.com/Kiranism/next-shadcn-dashboard-starter">Kiranism/next-shadcn-dashboard-starter</a></td><td>Next 16 + shadcn dashboard başlangıcı</td><td>MIT</td><td>7,3k</td><td>2026-11-15</td><td><span class="etiket">Önerilen</span> (inceleme)</td><td>package.json: next 16.4.2, React 19.3, TanStack Table 9, Recharts 3, nuqs, Zustand, <b>Clerk</b> (→ Better Auth'a çevrilmeli)</td></tr>
+<tr><td><a href="https://github.com/satnaing/shadcn-admin">satnaing/shadcn-admin</a></td><td>Vite + TanStack Router + shadcn admin</td><td>MIT</td><td>17,0k</td><td>2026-11-25</td><td>Alternatif</td><td>Next değil (SPA); React+Vite aşamasında örnek olarak iyi. TanStack Table v8</td></tr>
+<tr><td><a href="https://github.com/refinedev/refine">refinedev/refine</a> (<code>@refinedev/core</code> 5.0.12)</td><td>CRUD/admin çerçevesi (veri sağlayıcı, yetki, i18n)</td><td>MIT</td><td>36,1k</td><td>2026-09-10</td><td>Alternatif</td><td>Tempo düştü: çekirdek son sürüm 2 Nis 2026, son push 2,5 ay önce. Çok CRUD ekranı varsa düşün</td></tr>
+<tr><td><a href="https://github.com/marmelab/react-admin">marmelab/react-admin</a> (5.15.7)</td><td>REST/GraphQL üstüne SPA admin</td><td>MIT · <b>Enterprise Edition ücretli</b></td><td>27,0k</td><td>2026-11-24</td><td>Alternatif</td><td>MUI tabanlı; bazı gelişmiş modüller EE aboneliğinde (README)</td></tr>
+</table></div>
+<div class="dikkat">Değerlendirilen bir projede (ödev, teknik görev) "hazır şablonu indirip teslim etmek" fark edilir. Şablonları <b>klasör yapısı, data table, sidebar, tema</b> örneği olarak oku; projeyi <code>create-next-app</code> + <code>shadcn add</code> ile kendin kur.</div>
+
+<h2 id="11-dogrulanamayanlar"><span class="h-num">§ 11</span>Doğrulanmadı / açık sorular</h2>
+<p class="ozet">Aşağıdakiler bu taramada kanıtla doğrulanamadı; kullanmadan önce resmî dokümandan bak.</p>
+<ul>
+<li>schedule-x'in ücretli (premium) eklentileri olup olmadığı ve kapsamı.</li>
+<li>FullCalendar premium lisansının ayrıntıları (npm yalnız "SEE LICENSE IN LICENSE.md" diyor; fiyat/GPL seçeneği okunmadı).</li>
+<li>WhatsApp Cloud API'de bir işletme hesabına bağlanabilecek hat sayısı ve mesaj ücretleri (Türkiye tarifesi).</li>
+<li>Better Auth'un Oracle üzerinde çalışıp çalışmadığı (Kysely Oracle diyalekti topluluk paketi; denenmedi).</li>
+<li>Refine'ın ücretli sürüm ayrımı (README'de bulunamadı).</li>
+<li>shadcn "data table" örneğinin TanStack Table v9'a geçip geçmediği.</li>
+<li>Haftalık indirme sayıları yalnız 19–25 Kas 2026 haftasını gösterir; yıldız sayıları 26 Kas 2026 anlık değerdir.</li>
+</ul>
+
+      </div>
+
+    </div>
+  </main>
+</div>
+
+<script src="../../../../assets/app.js"></script>
+</body>
+</html>

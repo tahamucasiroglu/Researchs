@@ -12,7 +12,7 @@
 │  ├─ proje-fikirleri/    Seviyelere göre proje fikirleri kataloğu
 │  ├─ CSharp-DotNet/      01-csharp-dili/ … 10-kutuphaneler/ (Redis, RabbitMQ… burada alt klasör olur)
 │  ├─ Java/
-│  ├─ JavaScript-TypeScript/  01…04 + kutuphaneler/ (npm kütüphane denemeleri)
+│  ├─ JavaScript-TypeScript/  01…07 (05 yol haritası, 06 Türkçe eğitimler, 07 kurulum ve yayınlama) + kutuphaneler/ (npm kütüphane denemeleri ve seçim rehberleri)
 │  ├─ HTML-CSS/
 │  ├─ Python/  Go/  Rust/
 │  ├─ Blockchain/         Dil değil alan; ayrı eğitim gerektirdiği için kendi kategorisi var

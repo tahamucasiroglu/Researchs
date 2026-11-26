@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Türkçe Eğitimler: React · Next.js · React Native</title>
+<meta name="description" content="React, Next.js ve React Native için Türkçe eğitimlerin karşılaştırması.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<style>
+  .content .ozet { border-left: 3px solid var(--accent); background: var(--accent-wash); padding: .6rem .9rem; margin: 1rem 0; border-radius: var(--radius); }
+  .content .ozet::before { content: "Özet: "; font-weight: 600; color: var(--accent-ink); }
+  .content .kural { border: 1px solid var(--accent); background: var(--paper-raise); padding: .6rem .9rem; margin: 1rem 0; border-radius: var(--radius); }
+  .content .dikkat { border-left: 3px solid var(--flag); background: var(--flag-wash); padding: .6rem .9rem; margin: 1rem 0; border-radius: var(--radius); }
+  .content .dikkat::before { content: "Dikkat: "; font-weight: 600; color: var(--flag); }
+  .content .tr { color: var(--ink-soft); font-style: italic; }
+  .content .en { font-weight: 600; }
+  .content .dogru { color: var(--accent); font-weight: 600; }
+  .content .yanlis { color: var(--flag); text-decoration: line-through; }
+  .content .iki-sutun { columns: 2; column-gap: 1.4rem; }
+  .content .uc-sutun { columns: 3; column-gap: 1.1rem; }
+  .content .iki-sutun li, .content .uc-sutun li { break-inside: avoid; }
+  .content details.soru { border: 1px dashed var(--rule-strong); padding: .35rem .7rem; margin: .4rem 0; border-radius: var(--radius); }
+  .content details.soru summary { cursor: pointer; font-weight: 600; }
+  .content .cevap { color: var(--accent); }
+  .content .etiket { display: inline-block; font-family: var(--f-mono); font-size: .72rem; padding: 0 .35rem; border: 1px solid var(--rule-strong); border-radius: var(--radius); color: var(--ink-soft); }
+  .content pre { margin: 1rem 0 1.4rem; padding: .9rem 1rem; background: var(--paper-sink); border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: var(--radius); overflow-x: auto; font-size: .82rem; line-height: 1.5; }
+  .content pre code { background: none; border: 0; padding: 0; font-size: inherit; white-space: pre; }
+  .content table.data th { text-transform: none; }
+  @media (max-width: 640px) { .content .iki-sutun, .content .uc-sutun { columns: 1; } }
+  @media print { .content details.soru > * { display: block; } }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <button class="iconbtn" type="button" data-menu-toggle aria-expanded="false" aria-controls="sidebar">İÇİNDEKİLER</button>
+  <span class="topbar__title">Türkçe Eğitimler</span>
+</div>
+
+<div class="layout">
+
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="../index.html">
+      <span class="brand__mark">Programlama · JavaScript / TypeScript</span>
+      <span class="brand__name">JavaScript ve TypeScript Anahtar Listesi</span>
+      <span class="brand__sub">JS → TS → React → Araçlar</span>
+    </a>
+
+    <nav aria-label="Bölümler">
+      <div class="nav-group">
+        <div class="nav-group__title">Başlangıç</div>
+        <ul class="nav-list">
+          <li><a class="nav-item" href="../index.html"><span class="nav-num">00</span><span>Genel Bakış</span></a></li>
+        </ul>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-group__title">Dil</div>
+        <ul class="nav-list">
+          <li><a class="nav-item" href="../01-javascript/index.html"><span class="nav-num">01</span><span>JavaScript</span></a></li>
+          <li><a class="nav-item" href="../02-typescript/index.html"><span class="nav-num">02</span><span>TypeScript</span></a></li>
+        </ul>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-group__title">Kütüphane ve araçlar</div>
+        <ul class="nav-list">
+          <li><a class="nav-item" href="../03-react/index.html"><span class="nav-num">03</span><span>React</span></a></li>
+          <li><a class="nav-item" href="../04-ekosistem-ve-araclar/index.html"><span class="nav-num">04</span><span>Ekosistem ve Araçlar</span></a></li>
+          <li><a class="nav-item" href="../05-react-next-yol-haritasi/index.html"><span class="nav-num">05</span><span>React · Next.js Yol Haritası</span></a></li>
+          <li><a class="nav-item" href="index.html"><span class="nav-num">06</span><span>Türkçe Eğitimler</span></a></li>
+          <li><a class="nav-item" href="../07-kurulum-ve-yayinlama/index.html"><span class="nav-num">07</span><span>Kurulum ve Yayınlama</span></a></li>
+        </ul>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-group__title">Kütüphaneler</div>
+        <ul class="nav-list">
+          <li><a class="nav-item" href="../kutuphaneler/index.html"><span class="nav-num">08</span><span>Kütüphaneler</span></a></li>
+          <li><a class="nav-item" href="../kutuphaneler/image-to-pixel/index.html"><span class="nav-num">·</span><span>Image-to-Pixel</span></a></li>
+          <li><a class="nav-item" href="../kutuphaneler/react-next-kutuphane-secimi/index.html"><span class="nav-num">·</span><span>React / Next Kütüphane Seçimi</span></a></li>
+        </ul>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-group__title">Diğer dosyalar</div>
+        <ul class="nav-list">
+          <li><a class="nav-item" href="../../index.html"><span class="nav-num">&larr;</span><span>Programlama (ana sayfa)</span></a></li>
+          <li><a class="nav-item" href="../../HTML-CSS/index.html"><span class="nav-num">&larr;</span><span>HTML ve CSS</span></a></li>
+          <li><a class="nav-item" href="../../CSharp-DotNet/index.html"><span class="nav-num">&larr;</span><span>.NET</span></a></li>
+          <li><a class="nav-item" href="../../Java/index.html"><span class="nav-num">&larr;</span><span>Java</span></a></li>
+          <li><a class="nav-item" href="../../Python/index.html"><span class="nav-num">&larr;</span><span>Python</span></a></li>
+          <li><a class="nav-item" href="../../Go/index.html"><span class="nav-num">&larr;</span><span>Go</span></a></li>
+          <li><a class="nav-item" href="../../Rust/index.html"><span class="nav-num">&larr;</span><span>Rust</span></a></li>
+          <li><a class="nav-item" href="../../Blockchain/index.html"><span class="nav-num">&larr;</span><span>Blockchain</span></a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="sidebar__foot">
+Sıralı bir yol haritası: React'a doğrudan atlamak yerine altındaki dili kurar. Anlatım yok, araştırma başlığı var. Ön koşul: HTML ve CSS bölümü.
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="wrap">
+
+      <header class="page-head">
+        <div class="eyebrow">Bölüm 06 · Kaynaklar</div>
+        <h1 class="page-title">React, Next.js ve React Native için <em>Türkçe eğitimler</em></h1>
+        <p class="lede">React, Next.js ve React Native için Türkçe YouTube, Udemy ve BTK Akademi eğitimlerinin kanıt düzeyi belirtilmiş karşılaştırması ve önerilen izleme sırası.</p>
+        <div class="head-meta">Araştırma tarihi 26 Kasım 2026 &middot; Fiyat, süre ve güncellik bilgileri değişir</div>
+      </header>
+
+      <div class="content">
+
+<h2 id="00-genel-siralama">Genel izleme sırası (26 Kas 2026)</h2>
+<div class="ozet">Ücretsiz bir yolla React temeli kurulur, ardından Next.js için ücretli tek bir Udemy kursu alınır, React Native için ücretsiz YouTube serisi ve resmî Expo eğitimi izlenir. React 19 yenilikleri, TanStack Query, Next.js 16'nın <code>proxy.ts</code> / <code>"use cache"</code> özellikleri ve kendi sunucuya kurulum hiçbir Türkçe kursta güncel değil; bunlar resmî dokümandan ve <a href="../05-react-next-yol-haritasi/index.html">yol haritası sayfasından</a> tamamlanır.</div>
+<div class="tablewrap"><table class="data">
+<tr><th>#</th><th>Ne</th><th>Nerede</th><th>Neden / not</th></tr>
+<tr><td>1</td><td>Arin Yazılım — React 2025 (6,5 sa)</td><td>YouTube, ücretsiz</td><td><b>Kesin güncel</b>: videodaki package.json'da <code>react ^19</code> + Vite görünüyor. Yaklaşık %85'i konu anlatımı. Router, Context ve TS yok.</td></tr>
+<tr><td>2</td><td>BTK — React JS (Sadık Turan): yalnız 6–9. bölümler</td><td>BTK Akademi, ücretsiz (e-Devlet girişi)</td><td>useEffect, custom hook, formlar, Context, useReducer. Muhtemelen güncel (2024).</td></tr>
+<tr><td>3</td><td>BTK — React Js İleri Seviye: Router, RHF, test bölümleri</td><td>BTK, ücretsiz</td><td>React Router (loader/action), React Hook Form, Jest/RTL.</td></tr>
+<tr><td>4</td><td>Can Boz — Next.js 16 (10 sa)</td><td>Udemy, ücretli</td><td>Muhtemelen güncel (Ağu 2026). Kursta <code>middleware</code> → 16'da <code>proxy.ts</code> oldu. NextAuth v4 eski. Hero UI bölümü atlanabilir.</td></tr>
+<tr><td>5</td><td>Next.js resmî "Learn" + dokümanlar</td><td>nextjs.org (İng.)</td><td>Cache Components, <code>proxy.ts</code>, <code>output: "standalone"</code>, Docker. Türkçe kaynak yok.</td></tr>
+<tr><td>6</td><td>Görkemli Yazılım — 2026 React Native Dersleri (10,8 sa)</td><td>YouTube, ücretsiz</td><td>Expo SDK 54 (ekranda doğrulandı; güncel SDK 58). Gezinme React Navigation ile.</td></tr>
+<tr><td>7</td><td>Expo resmî eğitimi + EAS eğitimi</td><td>docs.expo.dev (İng.)</td><td>Expo Router, APK/AAB alma, mağaza. Türkçe kaynak yok.</td></tr>
+</table></div>
+<div class="dikkat">"Kesin güncel" etiketi yalnız sürümü ekranda ya da repoda görülen eğitime verildi. Udemy'de görünen "son güncelleme" tarihi, kodun güncel olduğunu kanıtlamaz (ör. Oak Academy: sayfada 11/2026 yazıyor, kod 2019 dönemi).</div>
+<p>Ayrıntılar ve elenen kurslar aşağıda, her teknoloji için ayrı bölümde.</p>
+
+<h2 id="10-react">React (+ JS/TS) — Türkçe eğitimler</h2>
+
+<p class="ozet">Ücretsiz bir sıra yeterli: <b>1)</b> Arin Yazılım “React 2025” (YouTube, ~6,5 sa, React 19 + Vite ekranda görüldü) ile temel kavramlar →
+<b>2)</b> BTK Akademi “React JS” (Sadık Turan, 14 sa) ile useEffect, formlar, useRef, Context, useReducer, custom hook →
+<b>3)</b> BTK “React Js İleri Seviye” (14 sa) ile React Router (loader/action), Redux Toolkit, React Hook Form ve test.
+TypeScript ve React 19'a özgü API'ler (Actions, <code>useActionState</code>, <code>use</code>) için Türkçe bir kurs bulamadım. Bunları resmî dokümandan ve kısa bir TS kursundan tamamla.
+Görkemli Yazılım (oranı kötü), Engin Demiroğ BTK (sınıf bileşenleri, 2019 dönemi) ve 66 saatlik canlı kayıt bootcamp'i önermiyorum.</p>
+
+<div class="kural">Etiketler: <span class="etiket">Kesin güncel</span> = React 19/Vite ekranda ya da package.json'da görüldü ·
+<span class="etiket">Muhtemelen güncel</span> = tarih ve araç uygun ama sürüm görülmedi ·
+<span class="etiket">Eski — kaçın</span> = CRA, sınıf bileşeni ya da 2023 öncesi çekim.
+Konu/proje oranı, müfredattaki ders adları ve süreleri toplanarak hesaplandı (yaklaşık). Udemy verileri Udemy'nin herkese açık kurs API'sinden, 26 Kas 2026'da alındı.</div>
+
+<h3>Karşılaştırma</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Eğitim</th><th>Yer · ücret</th><th>Süre</th><th>Konu / proje</th><th>Güncellik kanıtı</th><th>Etiket</th></tr></thead>
+<tbody>
+<tr><td>React 2025 — Arin Yazılım</td><td>YouTube · ücretsiz</td><td>24 video, ~6,5 sa</td><td>~%85 / %15 (tek uygulama üzerinde konu konu)</td><td>2. videoda package.json: <code>react ^19.0.0</code>, <code>vite ^6.0.1</code>; ekran tarihi Ara 2024; liste 1 Şub 2026'da güncellenmiş</td><td><span class="etiket">Kesin güncel</span></td></tr>
+<tr><td>React JS — Sadık Turan</td><td>BTK Akademi · ücretsiz</td><td>14:09 sa, 100 ders</td><td>~%60 / %40 (konular küçük projelerin içinde)</td><td>“Kullanılacak programlar: VS Code v1.92” (Tem 2024 sürümü) → 2024 ortası ya da sonrası çekim. React sürümü görülmedi (izlemek için giriş gerekiyor)</td><td><span class="etiket">Muhtemelen güncel</span></td></tr>
+<tr><td>React Js İleri Seviye — Sadık Turan</td><td>BTK Akademi · ücretsiz</td><td>14:15 sa, 99 ders</td><td>~%45 / %55 (Store App projesi)</td><td>Router bölümünde Loaders, Actions, <code>useSubmit</code>, <code>useActionData</code>, <code>errorElement</code> var → data router (RR 6.4+). Sürüm görülmedi</td><td><span class="etiket">Muhtemelen güncel</span></td></tr>
+<tr><td>Sıfırdan React Kursu 2026 — BilGen / Emin Basbayan</td><td>Udemy · ücretli</td><td>23 sa, 186 ders</td><td>~%80 / %20</td><td>2023'te yayınlandı, son güncelleme 27 Şub 2026. Vite yalnız useReducer bölümünde kuruluyor; ilk bölümler muhtemelen CRA. Test Jest ile yapılıyor</td><td><span class="etiket">Muhtemelen güncel</span> (konu iyi, araç 2023)</td></tr>
+<tr><td>Sıfırdan İleri Seviye React 2026 — Enes Bayram</td><td>Udemy ücretli / <b>YouTube'da ücretsiz</b></td><td>25 sa (YouTube: 84 video)</td><td>~%45 / %55; saf React konusu ~4 sa, MUI ~4 sa</td><td>3. video: <code>VITE v5.0.12</code>, ekran tarihi 4.02.2024. Udemy ders kimlikleri ardışık, yani 2024'ten sonra yeni ders eklenmemiş; başlıktaki “2026” yalnız ad</td><td><span class="etiket">Muhtemelen güncel</span> (React 18)</td></tr>
+<tr><td>React JS: Uygulamalı React-Redux — Can Boz</td><td>Udemy · ücretli</td><td>32,5 sa, 215 ders</td><td>~%60 / %40 (MUI ~7 sa, saf TS ~5 sa)</td><td>Açıklamada “React 18”. 2022 sonunda yayınlandı; “16 Mart 2023: CRA yerine Vite” ara dersi var. Son güncelleme 1 Eyl 2026</td><td><span class="etiket">Eski — kaçın</span> (yalnız TS ve RTK Query bölümleri işe yarar)</td></tr>
+<tr><td>2026 React Bootcamp — Atakan Anıl Genç</td><td>Udemy · ücretli</td><td>66 sa, 116 ders</td><td>Konu ağırlıklı ama canlı ders kaydı, dersler 40–55 dk</td><td>Temmuz 2026'da yayınlandı; kayıt tarihi belli değil; “React Vite Kurulumu” dersi var. 8 öğrenci, 1 puan</td><td><span class="etiket">Muhtemelen güncel</span> (dolgu riski)</td></tr>
+<tr><td>React ile Sıfırdan İlk İşe — Görkemli Yazılım</td><td>Udemy · ücretli</td><td>16,5 sa</td><td>~%10 / %90 (6,5 sa CSS “tasarım challenge”)</td><td>Son güncelleme 4 Tem 2026; Zustand bölümü eklenmiş</td><td><span class="etiket">Eski — kaçın</span> (oran yüzünden)</td></tr>
+<tr><td>REACT ile Web Programcılığı — Engin Demiroğ</td><td>BTK · ücretsiz</td><td>18 sa</td><td>React'ın yarısı HTML/CSS/Bootstrap 4/JS</td><td>Bootstrap 4, Reactstrap, “React Yaşam Döngüsü” (sınıf bileşenleri), hook'lar en sonda</td><td><span class="etiket">Eski — kaçın</span></td></tr>
+</tbody>
+</table></div>
+
+<h3>Anahtar konu kapsaması</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Konu</th><th>Arin</th><th>BTK React JS</th><th>BTK İleri</th><th>BilGen</th><th>Enes B.</th><th>Can Boz</th></tr></thead>
+<tbody>
+<tr><td>JSX, component, props, list/key, koşullu render</td><td>✔</td><td>✔</td><td>—</td><td>✔</td><td>✔ (kısa)</td><td>✔</td></tr>
+<tr><td>state/useState, events, lifting state</td><td>✔</td><td>✔</td><td>—</td><td>✔</td><td>✔ (21 dk)</td><td>✔</td></tr>
+<tr><td>useEffect (+cleanup)</td><td>✔</td><td>✔ cleanup dahil</td><td>—</td><td>✔ cleanup dahil</td><td>✔ (16 dk)</td><td>✔</td></tr>
+<tr><td>Formlar, controlled, useRef</td><td>form ✔ · ref ✘</td><td>✔ (useRef, FormData, validasyon)</td><td>React Hook Form</td><td>✔</td><td>Formik/Yup</td><td>Formik/Yup, useRef</td></tr>
+<tr><td>useContext, useReducer</td><td>✘</td><td>✔</td><td>Context</td><td>✔</td><td>✘</td><td>✔</td></tr>
+<tr><td>Custom hooks</td><td>✘</td><td>✔ (useFetch, useInput)</td><td>—</td><td>✔ (useHttp)</td><td>✔ (22 dk)</td><td>✔</td></tr>
+<tr><td>React Router</td><td>✘</td><td>✘</td><td>✔ loader/action</td><td>✔ (errorElement)</td><td>✔ (v6, temel)</td><td>✔ v6</td></tr>
+<tr><td>Veri çekme</td><td>✘</td><td>fetch + async</td><td>Axios + interceptor, RTK thunk</td><td>fetch</td><td>Axios</td><td>Axios, <b>RTK Query</b></td></tr>
+<tr><td>TanStack Query</td><td colspan="6">Hiçbirinde yok</td></tr>
+<tr><td>TypeScript ile React</td><td>✘</td><td>✘</td><td>✘</td><td>✘ (başlıkta var, müfredatta yok)</td><td>✔ (~1,5 sa)</td><td>✔ (TS ~5 sa + React-TS 1 sa)</td></tr>
+<tr><td>Performans: memo, useMemo, useCallback</td><td>useMemo</td><td>✘</td><td>✘</td><td>✔</td><td>✘</td><td>✔ + useTransition</td></tr>
+<tr><td>Test</td><td>✘</td><td>✘</td><td>✔ Jest + RTL</td><td>✔ Jest</td><td>✘</td><td>✘</td></tr>
+<tr><td>React 19 (Actions, useActionState, use)</td><td colspan="6">Hiçbirinde yok (Arin React 19 kuruyor ama yeni API'leri anlatmıyor)</td></tr>
+</tbody>
+</table></div>
+
+<h3>Adaylar</h3>
+
+<h4>1. React 2025 — Arin Yazılım <span class="etiket">Kesin güncel</span> · ücretsiz</h4>
+<p><a href="https://www.youtube.com/playlist?list=PL-Hkw4CrSVq_tK6cWeNnFx_OUs5iOV2Ft">https://www.youtube.com/playlist?list=PL-Hkw4CrSVq_tK6cWeNnFx_OUs5iOV2Ft</a> · 24 video, ~6,5 saat · 21.694 görüntülenme · videolar yaklaşık 1 yıl önce yüklenmiş.
+<b>Kanıt:</b> 2. videonun 9. dakikasında package.json'da <code>react ^19.0.0</code>, <code>react-dom ^19.0.0</code> ve <code>vite ^6.0.1</code> görülüyor; ekrandaki tarih Aralık 2024.
+<b>Neden ilk:</b> Her video tek bir kavramı “neden” sorusuyla anlatıyor (saf React/createElement, JSX kuralları, props, key, tek yönlü veri akışı, state ve render, state lifting, controlled form, prop drilling, useEffect, derived state, useMemo). Hepsi tek bir uygulama üzerinde ilerliyor, dolgu yok.
+<b>Eksik:</b> Router, Context, useReducer, useRef, custom hook, veri çekme, TS. Liste yarım kalmış görünüyor (son video useMemo).</p>
+
+<h4>2. React JS — Sadık Turan (BTK Akademi) <span class="etiket">Muhtemelen güncel</span> · ücretsiz</h4>
+<p><a href="https://www.btkakademi.gov.tr/portal/course/react-js-39531">https://www.btkakademi.gov.tr/portal/course/react-js-39531</a> · 14:09 saat · 6.203 katılımcı · orta seviye · sertifikalı. İzlemek için e-Devlet ile giriş gerekiyor.
+<b>Bölümler:</b> Temeller (CDN ve Babel ile kurulumsuz React), Components (JSX, listeler, koşullu render), State &amp; Events (Shopping List), Component Composition (prop drilling, reusable component, StarRating, PropTypes), useEffect &amp; API (async, loading, hata, cleanup, custom hook, localStorage hook), Forms (useState, useRef, FormData), Validation (useInput hook), Context API + Reducer (Pizza projesi, useFetch), Material UI.
+<b>Eksik:</b> Router ve TS yok (açıklamada Router ve “lifecycle” yazıyor ama müfredatta yok). memo/useCallback ve test de yok.
+<b>Dikkat:</b> React ve Vite sürümünü göremedim. Müfredat başlıkları güncel hook yaklaşımını gösteriyor.</p>
+
+<h4>3. React Js İleri Seviye — Sadık Turan (BTK Akademi) <span class="etiket">Muhtemelen güncel</span> · ücretsiz</h4>
+<p><a href="https://www.btkakademi.gov.tr/portal/course/react-js-ileri-seviye-44054">https://www.btkakademi.gov.tr/portal/course/react-js-ileri-seviye-44054</a> · 14:15 saat · 3.412 katılımcı.
+<b>Bölümler:</b> React Router (17 ders: layouts, nested routes, loaders, params, forms &amp; actions, <code>useSubmit</code>, <code>useActionData</code>, errorElement), Store App (MUI), Error Handling (Axios interceptors, Toastify), ShoppingCart (Context), Redux Toolkit (thunk, createEntityAdapter), Authentication (React Hook Form, AuthGuard), Checkout, Next.js girişi (10 ders), React Testing (Jest + RTL, mock), Vercel ile yayınlama.
+<b>Atla:</b> 9. bölüm Next.js (ayrı bir Next eğitimiyle öğren), 8. bölüm Checkout (ödeme formu, isteğe bağlı).</p>
+
+<h4>4. Sıfırdan React Kursu 2026 — BilGen Yazılım Akademi / Emin Basbayan <span class="etiket">Muhtemelen güncel</span> · ücretli</h4>
+<p><a href="https://www.udemy.com/course/sifirdan-react-kursu-sifirdan-uzmanliga-react-egitimi/">https://www.udemy.com/course/sifirdan-react-kursu-sifirdan-uzmanliga-react-egitimi/</a> · 23 sa · 4,31 (454 puan) · 3.283 öğrenci · 30 Oca 2023'te oluşturuldu, son güncelleme 27 Şub 2026.
+<b>Artısı:</b> Konu kapsaması en eksiksiz olan kurs. “React için JavaScript” bölümü, fragments/portals/refs, useEffect cleanup, useReducer, Context, <b>React.memo / useCallback / useMemo</b>, custom hook (useHttp), Redux → RTK, Router (errorElement, dinamik route) ve Jest testleri var. Proje payı az (~4 sa).
+<b>Dikkat:</b> Ders kimlikleri 2023'te çekildiğini gösteriyor. İlk bölümlerdeki “React Kurulumu” büyük olasılıkla CRA ile yapılıyor (doğrulanmadı); Vite ancak 12. bölümde geliyor. Başlıkta TypeScript ve animasyon yazıyor ama müfredatta yoklar.</p>
+
+<h4>5. Sıfırdan İleri Seviye React 2026 — Enes Bayram <span class="etiket">Muhtemelen güncel</span> · Udemy ücretli, YouTube'da ücretsiz</h4>
+<p>Udemy: <a href="https://www.udemy.com/course/sfrdan-ileriye-seviye-react-kursu-guncel-egitim-2024/">https://www.udemy.com/course/sfrdan-ileriye-seviye-react-kursu-guncel-egitim-2024/</a> · 25 sa · 4,63 (333) · 2.165 öğrenci · Ağu 2024'te yayınlandı.
+Ücretsiz YouTube listesi (aynı dersler, 84 video, en son 13 Ağu 2024'te güncellenmiş): <a href="https://www.youtube.com/playlist?list=PLURN6mxdcwL-xIXzq92ZJN9yRW7Q0mjzw">https://www.youtube.com/playlist?list=PLURN6mxdcwL-xIXzq92ZJN9yRW7Q0mjzw</a>.
+<b>Kanıt:</b> 3. videonun terminalinde <code>VITE v5.0.12</code>, ekran tarihi 4.02.2024 (büyük olasılıkla React 18.2).
+<b>Değerlendirme:</b> useState 21 dk, useEffect 16 dk. Hook anlatımı sığ; useRef, useContext ve useReducer yok. Sürenin büyük bölümü projelere ve ~4 saatlik MUI bileşen turuna gidiyor. Ücretli sürümü almaya gerek yok.</p>
+
+<h4>6. React JS: Uygulamalı React JS-Redux — Can Boz <span class="etiket">Eski — kaçın</span> · ücretli</h4>
+<p><a href="https://www.udemy.com/course/react-egitimi/">https://www.udemy.com/course/react-egitimi/</a> · 32,5 sa · 4,46 (1.154) · 7.096 öğrenci · Ara 2022'de yayınlandı. Açıklamada “React 18 · Router 6” yazıyor; kurs CRA ile başlayıp Mart 2023'te Vite notu eklemiş.
+<b>İşe yarayan kısımlar:</b> TypeScript (~5 sa) + “React Typescript” bölümü (props, event, useState, useReducer, useContext, useRef tipleri), <b>Redux Toolkit Query</b>, useTransition/useDeferredValue. Geri kalanı (~7 sa MUI) dolgu.</p>
+
+<h4>7. Önerilmeyenler</h4>
+<ul>
+<li><b>2026 React Bootcamp — Atakan Anıl Genç</b> (<a href="https://www.udemy.com/course/2026-react-bootcamp-sifirdan-ileri-seviyeye/">https://www.udemy.com/course/2026-react-bootcamp-sifirdan-ileri-seviyeye/</a>): 66 saatlik canlı ders kaydı. Konu sırası BilGen kursunun neredeyse aynısı, ama her ders 40–55 dk ve aynı konu 3–4 derse yayılmış. JS + TS bölümleri olması tek artısı. 8 öğrenci, 1 puan.</li>
+<li><b>React ile Sıfırdan İlk İşe — Görkemli Yazılım</b> (<a href="https://www.udemy.com/course/sifirdan-react-kursu/">https://www.udemy.com/course/sifirdan-react-kursu/</a>): useState 18 dk, ayrı bir useEffect dersi yok; buna karşılık 6,5 saatlik CSS/Tailwind “Tasarım Challenge” var. Tam geliştiricinin istemediği oran.</li>
+<li><b>REACT ile Web Programcılığı — Engin Demiroğ (BTK)</b> (<a href="https://www.btkakademi.gov.tr/portal/course/react-ile-web-programciligi-10035">https://www.btkakademi.gov.tr/portal/course/react-ile-web-programciligi-10035</a>): Bootstrap 4, Reactstrap, yaşam döngüsü yöntemleri (sınıf bileşenleri) ve Redux Thunk. Hook'lar yalnız son bölümde. 44 bin katılımcısı olsa da içerik eski.</li>
+<li>Taranıp derinlemesine incelenmeyenler: Enes Kabataş “React Dersleri” (YouTube, 19 video, ~1 yıl önce; Router'a kadar temel konular), Türkiye Yazılım Akademisi (103 ders, bir Udemy kursunun tanıtımı), Prototürk “React ile Proje Geliştirmek”. Bunların sürümünü doğrulamadım.</li>
+</ul>
+
+<h3>JavaScript / TypeScript temeli</h3>
+<ul>
+<li><b>Modern JS tazeleme:</b> BilGen kursunun “React İçin JavaScript” bölümü (~1 sa: let/const, arrow, modules, class, spread/rest, destructuring, referans ve ilkel tipler) yeterli. Arin'in 04 “Saf React” videosu da JSX'in altındaki JS'i gösteriyor.
+BTK “Javascript Temelleri” (<a href="https://www.btkakademi.gov.tr/portal/course/javascript-temelleri-25317">https://www.btkakademi.gov.tr/portal/course/javascript-temelleri-25317</a>, 25 sa) programlamaya sıfırdan başlayanlar için: arrow function, destructuring, promise ve async konularını içermiyor. Başka bir dilden gelen, programlama bilen biri için <b>uygun değil</b>; hiç programlama bilmiyorsan başlangıç olarak kullanılabilir.</li>
+<li><b>TypeScript:</b> “TypeScript 2026 | Uygulamalı TypeScript Eğitimi” — Levent Ertunalılar (<a href="https://www.udemy.com/course/typescript-uygulamali-typescript-egitimi/">https://www.udemy.com/course/typescript-uygulamali-typescript-egitimi/</a>): 8,5 sa · 4,32 (302) · 4.756 öğrenci · Eyl 2024'te yayınlandı, son güncelleme 2 Eyl 2026. <span class="etiket">Muhtemelen güncel</span>. Müfredatını ayrıntılı incelemedim.
+React + TS için en derli toplu Türkçe anlatım Can Boz kursunun “React Typescript” bölümü (ücretli). Ücretsiz seçenek resmî <a href="https://tr.react.dev/learn/typescript">https://tr.react.dev/learn/typescript</a> sayfası.</li>
+</ul>
+
+<div class="dikkat">React 19 yeniliklerini (Actions, <code>useActionState</code>, <code>useFormStatus</code>, <code>use</code>, <code>ref</code>'in prop olması) anlatan Türkçe bir video kurs bulamadım. Resmî Türkçe site <a href="https://tr.react.dev">https://tr.react.dev</a> “Öğren” bölümünü Türkçe sunuyor; ancak <code>useActionState</code> gibi yeni referans sayfaları İngilizce (örnekleri react 19.0.0 kullanıyor). Bu konuları oradan oku.
+TanStack Query de hiçbir Türkçe kursta yok.</div>
+
+<h3>Önerilen sıra</h3>
+<ol>
+<li><b>Arin Yazılım “React 2025”</b>: tamamını izle (01 “Giriş” atlanabilir).</li>
+<li><b>BTK React JS</b>: 2.2–2.5'i (CDN/Babel, kurulumsuz React) ve 10. bölümü (Material UI) atla. 3. ve 4. bölümleri hızlı geç, çünkü Arin'de gördüklerinin tekrarı. Asıl kazanç 6–9. bölümler (useEffect &amp; API, custom hook, formlar, useRef, validasyon, Context + useReducer).</li>
+<li><b>BTK React Js İleri Seviye</b>: Router, Error Handling, Redux Toolkit, Authentication (React Hook Form) ve Testing bölümleri. 9. bölümü (Next.js) ve isteğe göre 8. bölümü (Checkout) atla.</li>
+<li><b>Eksikleri tamamla:</b> memo/useCallback/useMemo, TypeScript ile React ve React 19 API'leri için tr.react.dev. Ücretli bir kaynak istersen yalnız TS için Levent Ertunalılar kursu, ya da BilGen kursundan “React Optimizasyon Teknikleri” bölümü (~1 sa).</li>
+</ol>
+
+<h2 id="20-nextjs">Next.js — Türkçe eğitimler</h2>
+
+<p class="ozet">Konuyu en güncel anlatan Türkçe kurs <b>Can Boz – Next.js 16</b> (Udemy, 10 saat, Ağu 2026'da güncellendi; Server Actions, caching, Route Handlers, NextAuth var). Ardından <b>Oğuzhan Atılgan</b> (Udemy, 8 saat, konu ağırlıklı) ile metadata, streaming, paralel/intercepting route ve env eksiklerini kapat. Prisma, Clerk ve VDS deploy için ücretsiz <b>Efe Görkem Ümit – Next.JS 15</b> YouTube serisinden yalnız ilgili videoları izle. <b>Pages Router</b> anlatan kurslardan (Emin Başbayan) ve Next 13/14 kurslarından kaçın. Next 16'ya özgü konular (<code>proxy.ts</code>, Cache Components, <code>output: "standalone"</code>/Docker) hiçbir Türkçe kursta yok; bunları resmî dokümandan oku.</p>
+
+<div class="kural"><b>Ölçü (26 Kas 2026):</b> Güncel kararlı sürüm <b>Next.js 16.4</b> (6 Eki 2026; 16.0 21 Eki 2025'te çıktı). Kaynak: <a href="https://nextjs.org/blog">https://nextjs.org/blog</a>.
+16 ile gelen büyük değişiklikler: <code>middleware</code> artık <code>proxy.ts</code> adını aldı, Turbopack varsayılan oldu, Cache Components (<code>"use cache"</code>) geldi, <code>params</code> async oldu (bu 15'te başladı).
+<b>Kanıt düzeyleri:</b> <span class="etiket">Kesin güncel</span> kodda/listede 16.x görüldü · <span class="etiket">Muhtemelen güncel</span> App Router ve React 19 izleri var, sürüm kodda doğrulanmadı ya da 15.x · <span class="etiket">Eski — kaçın</span> Pages Router ağırlıklı ya da Next 13/14.</div>
+
+<h3>Karşılaştırma</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Eğitim</th><th>Süre</th><th>Konu / proje</th><th>Son güncelleme</th><th>Sürüm, router</th><th>Puan / öğrenci</th><th>Kanıt</th></tr></thead>
+<tbody>
+<tr><td><b>Can Boz</b> – Next.js 16: Sıfırdan İleri Seviye (Udemy, ücretli)</td><td>~10 sa, 86 ders</td><td>%21 saf konu + %45 küçük CRUD/auth üzerinde konu + %34 final proje</td><td>1 Ağu 2026 (yayın 5 Mar 2026)</td><td>Başlıkta 16 ve React 19; App Router, <code>useActionState</code>. Middleware adıyla anlatılıyor, proxy geçmiyor.</td><td>4,4 (9 oy) / 128</td><td><span class="etiket">Muhtemelen güncel</span></td></tr>
+<tr><td><b>Oğuzhan Atılgan</b> – Next.js: Sıfırdan Profesyonel Seviye (Udemy, ücretli)</td><td>~8 sa, 75 ders (quiz dahil)</td><td>%65 konu / %35 proje</td><td>13 May 2025</td><td>App Router (template, private folder, intercepting). Sürüm yazmıyor, büyük ihtimalle 14/15.</td><td>4,0 (12) / 74</td><td><span class="etiket">Muhtemelen güncel</span></td></tr>
+<tr><td><b>Efe Görkem Ümit</b> – Next.JS 15 Komple Eğitim Serisi (YouTube, ücretsiz)</td><td>~13 sa, 43 video</td><td>%33 konu / %67 proje (kütüphane ağırlıklı)</td><td>Videolar yaklaşık 1 yıl önce yüklenmiş; liste 8 Kas 2025'te güncellenmiş</td><td><b>Repoda <code>next 15.1.6</code>, <code>app/</code> ve <code>middleware.ts</code> var</b></td><td>14 B'den ~300 izlenmeye düşüyor</td><td><span class="etiket">Muhtemelen güncel</span> (15.1 kesin)</td></tr>
+<tr><td><b>Fayik Veznedaroğlu</b> – Full-Stack E-Ticaret: Next.js + .NET 9 + Redis + Deploy (Udemy)</td><td>15,5 sa</td><td>~0 Next konusu; ~5,5 sa Next proje, ~3 sa deploy, gerisi .NET</td><td>15 Ara 2025</td><td>Açıklamada "Next 16 App Router"; ders adlarında layout.tsx/page.tsx var</td><td>4,6 (14) / 61</td><td><span class="etiket">Muhtemelen güncel</span></td></tr>
+<tr><td><b>Yasin Dalkılıç</b> – Baştan Sona Next 14 (Udemy)</td><td>32,5 sa</td><td>~%70 konu / %28 proje; ~2,7 sa Pages Router</td><td>4 May 2024</td><td>Next 14; App ve Pages Router birlikte</td><td>3,8 (25) / 202</td><td><span class="etiket">Eski — kaçın</span> (yalnız başvuru kaynağı olarak)</td></tr>
+<tr><td>Bora Fırlangeç – Next.js 15 Hızlı Başlangıç (Udemy)</td><td>~1 sa</td><td>~%45 / %55</td><td>8 Oca 2026</td><td>15, App Router</td><td>– / 1</td><td><span class="etiket">Muhtemelen güncel</span> (çok kısa)</td></tr>
+<tr><td>Emin Başbayan – React (Next.js) ile Full Stack Yemek Sipariş (Udemy)</td><td>23,5 sa</td><td>~%5 / %95</td><td>13 Kas 2025 (yayın 2022)</td><td><b>Pages Router</b> (<code>_document</code>, <code>getServerSideProps</code>)</td><td>4,25 (344) / 3.133</td><td><span class="etiket">Eski — kaçın</span></td></tr>
+<tr><td>Emin Başbayan – Sıfırdan Next.js (YouTube)</td><td>~2,5 sa, 24 video</td><td>konu</td><td>4 yıl önce</td><td>Pages Router (getStaticProps…)</td><td>–</td><td><span class="etiket">Eski — kaçın</span></td></tr>
+<tr><td>Mehmet Pekcan – Sıfırdan İleri Seviye Next.js 13 (YouTube ve Udemy)</td><td>9 sa (Udemy)</td><td>–</td><td>–</td><td>Next 13</td><td>4,3 (165)</td><td><span class="etiket">Eski — kaçın</span></td></tr>
+<tr><td>Coding with Ahmet – Next.js 101 (YouTube)</td><td>~1 sa, 13 video</td><td>konu</td><td>2 yıl önce</td><td>Next 13, App Router</td><td>–</td><td><span class="etiket">Eski — kaçın</span></td></tr>
+<tr><td>Yusuf İzzet – Next.js 16 Eğitimi (YouTube)</td><td>5 video, ~30 dk</td><td>konu</td><td>10 ay önce</td><td>Başlıkta 16, App Router, RSC</td><td>–</td><td>Yarım kalmış</td></tr>
+<tr><td>BTK Akademi – React Js İleri Seviye, Bölüm 9 (Sadık Turan)</td><td>Kurs 14 sa; Next.js bölümü 10 ders</td><td>–</td><td>Sayfada tarih yok</td><td>"Layouts" dersi App Router'a işaret ediyor, sürüm yok</td><td>3.412 katılımcı</td><td>Doğrulanmadı</td></tr>
+</tbody>
+</table></div>
+
+<h3>Konu kapsamı</h3>
+<p class="tr">✓ var · ~ kısa ya da yalnız projede · ✗ yok · ? başlıktan anlaşılmıyor</p>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Konu</th><th>Can Boz</th><th>Oğuzhan A.</th><th>Efe G. Ü.</th><th>Yasin D. (14)</th></tr></thead>
+<tbody>
+<tr><td>Kurulum, file-based routing, dinamik route</td><td>✓</td><td>✓</td><td>~</td><td>✓</td></tr>
+<tr><td>layout / loading / error / not-found</td><td>✓</td><td>✓ (template dahil)</td><td>?</td><td>✓</td></tr>
+<tr><td>Link, useRouter, searchParams</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>Paralel / intercepting route, route groups</td><td>✓ / ✗ / ✓</td><td>✓ / ✓ / ✓</td><td>✗</td><td>✓ / ✗ / ✓</td></tr>
+<tr><td>Server ve Client Components (<code>"use client"</code>)</td><td>~ (ayrı bölüm yok)</td><td>✓ (teori)</td><td>✓</td><td>✓</td></tr>
+<tr><td>Server Component içinde fetch</td><td>✓</td><td>?</td><td>✓</td><td>✓</td></tr>
+<tr><td>Caching / revalidate / static ve dynamic</td><td>~ (15 dk, revalidatePath)</td><td>✓ (rendering, streaming)</td><td>✗</td><td>✓ (14 semantiği, eski)</td></tr>
+<tr><td>Server Actions + formlar</td><td>✓ (useActionState)</td><td>✗</td><td>? (zod formları)</td><td>✓ (useFormState, eski ad)</td></tr>
+<tr><td>Route Handlers (API)</td><td>✓ (CRUD)</td><td>✓✓ (12 ders)</td><td>~</td><td>✓</td></tr>
+<tr><td>Middleware / proxy</td><td>~ (middleware)</td><td>✓ (middleware)</td><td>~ (repoda)</td><td>✓ (6 ders)</td></tr>
+<tr><td>Kimlik doğrulama</td><td>✓ NextAuth (v4 tarzı)</td><td>~ next-auth (projede)</td><td>✓ NextAuth + Clerk</td><td>~ token + Auth0</td></tr>
+<tr><td>Veritabanı / ORM</td><td>MongoDB + Mongoose</td><td>✗</td><td>✓ Prisma + MongoDB</td><td>~ (DB helper)</td></tr>
+<tr><td>Metadata / SEO</td><td>✗</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>Image / Font</td><td>~ / ✗</td><td>✗</td><td>~ / ✓</td><td>✓</td></tr>
+<tr><td>Ortam değişkenleri</td><td>✗</td><td>✓</td><td>?</td><td>✓</td></tr>
+<tr><td>Deploy (Vercel dışında)</td><td>✗</td><td>✗ (yalnız Vercel)</td><td>✓ VDS, Render</td><td>✓ Node build, custom server</td></tr>
+</tbody>
+</table></div>
+<p class="dikkat">Hiçbir Türkçe kurs şunları anlatmıyor: <code>proxy.ts</code> (16'da middleware'in yeni adı), Cache Components ve <code>"use cache"</code>, <code>output: "standalone"</code> ile Docker, Server Action içinde Prisma veya Drizzle kullanımı. Bunları İngilizce resmî dokümandan oku: <a href="https://nextjs.org/docs/app/guides/upgrading/version-16">https://nextjs.org/docs/app/guides/upgrading/version-16</a> · <a href="https://nextjs.org/docs/app/guides/self-hosting">https://nextjs.org/docs/app/guides/self-hosting</a> · <a href="https://nextjs.org/learn">https://nextjs.org/learn</a>.</p>
+
+<h3>Aday kartları</h3>
+
+<h4>1. Can Boz — Next.js 16: Sıfırdan İleri Seviye Modern Web Geliştirme <span class="etiket">Muhtemelen güncel</span></h4>
+<p><a href="https://www.udemy.com/course/nextjs-egitimi/">https://www.udemy.com/course/nextjs-egitimi/</a> · Udemy, ücretli (liste fiyatı ₺499,99) · 10 sa, 86 ders · yayın 5 Mar 2026, son güncelleme 1 Ağu 2026 · 4,4 (9 oy), 128 öğrenci.</p>
+<ul>
+<li><b>Bölümler:</b> Giriş ve temel kavramlar 61 dk (routing, nested, dinamik, catch-all, searchParams, layout, Link, paralel route, route groups) · Rendering 126 dk (öğrenci CRUD üzerinde Server Action, <code>useActionState</code>, loading, error, notFound) · Caching 15 dk · API Routes 28 dk (<code>route.js</code> ile GET, POST, PATCH, DELETE) · CSS ve Image 13 dk · Authentication 138 dk (NextAuth, middleware, MongoDB) · Final proje 202 dk.</li>
+<li><b>Kanıt:</b> Başlık ve açıklamada "Next.js 16 ve React 19" yazıyor. <code>useActionState</code> React 19 API'si, yani kurs en az Next 15 ile çekilmiş. Ama ders adlarında "Middleware" ve <code>getServerSession</code> (NextAuth v4) geçiyor; 16'daki proxy adı yok. Kod sürümü <b>doğrulanmadı</b>, çünkü herkese açık bir repo bulunamadı.</li>
+<li><b>Eksikleri:</b> metadata, env, font, deploy yok. Prisma yerine Mongoose ve json-server kullanılıyor. Formlarda Formik ve Yup var (Zod yok).</li>
+<li><b>Not:</b> Oy sayısı çok az olduğu için puana güvenme.</li>
+</ul>
+
+<h4>2. Oğuzhan Atılgan — Next.js: Sıfırdan Profesyonel Seviye Web Geliştirme <span class="etiket">Muhtemelen güncel</span></h4>
+<p><a href="https://www.udemy.com/course/sifirdan-ileri-seviye-nextjs-egitimi/">https://www.udemy.com/course/sifirdan-ileri-seviye-nextjs-egitimi/</a> · Udemy, ücretli (₺499,99) · 8 sa, 75 ders (quiz'ler dahil) · yayın 26 Ağu 2024, son güncelleme 13 May 2025 · 4,0 (12 oy), 74 öğrenci.</p>
+<ul>
+<li><b>Bölümler:</b> SSR/CSR ve SC/CC teorisi 11 dk · Routing 9 dk · Hata sayfaları · File convention 28 dk (private folder, route groups, layout, template, loading) · Navigation 34 dk · Metadata 13 dk · Error handling 22 dk · Paralel ve intercepting route 67 dk · Route Handlers 51 dk (cookies, headers, redirect, caching) · Middleware, static/dynamic rendering, streaming ve Suspense, env 49 dk · Yapay zekâ ile blog projesi 167 dk (next-auth, Vercel).</li>
+<li><b>Artısı:</b> Konular kısa videolarla tek tek anlatılıyor. Sıralama Next dokümanına çok yakın.</li>
+<li><b>Eksikleri:</b> Ayrı bir <b>Server Actions</b> ve veri çekme/revalidate bölümü yok. Veritabanı, Image ve Font da yok. Sürüm yazmıyor; Mayıs 2025 tarihine göre 14/15 olmalı (<b>doğrulanmadı</b>).</li>
+</ul>
+
+<h4>3. Efe Görkem Ümit — Next.JS 15 Komple Eğitim Serisi <span class="etiket">Muhtemelen güncel</span> (15.1 kanıtlı)</h4>
+<p><a href="https://www.youtube.com/playlist?list=PLaZoPjR0BnOG9z5aJ4zudiL3TmfaBZ2Qm">https://www.youtube.com/playlist?list=PLaZoPjR0BnOG9z5aJ4zudiL3TmfaBZ2Qm</a> · YouTube, ücretsiz · 43 video, yaklaşık 13 saat · videolar yaklaşık 1 yıl önce yüklenmiş, listenin son güncellemesi 8 Kas 2025.</p>
+<ul>
+<li><b>Kanıt:</b> GitHub'daki ders repolarında <code>next 15.1.6</code> ve <code>15.1.2</code> var; <code>app/</code>, <code>middleware.ts</code>, <code>prisma/</code> klasörleri ve <code>@clerk/nextjs 6</code> görülüyor (<a href="https://github.com/efegorkemumit/Nextjs15-tutorial-cms">https://github.com/efegorkemumit/Nextjs15-tutorial-cms</a>, son push 23 Mar 2025). Eğitmenin <code>nextjs16-huge-update</code> ve <code>blog-multi-lang-nextjs16</code> (Kas–Ara 2025) adlı repoları da var, ama bunlar bu listede değil.</li>
+<li><b>Konu kısmı (~4,4 sa):</b> kurulum (shadcn, NextUI), Tailwind v3/v4, dosya yapısı (54 dk), server ve client tarafında data fetching, tema ve font, SEO/metadata, state (Zustand, Redux), deploy: Vercel, Render, Netlify, <b>VDS</b>.</li>
+<li><b>Proje kısmı (~8,8 sa):</b> Travel sitesi: Swiper, animasyonlar, Zod ve shadcn form, Resend, reCAPTCHA, Prisma + MongoDB, NextAuth, Clerk, admin paneli, i18n.</li>
+<li><b>Zayıf yanı:</b> Kütüphane ağırlıklı. layout/loading/error, caching ve Server Actions için ayrı ders yok.</li>
+</ul>
+
+<h4>4. Fayik Veznedaroğlu — Full-Stack E-Ticaret: Next.js + .NET 9 + Redis + Deploy <span class="etiket">Muhtemelen güncel</span></h4>
+<p><a href="https://www.udemy.com/course/full-stack-e-ticaret-nextjs-dotnet-redis-ubuntu/">https://www.udemy.com/course/full-stack-e-ticaret-nextjs-dotnet-redis-ubuntu/</a> · Udemy, ücretli · 15,5 sa · son güncelleme 15 Ara 2025 · 4,6 (14 oy), 61 öğrenci.</p>
+<ul>
+<li>Next tarafında Redux Toolkit ve axios ile istemci tarafında çalışan bir uygulama var; Next kavramları anlatılmıyor. Bu yüzden <b>öğrenme kursu değil</b>.</li>
+<li>Değeri: <b>Ubuntu sunucuya Next 16 deploy, Nginx reverse proxy ve SSL</b> anlatan ~3 saatlik bölüm (Vercel dışında kendi sunucun). Aynı eğitmenin bir de Windows Server/IIS sürümü var: <a href="https://www.udemy.com/course/nextjs-net8-fullstack-eticaret-kursu-2025/">https://www.udemy.com/course/nextjs-net8-fullstack-eticaret-kursu-2025/</a> (Next 15.2, 9 Nis 2025).</li>
+<li>.NET tarafı, backend'i .NET olan bir ekipte çalışıyorsan ya da C#/.NET'ten geliyorsan ek bir artı olabilir.</li>
+</ul>
+
+<h4>5. Yasin Dalkılıç — Baştan Sona Next 14 <span class="etiket">Eski — kaçın</span> (yalnız başvuru kaynağı olarak)</h4>
+<p><a href="https://www.udemy.com/course/bastan-sona-next-js/">https://www.udemy.com/course/bastan-sona-next-js/</a> · Udemy, ücretli · 32,5 sa · son güncelleme 4 May 2024 · 3,8 (25 oy), 202 öğrenci.</p>
+<ul>
+<li>Bu listedeki en geniş müfredat: config, CLI, test (Jest), i18n, custom server, Node build. Ama Next 14 ile çekilmiş: fetch cache varsayılanları 15'te değişti, <code>useFormState</code> artık <code>useActionState</code> oldu, middleware 16'da proxy oldu. Pages Router bölümleri (~2,7 sa) atlanmalı.</li>
+</ul>
+
+<h4>Elenenler (kısa)</h4>
+<ul>
+<li><b>Emin Başbayan / BilGen – Yemek Sipariş</b> (<a href="https://www.udemy.com/course/react-nextjs-ile-full-stack-yemek-siparis-projesi/">https://www.udemy.com/course/react-nextjs-ile-full-stack-yemek-siparis-projesi/</a>): 2025'te güncellenmiş olsa da müfredat <b>Pages Router</b> (<code>_document</code>, <code>getServerSideProps</code>, <code>next/router</code>). En çok öğrencisi olan kurs bu, ama eski.</li>
+<li><b>Emin Başbayan – Sıfırdan Next.js</b> (<a href="https://www.youtube.com/playlist?list=PLdz-gps4GThxIPKevDhbUz7QmcFiAyLb9">https://www.youtube.com/playlist?list=PLdz-gps4GThxIPKevDhbUz7QmcFiAyLb9</a>): 4 yıllık, Pages Router.</li>
+<li><b>Mehmet Pekcan – Next.js 13</b> (<a href="https://www.youtube.com/playlist?list=PLf3cxVeAm439RsaHrGACExl3o060pM7W2">https://www.youtube.com/playlist?list=PLf3cxVeAm439RsaHrGACExl3o060pM7W2</a>, Udemy: <a href="https://www.udemy.com/course/sifirdan-ileri-seviye-nextjs-13-ile-web-app-gelistirme/">https://www.udemy.com/course/sifirdan-ileri-seviye-nextjs-13-ile-web-app-gelistirme/</a>): Next 13.</li>
+<li><b>Coding with Ahmet – Next.js 101</b> (<a href="https://www.youtube.com/playlist?list=PLu2NgTg9_bDxdn36UoS7He5KDBRH88Edn">https://www.youtube.com/playlist?list=PLu2NgTg9_bDxdn36UoS7He5KDBRH88Edn</a>): Next 13, yaklaşık 1 saat.</li>
+<li><b>Yusuf İzzet – Next.js 16 Eğitimi</b> (<a href="https://www.youtube.com/@yusufizzetgenc/playlists">https://www.youtube.com/@yusufizzetgenc/playlists</a>): Güncel ama 5 videoda kalmış.</li>
+<li><b>Bora Fırlangeç – Next.js 15 Hızlı Başlangıç</b> (<a href="https://www.udemy.com/course/nextjs-hizli-baslangic/">https://www.udemy.com/course/nextjs-hizli-baslangic/</a>): App Router, 1 saatlik crash kurs. Fikir edinmek için yeter, öğrenmek için yetmez.</li>
+<li>Kapsamlı Modern REACT-NEXT (A OS, 2023), React-Next-Express-Strapi (İsa Acarer, 2023), Full-Stack React (Didem Küçükkaraaslan, 2024): 2023–2024 kursları, Next yalnız bir bölüm.</li>
+<li><b>BTK Akademi:</b> Ayrı bir Next.js eğitimi bulunamadı. "React Js İleri Seviye" kursunun 9. bölümü Next.js'e ayrılmış (<a href="https://www.btkakademi.gov.tr/portal/course/react-js-ileri-seviye-44054">https://www.btkakademi.gov.tr/portal/course/react-js-ileri-seviye-44054</a>; 10 ders: routing, layouts, navigation, fetching, SQLite, API, blog). Sayfada tarih ve sürüm yok, ders süreleri giriş yapmadan görünmüyor (<b>doğrulanmadı</b>). React kursunun parçası olarak bakılabilir.</li>
+</ul>
+
+<h3>Önerilen sıra</h3>
+<div class="kural">
+<ol>
+<li><b>React temelini bitir</b> (React bölümüne bak).</li>
+<li><b>Can Boz – Next.js 16</b>: "Giriş ve Temel Kavramlar", "Rendering" (Server Action, <code>useActionState</code>, loading, error), "Caching", "API Routes" ve "Authentication" bölümlerini izle. <i>Atla:</i> "Hero UI" bölümü ile final projedeki React DatePicker, Masonry ve Load More dersleri (Next'e özgü değil). Middleware dersini izledikten sonra 16'daki <code>proxy.ts</code> adını dokümandan oku.</li>
+<li><b>Oğuzhan Atılgan</b>: Can Boz'un eksiklerini kapatmak için yalnız şu bölümleri izle: "Metadata", "Error Handling", "Paralel Rotalar" (intercepting), "Route Handlers" (cookies, headers, caching), "Önemli Yapılar" (streaming, Suspense, env). <i>Atla:</i> kurulum, routing temeli ve navigation (tekrar olur), "Yapay zeka ile blog" projesi.</li>
+<li><b>Efe Görkem Ümit (ücretsiz)</b>: yalnız "ORM seçimi", "Prisma + MongoDB" (3–4 video), "NextAuth ile güvenli login", "Clerk", "SEO/Metadata" ve <b>"VDS sunucusuna deploy"</b> videoları. <i>Atla:</i> Swiper, animasyon, marquee, reCAPTCHA ve Redux örnekleri.</li>
+<li><b>Resmî doküman (İngilizce)</b>: Next 16'ya geçiş, <code>proxy.ts</code>, <code>"use cache"</code>, self-hosting, <code>output: "standalone"</code> ve Docker konularını buradan tamamla. Hiçbir Türkçe kurs bunları anlatmıyor.</li>
+<li><i>İsteğe bağlı:</i> Ubuntu/Nginx ile kendi sunucuya deploy görmek istersen Fayik Veznedaroğlu'nun Next 16 kursundaki yalnız deploy bölümleri.</li>
+</ol>
+</div>
+<p class="tr">Yöntem: Udemy herkese açık kurs ve müfredat API'si (son güncelleme, ders adları ve süreleri), YouTube oynatma listesi sayfaları (başlıklar, yükleme zamanı), GitHub API ve package.json; hepsi 26 Kas 2026'da okundu. Konu/proje oranı bölüm sürelerinden hesaplandı. Satın alma ve giriş yapılmadı.</p>
+
+<h2 id="30-react-native">React Native + Expo — Türkçe eğitimler</h2>
+<p class="ozet">Güncel kararlı sürümler <b>Expo SDK 58</b> (15 Eki 2026) ve <b>React Native 0.88</b> (19 Eki 2026). <b>Bu sürümü kullanan Türkçe eğitim yok.</b> En yeni ve kanıtı olan seçenek Görkemli Yazılım'ın Ocak 2026 serisi: ekranda <code>expo ~54.0.7</code>, <code>react-native 0.81.4</code>, React 19.1 görünüyor, proje <code>npx create-expo-app@latest</code> ile açılıyor. Serinin ilk 54 dersi YouTube'da ücretsiz, tamamı Udemy'de ücretli. Hiçbir Türkçe eğitim <b>Expo Router</b> kullanmıyor; hepsi React Navigation'ı elle kuruyor. Yol önerisi: önce Görkemli Yazılım'ın ücretsiz YouTube serisi, ardından resmî <b>docs.expo.dev</b> eğitimi (Expo Router) ve EAS eğitimi (İngilizce).</p>
+
+<h3>Güncel sürümler (doğrulandı, 26 Kas 2026)</h3>
+<div class="tablewrap"><table class="data">
+<tr><th>Ne</th><th>Sürüm</th><th>Kaynak</th></tr>
+<tr><td>Expo SDK</td><td>58 (15 Eki 2026), içinde RN 0.88</td><td><a href="https://expo.dev/changelog/sdk-58">https://expo.dev/changelog/sdk-58</a></td></tr>
+<tr><td>React Native</td><td>0.88 (19 Eki 2026), React 19.3</td><td><a href="https://reactnative.dev/blog">https://reactnative.dev/blog</a></td></tr>
+<tr><td>Proje açma</td><td><code>npx create-expo-app@latest</code>. Global <code>expo-cli</code> artık kullanılmıyor.</td><td>docs.expo.dev</td></tr>
+</table></div>
+<p class="dikkat">SDK 54 ile 58 arasında 4 sürüm fark var. Temel bileşenler, hook'lar ve React Navigation aynı kalıyor. Paket sürümlerini ve yeni şablonun Expo Router ile gelen klasör yapısını resmî dokümandan takip et.</p>
+
+<h3>Karşılaştırma</h3>
+<div class="tablewrap"><table class="data">
+<tr><th>Eğitim</th><th>Platform / ücret</th><th>Süre · konu/proje</th><th>Son güncelleme</th><th>Sürüm kanıtı</th><th>Etiket</th></tr>
+<tr><td><b>2026 React Native Dersleri</b>, Görkemli Yazılım</td><td>YouTube, ücretsiz (54 video)</td><td>yaklaşık 10,8 sa · yaklaşık %40 konu (kurulum, bileşenler, navigation), %60 proje (Mini Profile, Film uygulaması)</td><td>Oca–Şub 2026</td><td>Ekranda package.json: <code>expo ~54.0.7</code>, <code>react-native 0.81.4</code>, <code>react 19.1.0</code>, TypeScript 5.9. <code>npx create-expo-app@latest</code> ile <i>blank-typescript</i> şablonu.</td><td><span class="etiket">Muhtemelen güncel (SDK 54)</span></td></tr>
+<tr><td><b>React Native ile Sıfırdan İlk İşe | Expo + CLI + TS</b>, Görkemli Yazılım</td><td>Udemy, ücretli · 4,6 puan (32 oy) · 343 öğrenci</td><td>27 sa 12 dk · yaklaşık 8,7 sa konu (%32), 18,5 sa proje (%68)</td><td>07/2026</td><td>YouTube serisiyle aynı dersler, dolayısıyla SDK 54. Bu sayfada SDK numarası geçmiyor.</td><td><span class="etiket">Muhtemelen güncel</span></td></tr>
+<tr><td><b>React Native, Baştan Sona Eğitim Serisi</b>, Efe Görkem Ümit</td><td>YouTube, ücretsiz (29 video)</td><td>yaklaşık 5,7 sa · Part 1–20 konu, Part 21–29 mini e-ticaret projesi ve build</td><td>Haz–Tem 2025</td><td><code>create-expo-app --template</code> ile blank (TS). SDK numarası <b>doğrulanmadı</b> (tarihe göre büyük olasılıkla SDK 53).</td><td><span class="etiket">Muhtemelen güncel / biraz eski</span></td></tr>
+<tr><td><b>Expo ile React Native Dersleri</b>, Fatih Şipka</td><td>YouTube, ücretsiz (18 ders)</td><td>yaklaşık 4–5 sa · çoğu konu, küçük örnekler</td><td>Dersler 2023–2025 arası; liste en son 5 Tem 2025'te güncellendi</td><td>Doğrulanmadı. Kısmen 2–3 yıllık dersler.</td><td><span class="etiket">Eski karışık, ek kaynak</span></td></tr>
+<tr><td><b>Uygulamalı React Native Eğitimi</b>, Can Boz</td><td>Udemy, ücretli · 4,3 · 4.770 öğrenci</td><td>20 sa 12 dk · yaklaşık 2,9 sa konu (%14), 17,3 sa proje. <b>Oran kötü.</b></td><td>09/2026 (son Expo dersi "Mayıs 2024 Expo Güncellemesi")</td><td>Expo, SDK 51 dönemi. Context, Axios, AsyncStorage ve React Navigation kullanıyor.</td><td><span class="etiket">Eski, kaçın</span></td></tr>
+<tr><td><b>React Native Dersleri</b>, Servet Çolakoğlu</td><td>Udemy, ücretli · 5,0 (7 öğrenci)</td><td>3 sa 17 dk · hep konu, kısa</td><td>07/2025</td><td>Doğrulanmadı</td><td><span class="etiket">Kısa, öğrencisi az</span></td></tr>
+<tr><td><b>React Native IOS &amp; Android</b>, Oak Academy</td><td>Udemy · 4,1 · 7.247 öğrenci</td><td>7 sa 12 dk</td><td>Sayfada "11/2026" yazıyor ama</td><td>Müfredatta global <b>EXPO-CLI</b>, <b>Lifecycle/Class</b> ve <code>withNavigation</code> (2019 dönemi) var.</td><td><span class="etiket">Eski, kaçın</span></td></tr>
+<tr><td>React Native: Başlangıçtan İleri Seviyeye, Academy Club</td><td>Udemy · 3,5</td><td>14 sa 12 dk</td><td>05/2019</td><td>React Native Router Flux kullanıyor</td><td><span class="etiket">Eski, kaçın</span></td></tr>
+<tr><td>React Native - IOS &amp; Android 2023, Savaş Kalkan</td><td>Udemy · 4,0 · 1.853 öğrenci</td><td>3 sa 58 dk, yüzeysel</td><td>12/2024</td><td>Doğrulanmadı</td><td><span class="etiket">Eski</span></td></tr>
+<tr><td>Fayik Veznedaroğlu'nun iki kursu (E-Ticaret 2026, C#/SQL/Firebase)</td><td>Udemy</td><td>9 sa 45 dk ve 14 sa 23 dk · neredeyse tamamı proje, büyük kısmı .NET backend</td><td>01/2026 ve 11/2025</td><td>Başlangıç kursu değil</td><td><span class="etiket">Konu anlatımı yok</span></td></tr>
+<tr><td>devArdo (61 video, JS+Expo) · Muhammet Arslantaş "2024" (20 video, 7,3 sa)</td><td>YouTube</td><td>—</td><td>2023 · 2024</td><td>Doğrulanmadı</td><td><span class="etiket">Eski</span></td></tr>
+<tr><td>Techcareer "React Native ile Mobil Uygulama Geliştirme"</td><td>techcareer.net, ücretsiz</td><td>10 sa 45 dk (sayfada 17 sa da yazıyor)</td><td>Tarih yok</td><td>RN CLI (JDK, Maven), class component ve lifecycle. Expo yok.</td><td><span class="etiket">Eski, kaçın</span></td></tr>
+<tr><td>BTK Akademi</td><td>—</td><td colspan="4"><b>React Native kursu yok.</b> "React Native" ve "mobil" aramalarında yalnız React JS, Jetpack Compose ve Huawei kursları çıktı.</td></tr>
+</table></div>
+
+<h3>Müfredat kapsamı (yalnız önerilenler)</h3>
+<div class="tablewrap"><table class="data">
+<tr><th>Konu</th><th>Görkemli YT (ücretsiz)</th><th>Görkemli Udemy</th><th>Efe Görkem Ümit</th><th>docs.expo.dev (EN)</th></tr>
+<tr><td>Kurulum: Expo Go, emülatör, gerçek cihaz</td><td>✔ (Android ve iOS)</td><td>✔</td><td>✔</td><td>✔</td></tr>
+<tr><td>Core components (View, Text, Image, ScrollView, TextInput, Modal)</td><td>✔</td><td>✔</td><td>✔</td><td>kısmen</td></tr>
+<tr><td>FlatList</td><td>film projesinde</td><td>✔</td><td>✔</td><td>—</td></tr>
+<tr><td>StyleSheet / Flexbox / Dimensions</td><td>✔</td><td>✔</td><td>✔</td><td>✔</td></tr>
+<tr><td>Navigation (stack/tab)</td><td>React Navigation</td><td>React Navigation</td><td>React Navigation</td><td><b>Expo Router</b></td></tr>
+<tr><td>State (useState/useEffect, Redux Toolkit)</td><td>hook'lar</td><td>✔ ve RTK</td><td>✔ ve Redux</td><td>hook'lar</td></tr>
+<tr><td>API'den veri çekme</td><td>✔ (film API)</td><td>✔</td><td>—</td><td>—</td></tr>
+<tr><td>Form ve doğrulama</td><td>TextInput</td><td>✔ (Controller, Yup)</td><td>TextInput</td><td>—</td></tr>
+<tr><td>AsyncStorage / SecureStore</td><td>doğrulanmadı</td><td>AsyncStorage ✔ · SecureStore ✘</td><td>AsyncStorage ✔</td><td>—</td></tr>
+<tr><td>Push bildirim</td><td>✘</td><td>yalnız CLI ve Firebase ile</td><td>✘</td><td>ayrı rehber</td></tr>
+<tr><td>Kamera / izinler</td><td>✘</td><td>✘</td><td>✘</td><td>image picker ✔</td></tr>
+<tr><td>Auth</td><td>✘</td><td>Firebase, Google Login</td><td>✘</td><td>—</td></tr>
+<tr><td>APK/AAB/IPA, mağaza</td><td>✘</td><td>✔ (APK/AAB, Android ve iOS yayın)</td><td>✔ EAS build (Part 29)</td><td>✔ EAS eğitimi</td></tr>
+<tr><td>NativeWind</td><td>✘</td><td>✘</td><td>✔ (Part 17)</td><td>—</td></tr>
+<tr><td>TypeScript</td><td>✔</td><td>✔</td><td>✔</td><td>✔</td></tr>
+</table></div>
+
+<h3>Kartlar</h3>
+<div class="kural"><b>1. Görkemli Yazılım, 2026 React Native Dersleri (YouTube, ücretsiz)</b><br>
+<a href="https://www.youtube.com/playlist?list=PL6huaSWRtPK9brdeTetHrDvGdZDDDT4zt">https://www.youtube.com/playlist?list=PL6huaSWRtPK9brdeTetHrDvGdZDDDT4zt</a><br>
+54 ders. 1–11: Expo/CLI farkı, kurulum, Android ve iOS cihaz, emülatör. 12–24: core components. 25–32: Mini Profile projesi. 33–38: Stack ve BottomTabs (<code>useRoute</code>). 39 ve sonrası: Film projesi (API, arama, FlatList kartları). Sürüm kanıtı 11. derste (<a href="https://www.youtube.com/watch?v=KjckAgsI33U">https://www.youtube.com/watch?v=KjckAgsI33U</a>, yaklaşık 8:48): <code>expo ~54.0.7</code> ve <code>react-native 0.81.4</code>. Proje 5. derste (<a href="https://www.youtube.com/watch?v=K7EesaMrY00">https://www.youtube.com/watch?v=K7EesaMrY00</a>, 20 Oca 2026) <code>npx create-expo-app@latest</code> ile açılıyor. Eksikleri: Expo Router, bildirim, kamera, EAS.</div>
+<div class="kural"><b>2. React Native ile Sıfırdan İlk İşe | Expo + CLI + TS (Udemy, ücretli)</b><br>
+<a href="https://www.udemy.com/course/sifirdan-ilk-ise-react-native-kursu/">https://www.udemy.com/course/sifirdan-ilk-ise-react-native-kursu/</a><br>
+YouTube serisinin tamamı. Ek olarak Redux Toolkit, Reanimated, E-Commerce projesi (form ve Yup, Firebase auth ve Firestore, i18next), APK/AAB ile Android ve iOS yayın, RN CLI, Google Login ve bildirim. Yorumlarda "React bilmeden zorlanılır" deniyor, bu yüzden React temelinden sonra uygun. Eksikleri: Expo Router, SecureStore, kamera, NativeWind. Deployment EAS ile mi yapılıyor, doğrulanmadı.</div>
+<div class="kural"><b>3. Efe Görkem Ümit, React Native Baştan Sona (YouTube, ücretsiz)</b><br>
+<a href="https://www.youtube.com/playlist?list=PLaZoPjR0BnOEKYbXf7T6Ntz_z8Es263PE">https://www.youtube.com/playlist?list=PLaZoPjR0BnOEKYbXf7T6Ntz_z8Es263PE</a><br>
+Kısa ve konu ağırlıklı. Görkemli'de olmayan iki konuda tamamlayıcı: <b>NativeWind</b> (Part 17) ve <b>EAS build</b> (Part 28–29). Ayrıca Redux sepeti ve AsyncStorage var. SDK numarası doğrulanmadı (Haziran 2025).</div>
+<div class="kural"><b>Resmî alternatif (İngilizce, en güncel)</b><br>
+Expo eğitimi: <a href="https://docs.expo.dev/tutorial/introduction/">https://docs.expo.dev/tutorial/introduction/</a>. Expo Router (native tabs), image picker, modal, gesture, splash ve ikon konularını işliyor.<br>
+EAS eğitimi: <a href="https://docs.expo.dev/tutorial/eas/introduction/">https://docs.expo.dev/tutorial/eas/introduction/</a>. Development build, Android ve iOS production build ve sürüm yönetimi.</div>
+
+<h3>Öneri: React temelinden sonra</h3>
+<ol>
+<li>Görkemli Yazılım'ın ücretsiz YouTube serisi (1–38. dersler, istersen film projesi de).</li>
+<li>Resmî docs.expo.dev eğitimi. Burada <b>Expo Router</b>'a geç; yeni projeler bu yapıyla başlıyor.</li>
+<li>Bildirim, güvenli veri saklama ve kamera gerektiren bir kurum içi uygulama (örnek senaryo: bir kurumun, ör. bir hastanenin, mobil uygulaması) için gerekenler: EAS eğitimi, sonra <code>expo-notifications</code>, <code>expo-secure-store</code> ve <code>expo-camera</code> rehberleri (docs.expo.dev). Türkçe kaynaklarda bu konular eksik.</li>
+<li>İsteğe bağlı: daha çok proje pratiği ve Redux/Firebase için Görkemli'nin Udemy kursu. Stil için Efe Görkem Ümit'in NativeWind dersi.</li>
+</ol>
+<p class="dikkat">Udemy'deki "Son güncelleme" tarihi tek başına kanıt sayılmaz. Oak Academy'de "11/2026" yazıyor ama müfredatta <code>withNavigation</code> ve global <code>expo-cli</code> var.</p>
+
+      </div>
+
+    </div>
+  </main>
+</div>
+
+<script src="../../../assets/app.js"></script>
+</body>
+</html>

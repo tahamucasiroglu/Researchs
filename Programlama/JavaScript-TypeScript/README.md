@@ -1,6 +1,6 @@
 # JavaScript ve TypeScript
 
-Tarayıcıda ve Node.js üzerinde çalışan JavaScript, onun üzerine statik tip ekleyen TypeScript ve en yaygın arayüz kütüphanesi React için sıralı bir öğrenme yolu. Temel fikir şudur: React bir JavaScript kütüphanesidir; JavaScript bilmeden React'a atlamak, bir şey bozulduğunda tıkanmak demektir. Bu yüzden sıra JavaScript → TypeScript → React → ekosistemdir. C# bilen biri için tanıdık ve yeni kavramlar ayrıca işaretlenmiştir. HTML ve CSS bu bölümün ön koşuludur ve [HTML-CSS](../HTML-CSS/) bölümünde anlatılır.
+Tarayıcıda ve Node.js üzerinde çalışan JavaScript, onun üzerine statik tip ekleyen TypeScript ve en yaygın arayüz kütüphanesi React için sıralı bir öğrenme yolu. Temel fikir şudur: React bir JavaScript kütüphanesidir; JavaScript bilmeden React'a atlamak, bir şey bozulduğunda tıkanmak demektir. Bu yüzden sıra JavaScript → TypeScript → React → ekosistemdir. C#'tan gelenler için tanıdık ve yeni kavramlar ayrıca işaretlenmiştir; 05–07 numaralı sayfalar ise React → Next.js → React Native yolunu uygulamaya döker (yol haritası, Türkçe eğitimler, kurulum ve yayınlama). HTML ve CSS bu bölümün ön koşuludur ve [HTML-CSS](../HTML-CSS/) bölümünde anlatılır.
 
 ## İçindekiler
 
@@ -8,7 +8,10 @@ Tarayıcıda ve Node.js üzerinde çalışan JavaScript, onun üzerine statik ti
 - [TypeScript](02-typescript/) — Temel tipler, yapısal tipleme ve daraltma, generics, utility type'lar, `tsconfig`, decorator'lar ve C# geliştiricisinin takıldığı yerler.
 - [React](03-react/) — Bileşen, props, state ve render döngüsü, hook'ların tamamı, Context, performans, formlar, veri çekme, yönlendirme, React 18/19 özellikleri ve test.
 - [Ekosistem ve Araçlar](04-ekosistem-ve-araclar/) — Paket yöneticileri, Vite ve derleme araçları, Next.js gibi meta-framework'ler, state yönetimi, UI kütüphaneleri, test, kod kalitesi, dağıtım ve .NET ile entegrasyon.
-- [Kütüphaneler](kutuphaneler/) — Çalışılan npm kütüphaneleri, her biri kendi klasöründe. İlk: [Image-to-Pixel](kutuphaneler/image-to-pixel/) — görselleri ve videoları piksel sanatına çeviren MIT lisanslı motor.
+- [React · Next.js · React Native Yol Haritası](05-react-next-yol-haritasi/) — Öğrenme sırası, öncelik işaretli anahtar kelimeler, veri çekme ve arka uç bağlantısı, sürüm farkları, araç seçimi ve örnek proje iskeletleri (Kasım 2026).
+- [Türkçe Eğitimler](06-turkce-egitimler/) — React, Next.js ve React Native için Türkçe YouTube / Udemy / BTK Akademi eğitimlerinin kanıt düzeyli karşılaştırması ve izleme sırası.
+- [Kurulum ve Yayınlama](07-kurulum-ve-yayinlama/) — Ortam kontrolü, VS Code eklentileri, Vite / Next.js / Expo ilk iskeletleri, sık komutlar, sunucuya yayın (PM2 + Nginx, Docker, IIS, EAS Build) ve sorun giderme.
+- [Kütüphaneler](kutuphaneler/) — Çalışılan npm kütüphaneleri ve seçim rehberleri: [Image-to-Pixel](kutuphaneler/image-to-pixel/) — görselleri ve videoları piksel sanatına çeviren MIT lisanslı motor; [React / Next Kütüphane Seçimi](kutuphaneler/react-next-kutuphane-secimi/) — lisans ve bakım durumu kanıtlı karşılaştırma, önerilen yığın.
 
 HTML anlatım: [index.html](index.html) (bölümün genel bakışı: katman sırası ve her katmanda ne kadar durulacağı; yerelde tarayıcıda açılır)
 

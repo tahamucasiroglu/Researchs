@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>React · Next.js · React Native: Yol Haritası ve Anahtar Kelimeler</title>
+<meta name="description" content="React, Next.js ve React Native için öğrenme sırası, anahtar kelimeler ve sürüm farkları.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<style>
+  .content .ozet { border-left: 3px solid var(--accent); background: var(--accent-wash); padding: .6rem .9rem; margin: 1rem 0; border-radius: var(--radius); }
+  .content .ozet::before { content: "Özet: "; font-weight: 600; color: var(--accent-ink); }
+  .content .kural { border: 1px solid var(--accent); background: var(--paper-raise); padding: .6rem .9rem; margin: 1rem 0; border-radius: var(--radius); }
+  .content .dikkat { border-left: 3px solid var(--flag); background: var(--flag-wash); padding: .6rem .9rem; margin: 1rem 0; border-radius: var(--radius); }
+  .content .dikkat::before { content: "Dikkat: "; font-weight: 600; color: var(--flag); }
+  .content .tr { color: var(--ink-soft); font-style: italic; }
+  .content .en { font-weight: 600; }
+  .content .dogru { color: var(--accent); font-weight: 600; }
+  .content .yanlis { color: var(--flag); text-decoration: line-through; }
+  .content .iki-sutun { columns: 2; column-gap: 1.4rem; }
+  .content .uc-sutun { columns: 3; column-gap: 1.1rem; }
+  .content .iki-sutun li, .content .uc-sutun li { break-inside: avoid; }
+  .content details.soru { border: 1px dashed var(--rule-strong); padding: .35rem .7rem; margin: .4rem 0; border-radius: var(--radius); }
+  .content details.soru summary { cursor: pointer; font-weight: 600; }
+  .content .cevap { color: var(--accent); }
+  .content .etiket { display: inline-block; font-family: var(--f-mono); font-size: .72rem; padding: 0 .35rem; border: 1px solid var(--rule-strong); border-radius: var(--radius); color: var(--ink-soft); }
+  .content pre { margin: 1rem 0 1.4rem; padding: .9rem 1rem; background: var(--paper-sink); border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: var(--radius); overflow-x: auto; font-size: .82rem; line-height: 1.5; }
+  .content pre code { background: none; border: 0; padding: 0; font-size: inherit; white-space: pre; }
+  .content table.data th { text-transform: none; }
+  @media (max-width: 640px) { .content .iki-sutun, .content .uc-sutun { columns: 1; } }
+  @media print { .content details.soru > * { display: block; } }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <button class="iconbtn" type="button" data-menu-toggle aria-expanded="false" aria-controls="sidebar">İÇİNDEKİLER</button>
+  <span class="topbar__title">React · Next.js Yol Haritası</span>
+</div>
+
+<div class="layout">
+
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="../index.html">
+      <span class="brand__mark">Programlama · JavaScript / TypeScript</span>
+      <span class="brand__name">JavaScript ve TypeScript Anahtar Listesi</span>
+      <span class="brand__sub">JS → TS → React → Araçlar</span>
+    </a>
+
+    <nav aria-label="Bölümler">
+      <div class="nav-group">
+        <div class="nav-group__title">Başlangıç</div>
+        <ul class="nav-list">
+          <li><a class="nav-item" href="../index.html"><span class="nav-num">00</span><span>Genel Bakış</span></a></li>
+        </ul>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-group__title">Dil</div>
+        <ul class="nav-list">
+          <li><a class="nav-item" href="../01-javascript/index.html"><span class="nav-num">01</span><span>JavaScript</span></a></li>
+          <li><a class="nav-item" href="../02-typescript/index.html"><span class="nav-num">02</span><span>TypeScript</span></a></li>
+        </ul>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-group__title">Kütüphane ve araçlar</div>
+        <ul class="nav-list">
+          <li><a class="nav-item" href="../03-react/index.html"><span class="nav-num">03</span><span>React</span></a></li>
+          <li><a class="nav-item" href="../04-ekosistem-ve-araclar/index.html"><span class="nav-num">04</span><span>Ekosistem ve Araçlar</span></a></li>
+          <li><a class="nav-item" href="index.html"><span class="nav-num">05</span><span>React · Next.js Yol Haritası</span></a></li>
+          <li><a class="nav-item" href="../06-turkce-egitimler/index.html"><span class="nav-num">06</span><span>Türkçe Eğitimler</span></a></li>
+          <li><a class="nav-item" href="../07-kurulum-ve-yayinlama/index.html"><span class="nav-num">07</span><span>Kurulum ve Yayınlama</span></a></li>
+        </ul>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-group__title">Kütüphaneler</div>
+        <ul class="nav-list">
+          <li><a class="nav-item" href="../kutuphaneler/index.html"><span class="nav-num">08</span><span>Kütüphaneler</span></a></li>
+          <li><a class="nav-item" href="../kutuphaneler/image-to-pixel/index.html"><span class="nav-num">·</span><span>Image-to-Pixel</span></a></li>
+          <li><a class="nav-item" href="../kutuphaneler/react-next-kutuphane-secimi/index.html"><span class="nav-num">·</span><span>React / Next Kütüphane Seçimi</span></a></li>
+        </ul>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-group__title">Diğer dosyalar</div>
+        <ul class="nav-list">
+          <li><a class="nav-item" href="../../index.html"><span class="nav-num">&larr;</span><span>Programlama (ana sayfa)</span></a></li>
+          <li><a class="nav-item" href="../../HTML-CSS/index.html"><span class="nav-num">&larr;</span><span>HTML ve CSS</span></a></li>
+          <li><a class="nav-item" href="../../CSharp-DotNet/index.html"><span class="nav-num">&larr;</span><span>.NET</span></a></li>
+          <li><a class="nav-item" href="../../Java/index.html"><span class="nav-num">&larr;</span><span>Java</span></a></li>
+          <li><a class="nav-item" href="../../Python/index.html"><span class="nav-num">&larr;</span><span>Python</span></a></li>
+          <li><a class="nav-item" href="../../Go/index.html"><span class="nav-num">&larr;</span><span>Go</span></a></li>
+          <li><a class="nav-item" href="../../Rust/index.html"><span class="nav-num">&larr;</span><span>Rust</span></a></li>
+          <li><a class="nav-item" href="../../Blockchain/index.html"><span class="nav-num">&larr;</span><span>Blockchain</span></a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="sidebar__foot">
+Sıralı bir yol haritası: React'a doğrudan atlamak yerine altındaki dili kurar. Anlatım yok, araştırma başlığı var. Ön koşul: HTML ve CSS bölümü.
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="wrap">
+
+      <header class="page-head">
+        <div class="eyebrow">Bölüm 05 · Çalışma rehberi</div>
+        <h1 class="page-title">React, Next.js ve React Native <em>yol haritası</em></h1>
+        <p class="lede">React → Next.js (App Router) → React Native / Expo için öğrenme sırası, sıralı anahtar kelime listeleri, sürüm farkları, veri çekme ve bir arka uç API'sine bağlanma.</p>
+        <div class="head-meta">Araştırma tarihi 26 Kasım 2026 &middot; Sürüm bilgileri resmî kaynaklardan doğrulandı; kullanmadan önce yeniden teyit et</div>
+      </header>
+
+      <div class="content">
+
+<h2 id="01-buyuk-resim"><span class="h-num">§ 1</span>Büyük resim: React, Next.js, React Native, Expo</h2>
+<p class="ozet">React bir <b>arayüz kütüphanesi</b>dir (bileşenlerden ekran kurar). Next.js, React'ın üstüne kurulmuş <b>full-stack çerçeve</b>dir: sayfa yönlendirme, sunucuda çalıştırma, API uçları, derleme ve yayın onda. React Native aynı React fikriyle <b>mobil (iOS/Android) yerel uygulama</b> yazdırır; Expo da React Native'in "Next.js'i"dir. Yani "Next backend, React frontend" <span class="yanlis">doğru değil</span>: <span class="dogru">Next.js = React + sunucu + yönlendirme + derleme</span>.</p>
+
+<h3>Kim ne yapar</h3>
+<div class="tablewrap"><table class="data">
+<tr><th>Araç</th><th>Ne</th><th>Nerede çalışır</th><th>.NET'teki en yakın karşılığı (C#/.NET'ten geliyorsan)</th></tr>
+<tr><td><b>React</b> 19.3</td><td>UI kütüphanesi: bileşen, durum (state), JSX</td><td>Tarayıcı (ve sunucu, bir çerçeve ile)</td><td>Blazor bileşen modeli / Razor bileşenleri</td></tr>
+<tr><td><b>Vite</b> 8</td><td>Geliştirme sunucusu + derleyici (bundler). Çerçeve değil</td><td>Geliştirici makinesi</td><td><code>dotnet watch</code> + MSBuild</td></tr>
+<tr><td><b>Next.js</b> 16.4</td><td>React çerçevesi: dosya tabanlı yönlendirme, Server Components, Server Actions, Route Handlers, önbellek, derleme</td><td>Node.js sunucusu + tarayıcı</td><td>ASP.NET Core (Razor Pages/MVC + minimal API bir arada)</td></tr>
+<tr><td><b>React Native</b> 0.88</td><td>React bileşenleriyle <i>yerel</i> mobil arayüz (<code>&lt;View&gt;</code>, <code>&lt;Text&gt;</code>; HTML yok)</td><td>Telefon</td><td>.NET MAUI</td></tr>
+<tr><td><b>Expo</b> SDK 58</td><td>React Native çerçevesi: hazır yerel modüller, Expo Router, EAS bulut derleme</td><td>Telefon + bulut derleme</td><td>MAUI şablonları + Visual Studio App Center benzeri</td></tr>
+</table></div>
+
+<div class="kural"><b>Tek cümle:</b> React'ı öğrenmeden Next.js de React Native de öğrenilmez; ikisi de "React + kendi platformu"dur. React bilgisi üç yerde de aynen kullanılır (bileşen, props, state, hook).</div>
+
+<h3>.NET → React/Next sözlüğü (C#/.NET'ten geliyorsan)</h3>
+<div class="tablewrap"><table class="data">
+<tr><th>React / Next.js</th><th>.NET karşılığı</th><th>Not</th></tr>
+<tr><td>Component (bileşen)</td><td>Razor bileşeni (<code>.razor</code>)</td><td>Sadece bir fonksiyon; JSX döndürür</td></tr>
+<tr><td>Props</td><td><code>[Parameter]</code></td><td>Salt okunur; çocuk değiştiremez</td></tr>
+<tr><td>State (<code>useState</code>)</td><td>Bileşen alanı + <code>StateHasChanged()</code></td><td>Değişince React kendisi yeniden çizer</td></tr>
+<tr><td><code>useEffect</code></td><td><code>OnAfterRenderAsync</code> / <code>IDisposable</code></td><td>Dış dünyayla eşitleme</td></tr>
+<tr><td>Context</td><td><code>CascadingValue</code> / scoped DI</td><td>Ağaç boyunca değer geçirme</td></tr>
+<tr><td>JSX</td><td>Razor söz dizimi</td><td><code>{ }</code> içinde JS ifadesi</td></tr>
+<tr><td><code>app/</code> klasörü + <code>page.tsx</code></td><td>Razor Pages <code>@page</code></td><td>Klasör = URL</td></tr>
+<tr><td><code>layout.tsx</code></td><td><code>_Layout.cshtml</code></td><td>İç içe olabilir</td></tr>
+<tr><td>Route Handler (<code>route.ts</code>)</td><td>Minimal API <code>app.MapGet</code></td><td>GET/POST fonksiyonu dışa aktarılır</td></tr>
+<tr><td>Server Action (<code>'use server'</code>)</td><td>Form POST handler (<code>OnPostAsync</code>)</td><td>Formdan doğrudan sunucu fonksiyonu</td></tr>
+<tr><td>Server Component</td><td>Sunucuda render edilen Razor view</td><td>Varsayılan; veritabanına doğrudan erişebilir</td></tr>
+<tr><td>Client Component (<code>'use client'</code>)</td><td>Blazor WASM bileşeni</td><td>Tarayıcıda etkileşim</td></tr>
+<tr><td><code>proxy.ts</code> (eski adı <code>middleware.ts</code>)</td><td>Middleware (<code>app.Use</code>)</td><td>İstek öncesi yönlendirme/kontrol</td></tr>
+<tr><td><code>.env.local</code> + <code>process.env</code></td><td><code>appsettings.json</code> + User Secrets</td><td><code>NEXT_PUBLIC_</code> önekli olan tarayıcıya gider</td></tr>
+<tr><td><code>package.json</code> / npm</td><td><code>.csproj</code> / NuGet</td><td><code>node_modules</code> ≈ paket önbelleği</td></tr>
+<tr><td>Zod şeması</td><td>DataAnnotations / FluentValidation</td><td>Hem istemci hem sunucuda</td></tr>
+<tr><td>Prisma / Drizzle</td><td>EF Core</td><td>Şema → tip güvenli sorgu</td></tr>
+<tr><td>TanStack Query</td><td><code>IMemoryCache</code> + HttpClient sarmalı</td><td>İstemci tarafı sunucu verisi önbelleği</td></tr>
+<tr><td>Auth.js / Better Auth</td><td>ASP.NET Core Identity</td><td>Oturum, sağlayıcı, çerez</td></tr>
+</table></div>
+
+<div class="dikkat">Next.js'in sunucusu bir <b>Node.js süreci</b>dir (IIS/Kestrel gibi). Bir kurum (ör. bir hastane) uygulamayı kendi sunucusunda çalıştıracaksa bu süreç PM2 / Docker ile ayakta tutulur, önüne Nginx konur (bkz. Bölüm 9).</div>
+
+<details class="soru"><summary>Next.js "backend" midir, "frontend" midir?</summary><div class="cevap">İkisi. React bileşenlerini hem sunucuda hem tarayıcıda çalıştıran full-stack çerçevedir; Route Handler ve Server Action ile sunucu kodu da yazılır.</div></details>
+<details class="soru"><summary>Vite ile Next.js farkı?</summary><div class="cevap">Vite yalnız geliştirme sunucusu + derleyici; sonuç tarayıcıda çalışan statik dosyalardır (SPA). Next.js yönlendirme, sunucu render, API uçları ve önbellek getiren çerçevedir.</div></details>
+<details class="soru"><summary>Razor <code>[Parameter]</code>'ın React karşılığı nedir, çocuk bileşen onu değiştirebilir mi?</summary><div class="cevap">Props. Değiştiremez; değişiklik isteğini üst bileşenin verdiği bir fonksiyonu (callback) çağırarak bildirir.</div></details>
+<details class="soru"><summary>Expo ile React Native ilişkisi?</summary><div class="cevap">Expo, React Native üzerine kurulu çerçeve/araç takımıdır (Next.js–React ilişkisi gibi); React Native ekibi de yeni uygulamalara bir çerçeve (Expo) öneriyor.</div></details>
+
+<h2 id="02-ogrenme-sirasi"><span class="h-num">§ 2</span>Öğrenme sırası ve gerekçesi</h2>
+<p class="ozet">Sıra: <b>① JS/TS temeli kontrolü → ② React (Vite ile, tek başına) → ③ Next.js App Router → ④ React Native + Expo</b>. React'ı önce, sade bir Vite projesinde, zaten bildiğin bir backend'e (C#/.NET'ten geliyorsan küçük bir <b>.NET minimal API</b>'ye) bağlanarak öğren: tek bilinmeyen React olur. Sonra Next.js'te sunucu tarafını (Server Component, Server Action, Route Handler) öğren. Mobil en son; React bilgisi oraya aynen taşınır.</p>
+
+<h3>Sık sorulan soru: "Önce Next.js öğrenip backend'ini React'la mı test edeyim, yoksa .NET backend + React mi?"</h3>
+<div class="tablewrap"><table class="data">
+<tr><th>Seçenek</th><th>Değerlendirme</th></tr>
+<tr><td>Önce Next.js, "backend'ini React'la test"</td><td><span class="yanlis">Önerilmez.</span> Next.js'in ekranları zaten React bileşenidir; React bilmeden Next.js'e girince iki yeni şey aynı anda öğrenilir (bileşen/state + sunucu/istemci ayrımı, önbellek). Hata çıkınca hangisinden olduğu anlaşılmaz.</td></tr>
+<tr><td>.NET Web API + React (Vite)</td><td><span class="dogru">React öğrenmek için en iyi başlangıç.</span> C#/.NET'ten geliyorsan backend tanıdık (C#, EF Core, PostgreSQL); öğrenilen tek şey React + veri çekme. CORS, JSON, token gibi kavramlar da gerçek hayattaki gibi görünür.</td></tr>
+<tr><td>Next.js tek başına (full-stack)</td><td><span class="dogru">Full-stack proje için hedef.</span> Projenin yığını React + Next.js ise basit veri işlerini Route Handler / Server Action + ORM ile Next içinde çözmek beklenebilir.</td></tr>
+<tr><td>Next.js (arayüz + ince sunucu katmanı) + .NET API</td><td><span class="dogru">C#/.NET'ten geliyorsan güçlü seçenek.</span> Ağır iş mantığı, WhatsApp entegrasyonu, kurumun mevcut sistemlerinin API'si .NET'te; Next.js Server Component'lerden .NET'i çağırır (BFF deseni). Gerekçesi kolay açıklanır.</td></tr>
+</table></div>
+
+<div class="kural"><b>Karar (C#/.NET'ten geliyorsan):</b> React'ı Vite + küçük .NET API ile öğren (köprü). Next.js'e geçince aynı ekranı App Router'a taşı; önce .NET'i Server Component'ten çağır, sonra aynı şeyi Route Handler/Server Action + Prisma/Drizzle ile Next içinde yap. Böylece proje hangi biçimde istenirse istensin iki yol da elde olur.</div>
+
+<h3>Adımlar ve öncelik</h3>
+<div class="tablewrap"><table class="data">
+<tr><th>#</th><th>Adım</th><th>Çıktı (kendini sına)</th><th>Öncelik</th></tr>
+<tr><td>1</td><td>JS/TS temeli kontrolü (Bölüm 3 listesi)</td><td><code>async/await</code>, <code>map/filter</code>, destructuring, modül <code>import/export</code> rahat okunuyor</td><td>★</td></tr>
+<tr><td>2</td><td>React çekirdeği: bileşen, JSX, props, state, liste/<code>key</code>, olay, koşullu render, form</td><td>Vite'ta "Hasta listesi + arama kutusu" (sahte veri)</td><td>★</td></tr>
+<tr><td>3</td><td>React veri: <code>useEffect</code> ile fetch → TanStack Query</td><td>Aynı liste .NET minimal API'den (<code>GET /api/patients?q=</code>)</td><td>★</td></tr>
+<tr><td>4</td><td>Next.js App Router: <code>app/</code>, <code>page</code>, <code>layout</code>, Server/Client Component</td><td>Randevu listesi sayfası (Server Component'te fetch)</td><td>★</td></tr>
+<tr><td>5</td><td>Next.js yazma: Server Action + Zod, Route Handler</td><td>"Randevu oluştur" formu; <code>/api/appointments</code> ucu</td><td>★</td></tr>
+<tr><td>6</td><td>Kimlik doğrulama, <code>proxy.ts</code>, ortam değişkenleri</td><td>Giriş yapmayan <code>/panel</code>'e giremiyor</td><td>◆</td></tr>
+<tr><td>7</td><td>Veritabanı (Prisma/Drizzle + PostgreSQL), UI (Tailwind + shadcn/ui)</td><td>Gerçek tablo, düzgün görünen panel</td><td>◆</td></tr>
+<tr><td>8</td><td>Yayın: <code>next build</code>, <code>output: 'standalone'</code>, PM2/Docker, Nginx</td><td>Kendi makinede üretim kipinde çalışıyor</td><td>◆</td></tr>
+<tr><td>9</td><td>React Native + Expo: bileşenler, Expo Router, API'ye bağlanma</td><td>"Randevularım" mobil ekranı (Expo Go'da)</td><td>○ (proje mobil isterse ★)</td></tr>
+</table></div>
+<p><span class="etiket">★ ilk proje için şart</span> <span class="etiket">◆ önemli</span> <span class="etiket">○ sonra</span></p>
+
+<div class="dikkat">Flutter'dan geliyorsan bu bilgi işe yarar: "widget ağacı + state değişince yeniden çiz" fikri React'ta da aynı. Fark: React'ta bileşen bir <b>fonksiyon</b>dur, state <b>hook</b> ile tutulur.</div>
+
+<details class="soru"><summary>Neden React'ı Next.js'ten önce, ayrı bir Vite projesinde öğreniyoruz?</summary><div class="cevap">Next.js'in her sayfası React bileşeni; React bilinmeden sunucu/istemci ayrımı ve önbellek de eklenince hata kaynağı ayırt edilemez. Vite'ta yalnız React vardır.</div></details>
+<details class="soru"><summary>React öğrenirken backend olarak neden tanıdık bir teknoloji (ör. .NET)?</summary><div class="cevap">Tanıdık olduğu için tek bilinmeyen React kalır; ayrıca CORS, JSON, token gibi gerçek entegrasyon konuları da görülür.</div></details>
+<details class="soru"><summary>Bir projede Next.js + .NET API birlikte kullanılırsa Next.js'in görevi ne olur?</summary><div class="cevap">Arayüz + ince sunucu katmanı (BFF): sayfaları render eder, .NET'i sunucudan çağırır, token'ı tarayıcıya göstermeden iletir, form işlemlerini Server Action ile alır.</div></details>
+<details class="soru"><summary>React Native neden en sonda?</summary><div class="cevap">React bilgisi aynen taşınır, yalnız HTML yerine yerel bileşenler ve mobil yönlendirme öğrenilir; React bilmeden başlamak iki işi birden öğrenmek olur.</div></details>
+
+<h2 id="03-js-ts-temeli"><span class="h-num">§ 3</span>JS/TS ön koşul anahtar kelimeleri</h2>
+<p class="ozet">React kodunun yarısı "modern JavaScript"tir. Aşağıdakileri okuyup anlatabiliyorsan React'a geç. C#'tan geliyorsan tuzaklar: <code>==</code> / <code>===</code>, <code>this</code>, değişmez (immutable) güncelleme alışkanlığı, <code>null</code>/<code>undefined</code> ikiliği ve TypeScript tiplerinin çalışma anında <b>yok olması</b>.</p>
+
+<h3>JavaScript (sıralı)</h3>
+<div class="tablewrap"><table class="data">
+<tr><th>#</th><th>Anahtar kelime</th><th>Kısaca / C# köprüsü</th><th></th></tr>
+<tr><td>1</td><td><code>let</code> / <code>const</code> (<code>var</code> yok)</td><td><code>const</code> ≈ <code>readonly</code> referans; nesnenin içi yine değişebilir</td><td>★</td></tr>
+<tr><td>2</td><td>Arrow function <code>(x) =&gt; x * 2</code></td><td>C# lambda'sı; React'ta her yerde</td><td>★</td></tr>
+<tr><td>3</td><td>Template literal <code>`Merhaba ${ad}`</code></td><td>C# <code>$"..."</code></td><td>★</td></tr>
+<tr><td>4</td><td>Destructuring <code>const { ad, yas } = hasta</code></td><td>C# deconstruct; props'ta sürekli: <code>function Kart({ hasta })</code></td><td>★</td></tr>
+<tr><td>5</td><td>Spread / rest <code>{ ...hasta, tel }</code>, <code>[...liste, yeni]</code></td><td>C# <code>with</code> ifadesi; state güncellemenin temeli</td><td>★</td></tr>
+<tr><td>6</td><td>Dizi metotları <code>map</code>, <code>filter</code>, <code>find</code>, <code>some</code>, <code>reduce</code></td><td>LINQ <code>Select</code>, <code>Where</code>, <code>FirstOrDefault</code>, <code>Any</code>, <code>Aggregate</code></td><td>★</td></tr>
+<tr><td>7</td><td>Modüller <code>import</code> / <code>export</code> / <code>export default</code></td><td><code>using</code> + public; dosya başına bir varsayılan dışa aktarım</td><td>★</td></tr>
+<tr><td>8</td><td>Promise, <code>async</code> / <code>await</code>, <code>try/catch</code></td><td><code>Task</code> + <code>await</code>; <code>Promise.all</code> ≈ <code>Task.WhenAll</code></td><td>★</td></tr>
+<tr><td>9</td><td><code>fetch</code> + <code>res.json()</code> + <code>res.ok</code></td><td><code>HttpClient</code>; 404/500'de <b>hata fırlatmaz</b>, <code>res.ok</code> kontrol et</td><td>★</td></tr>
+<tr><td>10</td><td>Optional chaining <code>a?.b</code>, nullish <code>a ?? b</code></td><td>C# ile aynı</td><td>★</td></tr>
+<tr><td>11</td><td>Truthy/falsy, <code>&amp;&amp;</code> ile koşul, ternary</td><td>JSX'te <code>{liste.length &gt; 0 &amp;&amp; ...}</code>; <code>0</code> ekrana basılır, dikkat</td><td>★</td></tr>
+<tr><td>12</td><td><code>===</code> ve <code>!==</code></td><td>Her zaman üçlü eşittir</td><td>★</td></tr>
+<tr><td>13</td><td>Nesne/dizi referans eşitliği</td><td>React değişikliği referansla anlar → yeni nesne üret, içini değiştirme</td><td>★</td></tr>
+<tr><td>14</td><td>Closure (kapanım)</td><td>Fonksiyon dış değişkeni hatırlar; "eski state" hatalarının kaynağı</td><td>◆</td></tr>
+<tr><td>15</td><td>JSON <code>JSON.stringify</code> / <code>parse</code>, <code>Date</code></td><td>Tarihler JSON'da metin gelir; çevirmek gerekir</td><td>◆</td></tr>
+<tr><td>16</td><td>npm, <code>package.json</code>, <code>npx</code>, <code>node_modules</code></td><td>NuGet + <code>dotnet</code> CLI</td><td>★</td></tr>
+<tr><td>17</td><td><code>this</code>, class, prototype</td><td>Modern React'ta neredeyse yok; eski kodu okumak için</td><td>○</td></tr>
+<tr><td>18</td><td>Event loop, <code>setTimeout</code>, debounce</td><td>Arama kutusunda her tuşa istek atmamak için</td><td>◆</td></tr>
+</table></div>
+
+<h3>TypeScript (sıralı)</h3>
+<div class="tablewrap"><table class="data">
+<tr><th>#</th><th>Anahtar kelime</th><th>Kısaca</th><th></th></tr>
+<tr><td>1</td><td>Temel tipler <code>string</code>, <code>number</code>, <code>boolean</code>, <code>T[]</code></td><td><code>int</code>/<code>decimal</code> yok, hepsi <code>number</code></td><td>★</td></tr>
+<tr><td>2</td><td><code>type</code> ve <code>interface</code></td><td>DTO tanımı: <code>type Hasta = { id: number; ad: string }</code></td><td>★</td></tr>
+<tr><td>3</td><td>Opsiyonel <code>tel?: string</code>, birleşim <code>'bekliyor' | 'geldi'</code></td><td>Birleşim ≈ enum yerine geçer</td><td>★</td></tr>
+<tr><td>4</td><td>Generic <code>Promise&lt;Hasta[]&gt;</code>, <code>useState&lt;Hasta | null&gt;</code></td><td>C# generic ile aynı mantık</td><td>★</td></tr>
+<tr><td>5</td><td>Props tipi <code>function Kart({ hasta }: { hasta: Hasta })</code></td><td>Her bileşende</td><td>★</td></tr>
+<tr><td>6</td><td>Tip çıkarımı, <code>as</code>, <code>unknown</code> vs <code>any</code></td><td><code>any</code> yazma; dış veriyi Zod ile doğrula</td><td>◆</td></tr>
+<tr><td>7</td><td>Yardımcı tipler <code>Partial</code>, <code>Pick</code>, <code>Omit</code>, <code>Record</code></td><td>Form ve güncelleme DTO'ları</td><td>◆</td></tr>
+<tr><td>8</td><td><code>tsconfig.json</code>, <code>@/</code> yol takma adı</td><td><code>import { X } from '@/components/X'</code></td><td>◆</td></tr>
+</table></div>
+
+<div class="dikkat">TypeScript tipleri derlemede silinir; API'den gelen JSON'un gerçekten <code>Hasta</code> olduğunu garanti etmez. Dış veri sınırında (form, API cevabı) Zod ile doğrula — C#'taki model binding + validation'ın yerini tutar.</div>
+
+<pre><code>// LINQ'ten JS'e: bugünkü bekleyen randevuların hasta adları
+const adlar = randevular
+  .filter(r =&gt; r.durum === 'bekliyor' &amp;&amp; r.tarih.startsWith(bugun))
+  .map(r =&gt; r.hasta.ad);
+
+// Değişmez güncelleme (React state için şart)
+const yeni = randevular.map(r =&gt; r.id === id ? { ...r, durum: 'geldi' } : r);</code></pre>
+
+<details class="soru"><summary><code>fetch</code> 404 döndüğünde <code>catch</code>'e düşer mi?</summary><div class="cevap">Hayır. Yalnız ağ hatasında reddeder; HTTP hata kodunda <code>res.ok === false</code> olur, elle kontrol edip hata fırlatmak gerekir.</div></details>
+<details class="soru"><summary><code>liste.push(yeni); setListe(liste)</code> neden ekranı güncellemez?</summary><div class="cevap">Aynı dizi referansı verildiği için React değişiklik görmez. <code>setListe([...liste, yeni])</code> yazılmalı.</div></details>
+<details class="soru"><summary>LINQ <code>Where(...).Select(...)</code> JS'te nasıl yazılır?</summary><div class="cevap"><code>.filter(...).map(...)</code></div></details>
+<details class="soru"><summary>TS tipi neden API cevabını doğrulamaz, ne kullanılır?</summary><div class="cevap">Tipler çalışma anında yoktur; Zod gibi bir şema ile <code>parse</code> edilir.</div></details>
+
+<h2 id="04-react-anahtar-kelimeler"><span class="h-num">§ 4</span>React anahtar kelimeleri (sıralı)</h2>
+<p class="ozet">React = <b>UI = f(state)</b>. Ekranı bileşen fonksiyonları çizer; veri değişince (state/props) React o bileşeni yeniden çağırır ve yalnız farkı DOM'a yazar. Önce 1–17 (★) — bunlarla küçük bir proje yapılır. 18–30 kodu iyileştirir; 31+ sonra. Hepsi <b>fonksiyon bileşen + hook</b> dönemine göre (React 19.3, Eyl 2026).</p>
+
+<div class="tablewrap"><table class="data">
+<tr><th>#</th><th>Anahtar kelime</th><th>Bir satırda</th><th></th></tr>
+<tr><td>1</td><td>Vite ile proje (<code>npm create vite@latest</code> → react-ts)</td><td>Saf React öğrenme ortamı; CRA değil</td><td>★</td></tr>
+<tr><td>2</td><td>Component (fonksiyon bileşen)</td><td>Büyük harfle başlayan, JSX döndüren fonksiyon</td><td>★</td></tr>
+<tr><td>3</td><td>JSX</td><td>JS içinde HTML benzeri; <code>className</code>, <code>{ifade}</code>, tek kök veya <code>&lt;&gt;...&lt;/&gt;</code></td><td>★</td></tr>
+<tr><td>4</td><td>Props + <code>children</code></td><td>Bileşene parametre; <code>children</code> ≈ Razor <code>ChildContent</code></td><td>★</td></tr>
+<tr><td>5</td><td>Koşullu render</td><td><code>{yukleniyor ? &lt;Spin/&gt; : &lt;Liste/&gt;}</code>, <code>&amp;&amp;</code></td><td>★</td></tr>
+<tr><td>6</td><td>Liste render + <code>key</code></td><td><code>liste.map(h =&gt; &lt;Satir key={h.id} .../&gt;)</code>; key = kararlı kimlik (index değil)</td><td>★</td></tr>
+<tr><td>7</td><td>Olaylar <code>onClick</code>, <code>onChange</code>, <code>onSubmit</code></td><td>Fonksiyon <b>verilir</b>, çağrılmaz: <code>onClick={sil}</code></td><td>★</td></tr>
+<tr><td>8</td><td><code>useState</code></td><td>Bileşen hafızası; set edilince yeniden render</td><td>★</td></tr>
+<tr><td>9</td><td>Değişmez güncelleme</td><td>Yeni dizi/nesne üret (spread, <code>map</code>, <code>filter</code>)</td><td>★</td></tr>
+<tr><td>10</td><td>Controlled input (form)</td><td><code>value</code> + <code>onChange</code> ile state'e bağlı input</td><td>★</td></tr>
+<tr><td>11</td><td>State'i yukarı taşıma (lifting state up)</td><td>İki kardeş aynı veriyi kullanıyorsa ortak ebeveynde tut</td><td>★</td></tr>
+<tr><td>12</td><td>Render nedir, saf bileşen</td><td>Render sırasında yan etki yok (fetch, DOM, global değişken değiştirme)</td><td>★</td></tr>
+<tr><td>13</td><td><code>useEffect</code> + bağımlılık dizisi + temizlik</td><td>Dış sistemle eşitleme (abonelik, zamanlayıcı); veri çekmede tuzaklı → Bölüm 7</td><td>★</td></tr>
+<tr><td>14</td><td>Veri çekme: TanStack Query <code>useQuery</code>/<code>useMutation</code></td><td>Yükleniyor/hata/önbellek/yeniden dene hazır</td><td>★</td></tr>
+<tr><td>15</td><td>Bileşen bölme, dosya düzeni</td><td>Bir bileşen = bir dosya; <code>components/</code></td><td>★</td></tr>
+<tr><td>16</td><td>Stil: Tailwind CSS sınıfları</td><td><code>className="p-4 rounded"</code>; Next şablonunda hazır</td><td>★</td></tr>
+<tr><td>17</td><td>React DevTools + Strict Mode</td><td>Geliştirmede efektler iki kez çalışır (bilerek) — hata değil</td><td>★</td></tr>
+<tr><td>18</td><td><code>useRef</code></td><td>Render tetiklemeyen değer / DOM'a erişim (input odak)</td><td>◆</td></tr>
+<tr><td>19</td><td><code>ref</code> prop olarak (React 19)</td><td><code>forwardRef</code> artık gereksiz</td><td>◆</td></tr>
+<tr><td>20</td><td>Context: <code>createContext</code>, <code>use</code>/<code>useContext</code></td><td>Tema, oturum kullanıcısı; React 19'da <code>&lt;Ctx value&gt;</code> (Provider'sız)</td><td>◆</td></tr>
+<tr><td>21</td><td>Custom hook (<code>useHastaArama</code>)</td><td>Tekrarlayan state+efekt mantığını fonksiyona çıkar</td><td>◆</td></tr>
+<tr><td>22</td><td><code>useReducer</code></td><td>Çok adımlı form/durum makinesi; Redux fikrinin yerlisi</td><td>◆</td></tr>
+<tr><td>23</td><td>Form Actions: <code>&lt;form action={fn}&gt;</code></td><td>React 19; Next Server Action ile birlikte</td><td>◆</td></tr>
+<tr><td>24</td><td><code>useActionState</code>, <code>useFormStatus</code></td><td>Form sonucu/hata ve "gönderiliyor" durumu</td><td>◆</td></tr>
+<tr><td>25</td><td><code>useOptimistic</code></td><td>Sunucu cevabından önce ekranı güncelle ("geldi" işaretle)</td><td>◆</td></tr>
+<tr><td>26</td><td><code>Suspense</code> + <code>use(promise)</code></td><td>Yükleniyor sınırı; Next'te streaming</td><td>◆</td></tr>
+<tr><td>27</td><td>Error Boundary</td><td>Alt ağaçtaki hatayı yakala; Next'te <code>error.tsx</code></td><td>◆</td></tr>
+<tr><td>28</td><td>Server / Client Component, <code>'use client'</code>, <code>'use server'</code></td><td>Kavram React'ın; uygulaması Next.js'te → Bölüm 5</td><td>◆</td></tr>
+<tr><td>29</td><td>React Router (yalnız Vite SPA'da)</td><td>Next'te gerekmez; dosya tabanlı yönlendirme var</td><td>◆</td></tr>
+<tr><td>30</td><td>React Hook Form + Zod</td><td>Büyük formlar ve doğrulama → Bölüm 9</td><td>◆</td></tr>
+<tr><td>31</td><td><code>useMemo</code>, <code>useCallback</code>, <code>memo</code></td><td>Elle önbellek; React Compiler (v1.0, Eki 2025) çoğunu gereksiz kılar</td><td>○</td></tr>
+<tr><td>32</td><td><code>useTransition</code>, <code>useDeferredValue</code></td><td>Ağır güncellemeyi arka plana al (büyük liste filtreleme)</td><td>○</td></tr>
+<tr><td>33</td><td><code>useEffectEvent</code> (19.2)</td><td>Efektte "tepkisel olmayan" mantık</td><td>○</td></tr>
+<tr><td>34</td><td><code>&lt;Activity&gt;</code> (19.2), <code>&lt;ViewTransition&gt;</code> (19.3 kararlı)</td><td>Gizli ama durumunu koruyan ekran; geçiş animasyonu</td><td>○</td></tr>
+<tr><td>35</td><td>Portal (<code>createPortal</code>), <code>useId</code></td><td>Modal/dialog; erişilebilir id</td><td>○</td></tr>
+<tr><td>36</td><td>Test: Vitest + Testing Library</td><td>Bileşen testi</td><td>○</td></tr>
+</table></div>
+
+<h3>En küçük örnek: hasta arama (Vite, sahte veri)</h3>
+<pre><code>import { useState } from 'react';
+
+type Hasta = { id: number; ad: string; tel: string };
+
+export default function HastaArama({ hastalar }: { hastalar: Hasta[] }) {
+  const [q, setQ] = useState('');
+  const sonuc = hastalar.filter(h =&gt; h.ad.toLowerCase().includes(q.toLowerCase()));
+  return (
+    &lt;&gt;
+      &lt;input value={q} onChange={e =&gt; setQ(e.target.value)} placeholder="Hasta ara" /&gt;
+      {sonuc.length === 0 ? &lt;p&gt;Kayıt yok&lt;/p&gt; : (
+        &lt;ul&gt;{sonuc.map(h =&gt; &lt;li key={h.id}&gt;{h.ad} — {h.tel}&lt;/li&gt;)}&lt;/ul&gt;
+      )}
+    &lt;/&gt;
+  );
+}</code></pre>
+<p class="kural"><code>sonuc</code> state değil, <b>türetilmiş değer</b>dir: her render'da hesaplanır. "Filtrelenmiş liste" için ikinci bir <code>useState</code> + <code>useEffect</code> yazmak en yaygın acemi hatasıdır.</p>
+
+<details class="soru"><summary><code>key</code> olarak dizi index'i neden kötü?</summary><div class="cevap">Sıralama/silme olunca index başka satıra kayar; React yanlış satırın state'ini korur. Kayıt id'si kullanılmalı.</div></details>
+<details class="soru"><summary><code>onClick={sil(id)}</code> ile <code>onClick={() =&gt; sil(id)}</code> farkı?</summary><div class="cevap">İlki render sırasında hemen çağırır; ikincisi tıklanınca çağrılacak fonksiyon verir.</div></details>
+<details class="soru"><summary>Geliştirmede <code>useEffect</code> neden iki kez çalışıyor?</summary><div class="cevap">Strict Mode bilerek bağla-çöz-bağla yapar; temizleme fonksiyonu eksik efektleri ortaya çıkarmak için. Üretimde bir kez çalışır.</div></details>
+<details class="soru"><summary>React 19'da <code>forwardRef</code> gerekli mi?</summary><div class="cevap">Hayır; fonksiyon bileşen <code>ref</code>'i normal prop olarak alır.</div></details>
+<details class="soru"><summary>Türetilmiş değer nedir, örnek?</summary><div class="cevap">Mevcut state/props'tan hesaplanabilen değer (filtrelenmiş liste, toplam). State'e konmaz, render'da hesaplanır.</div></details>
+
+<h2 id="05-nextjs-anahtar-kelimeler"><span class="h-num">§ 5</span>Next.js anahtar kelimeleri (sıralı)</h2>
+<p class="ozet">Next.js 16.4 (Eki 2026) = <b>App Router</b>. <code>app/</code> içindeki klasörler URL'dir; <code>page.tsx</code> sayfa, <code>layout.tsx</code> çerçeve, <code>route.ts</code> API ucu. Bileşenler <b>varsayılan olarak sunucuda</b> çalışır (Server Component: veritabanı/.NET'i doğrudan çağırır, tarayıcıya JS göndermez). Tıklama/state gereken yerde dosyanın başına <code>'use client'</code>. Yazma işlemleri <b>Server Action</b> ile. Önbellek artık <b>isteğe bağlı</b>: <code>'use cache'</code> (Cache Components).</p>
+
+<div class="tablewrap"><table class="data">
+<tr><th>#</th><th>Anahtar kelime</th><th>Bir satırda</th><th></th></tr>
+<tr><td>1</td><td><code>npx create-next-app@latest</code></td><td>Varsayılan: TypeScript, ESLint, Tailwind, App Router, Turbopack, <code>@/*</code>, Cache Components, <code>AGENTS.md</code></td><td>★</td></tr>
+<tr><td>2</td><td><code>next dev</code> / <code>build</code> / <code>start</code></td><td>Geliştirme / üretim derlemesi / üretim sunucusu (Node ≥ 20.9)</td><td>★</td></tr>
+<tr><td>3</td><td>App Router, <code>app/</code> klasörü</td><td>Dosya tabanlı yönlendirme; <code>app/randevular/page.tsx</code> → <code>/randevular</code></td><td>★</td></tr>
+<tr><td>4</td><td><code>page.tsx</code>, <code>layout.tsx</code> (kök layout <code>&lt;html&gt;&lt;body&gt;</code>)</td><td>Sayfa ve iç içe ortak çerçeve (menü, üst bar)</td><td>★</td></tr>
+<tr><td>5</td><td><code>&lt;Link&gt;</code>, <code>useRouter</code>, <code>redirect()</code>, <code>notFound()</code></td><td>Sayfa geçişi (önyüklemeli), programatik yönlendirme</td><td>★</td></tr>
+<tr><td>6</td><td>Dinamik segment <code>[id]</code>, <code>params</code>, <code>searchParams</code></td><td><code>app/hastalar/[id]/page.tsx</code>; Next 15+'ta <b>Promise</b>: <code>const { id } = await params</code></td><td>★</td></tr>
+<tr><td>7</td><td>Server Component (varsayılan)</td><td><code>async</code> bileşen; <code>await</code> ile veri çeker, sır (API anahtarı) güvende</td><td>★</td></tr>
+<tr><td>8</td><td>Client Component, <code>'use client'</code></td><td><code>useState</code>, olay, tarayıcı API'si gereken yaprak bileşenler</td><td>★</td></tr>
+<tr><td>9</td><td>Sunucu/istemci sınırı</td><td>Server → Client'a props yalnız serileştirilebilir veri; Client, Server'ı import edemez (children ile alır)</td><td>★</td></tr>
+<tr><td>10</td><td>Server Component'te <code>fetch</code> / ORM ile veri çekme</td><td>.NET API veya veritabanı; <code>useEffect</code> yok</td><td>★</td></tr>
+<tr><td>11</td><td><code>loading.tsx</code>, <code>error.tsx</code>, <code>not-found.tsx</code></td><td>Otomatik Suspense / Error Boundary / 404</td><td>★</td></tr>
+<tr><td>12</td><td>Server Action <code>'use server'</code></td><td>Formdan çağrılan sunucu fonksiyonu (<code>OnPostAsync</code>); girdi Zod ile doğrulanır, yetki kontrol edilir</td><td>★</td></tr>
+<tr><td>13</td><td><code>revalidatePath</code> / <code>updateTag</code> / <code>refresh</code></td><td>Yazmadan sonra ekranı tazele (16: <code>updateTag</code>, <code>refresh</code> yeni)</td><td>★</td></tr>
+<tr><td>14</td><td>Route Handler <code>app/api/.../route.ts</code></td><td><code>export async function GET(req)</code> ≈ minimal API; mobil uygulama / webhook için</td><td>★</td></tr>
+<tr><td>15</td><td>Ortam değişkenleri <code>.env.local</code>, <code>NEXT_PUBLIC_</code></td><td>Öneksiz = yalnız sunucu; önekli = tarayıcı paketine gömülür</td><td>★</td></tr>
+<tr><td>16</td><td><code>cookies()</code>, <code>headers()</code> (async)</td><td>Oturum çerezi okuma; Next 16'da senkron erişim kaldırıldı</td><td>★</td></tr>
+<tr><td>17</td><td>Kimlik doğrulama (Better Auth / Auth.js / Clerk)</td><td>Giriş, oturum; her Server Action ve sayfada yetki kontrolü</td><td>◆</td></tr>
+<tr><td>18</td><td><code>proxy.ts</code> (eski <code>middleware.ts</code>)</td><td>Her istekten önce: giriş yoksa <code>/login</code>'e yönlendir. Node runtime</td><td>◆</td></tr>
+<tr><td>19</td><td>Cache Components: <code>'use cache'</code>, <code>cacheLife</code>, <code>cacheTag</code></td><td>16.4'ten itibaren yeni projede açık; önbellek açıkça işaretlenir</td><td>◆</td></tr>
+<tr><td>20</td><td>Streaming + <code>&lt;Suspense&gt;</code>, Partial Prerendering</td><td>Statik kabuk hemen, dinamik parça akarak gelir</td><td>◆</td></tr>
+<tr><td>21</td><td>Route groups <code>(panel)</code>, private <code>_lib</code></td><td>URL'ye girmeyen klasör düzeni</td><td>◆</td></tr>
+<tr><td>22</td><td><code>next/image</code>, <code>next/font</code>, Metadata API</td><td>Optimize görsel, yazı tipi, <code>title</code>/SEO</td><td>◆</td></tr>
+<tr><td>23</td><td><code>next.config.ts</code>, <code>output: 'standalone'</code></td><td>Kendi sunucuna/Docker'a koymak için tek klasör çıktı</td><td>◆</td></tr>
+<tr><td>24</td><td>Turbopack</td><td>Varsayılan derleyici (16); webpack için <code>--webpack</code></td><td>◆</td></tr>
+<tr><td>25</td><td>Parallel / intercepting routes <code>@slot</code>, <code>(.)</code></td><td>Aynı sayfada iki bağımsız bölüm, URL'li modal; 16'da <code>default.js</code> şart</td><td>○</td></tr>
+<tr><td>26</td><td><code>generateStaticParams</code>, <code>generateMetadata</code></td><td>Derlemede sayfa üretme; dinamik başlık</td><td>○</td></tr>
+<tr><td>27</td><td><code>ensureStatic</code>, <code>navigation()</code>, <code>prefetch()</code> (16.4)</td><td>Statiklik garantisi, önyükleme ince ayarı</td><td>○</td></tr>
+<tr><td>28</td><td><code>reactCompiler: true</code></td><td>Otomatik memo (16'da kararlı, varsayılan kapalı)</td><td>○</td></tr>
+<tr><td>29</td><td>Pages Router (<code>pages/</code>, <code>getServerSideProps</code>)</td><td>Eski model; yalnız okuyup tanımak için → Bölüm 8</td><td>○</td></tr>
+</table></div>
+
+<h3>Klasör iskeleti (randevu paneli)</h3>
+<pre><code>src/app/
+  layout.tsx                 kök: &lt;html&gt;, menü
+  page.tsx                   /            (gösterge paneli)
+  (auth)/login/page.tsx      /login
+  randevular/
+    page.tsx                 /randevular  (Server Component: listeyi çeker)
+    loading.tsx              iskelet görünüm
+    actions.ts               'use server' → randevuOlustur, durumGuncelle
+    [id]/page.tsx            /randevular/42
+  api/webhooks/whatsapp/route.ts   POST: Meta webhook
+src/components/RandevuTablosu.tsx  ('use client' — filtre, tıklama)
+src/lib/api.ts               .NET API istemcisi (yalnız sunucu)
+src/proxy.ts                 giriş kontrolü (src/ varsa app/ ile aynı seviyede)</code></pre>
+
+<div class="dikkat">Server Action <b>herkese açık bir POST ucudur</b>: formu gizlesen de çağrılabilir. Her action'da oturum + yetki + Zod doğrulaması yap (Next.js resmî güvenlik rehberi bunu vurgular). Aralık 2025'te RSC protokolünde kritik açık (CVE-2025-66478) çıktı; Next.js'i güncel tut.</div>
+
+<details class="soru"><summary>Bir bileşen hangi durumda <code>'use client'</code> ister?</summary><div class="cevap">State, efekt, olay işleyici (onClick) veya tarayıcı API'si (localStorage, window) kullanıyorsa.</div></details>
+<details class="soru"><summary>Server Component'te veri neden <code>useEffect</code> ile çekilmez?</summary><div class="cevap">Server Component sunucuda bir kez çalışır, hook kullanamaz; doğrudan <code>async</code>/<code>await</code> ile çeker.</div></details>
+<details class="soru"><summary>Next 16'da <code>middleware.ts</code> ne oldu?</summary><div class="cevap"><code>proxy.ts</code> olarak yeniden adlandırıldı (fonksiyon adı <code>proxy</code>), Node runtime'da çalışır; <code>middleware.ts</code> kullanımdan kaldırılıyor.</div></details>
+<details class="soru"><summary><code>NEXT_PUBLIC_API_KEY</code> adında gizli anahtar tutmak neden hata?</summary><div class="cevap">Önekli değişkenler tarayıcı JS paketine gömülür, herkes görür.</div></details>
+<details class="soru"><summary>Mobil uygulama Next.js'ten veri alacaksa Server Action mı Route Handler mı?</summary><div class="cevap">Route Handler (<code>route.ts</code>): düz HTTP/JSON ucu. Server Action React formları içindir.</div></details>
+
+<h2 id="06-react-native-expo"><span class="h-num">§ 6</span>React Native + Expo anahtar kelimeleri (sıralı)</h2>
+<p class="ozet">React Native'de bileşen, props, state, hook <b>aynıdır</b>; değişen: HTML yerine <code>&lt;View&gt;</code>, <code>&lt;Text&gt;</code>, <code>&lt;Pressable&gt;</code>, CSS yerine <code>StyleSheet</code>/flexbox, tarayıcı URL'si yerine <b>Expo Router</b> (dosya tabanlı, Next.js'e benzer). Yeni projeye <b>Expo</b> ile başla (React Native ekibinin önerisi). Güncel: Expo SDK 58 (15 Eki 2026) → React Native 0.88, React 19.3; yalnız New Architecture.</p>
+
+<div class="tablewrap"><table class="data">
+<tr><th>#</th><th>Anahtar kelime</th><th>Bir satırda</th><th></th></tr>
+<tr><td>1</td><td><code>npx create-expo-app@latest</code></td><td>Expo Router + TypeScript şablonu</td><td>★</td></tr>
+<tr><td>2</td><td>Expo Go / development build</td><td>Telefonda QR ile anında dene; yerel modül gerekiyorsa dev build. Eyl 2026'dan beri Expo Go'da proje çalıştırmak için giriş gerekiyor</td><td>★</td></tr>
+<tr><td>3</td><td>Çekirdek bileşenler <code>View</code>, <code>Text</code>, <code>Image</code>, <code>TextInput</code>, <code>Pressable</code></td><td><code>div/p/img/input/button</code> karşılıkları; metin <b>her zaman</b> <code>&lt;Text&gt;</code> içinde</td><td>★</td></tr>
+<tr><td>4</td><td><code>StyleSheet.create</code>, flexbox (varsayılan <code>column</code>)</td><td>CSS yok; stil nesnesi. (İstersen NativeWind = Tailwind)</td><td>★</td></tr>
+<tr><td>5</td><td><code>FlatList</code></td><td>Uzun listeler (randevular) için sanal liste; <code>keyExtractor</code></td><td>★</td></tr>
+<tr><td>6</td><td>Expo Router: <code>app/</code>, <code>_layout.tsx</code>, <code>[id].tsx</code></td><td>Dosya = ekran; Stack / Tabs düzenleri</td><td>★</td></tr>
+<tr><td>7</td><td><code>Link</code>, <code>router.push</code>, <code>useLocalSearchParams</code></td><td>Ekranlar arası geçiş ve parametre</td><td>★</td></tr>
+<tr><td>8</td><td>API'ye bağlanma: <code>fetch</code> + TanStack Query</td><td>Web ile aynı; adres <code>EXPO_PUBLIC_API_URL</code></td><td>★</td></tr>
+<tr><td>9</td><td><code>expo-secure-store</code></td><td>Token'ı güvenli sakla (localStorage yok; AsyncStorage şifresiz)</td><td>★</td></tr>
+<tr><td>10</td><td>Platform farkları <code>Platform.OS</code>, <code>SafeAreaView</code></td><td>iOS/Android çentik, durum çubuğu</td><td>◆</td></tr>
+<tr><td>11</td><td><code>expo-notifications</code></td><td>Push bildirim (randevu hatırlatma)</td><td>◆</td></tr>
+<tr><td>12</td><td>Kimlik doğrulama akışı (korumalı ekranlar)</td><td>Giriş yoksa <code>/login</code>'e; Expo Router'da korumalı rota</td><td>◆</td></tr>
+<tr><td>13</td><td>EAS Build / Submit / Update</td><td>Bulutta APK/IPA üret, mağazaya gönder, OTA güncelleme</td><td>◆</td></tr>
+<tr><td>14</td><td>Expo Router API Routes / loaders (loader'lar SDK 58'de kararlı)</td><td>Expo içinde sunucu kodu; ayrı bir Next/.NET API zaten varsa gereksiz</td><td>○</td></tr>
+<tr><td>15</td><td>New Architecture: Fabric, TurboModules, JSI, Bridgeless</td><td>0.76'da varsayılan, 0.82'den beri tek mimari; bilmek yeter, kod yazdırmaz</td><td>○</td></tr>
+<tr><td>16</td><td>Hermes (JS motoru), Reanimated (animasyon)</td><td>0.84'ten beri Hermes V1 varsayılan</td><td>○</td></tr>
+<tr><td>17</td><td>Yerel modül yazma (Expo Modules API, Swift/Kotlin)</td><td>Hazır modül yoksa</td><td>○</td></tr>
+</table></div>
+
+<pre><code>// app/(tabs)/randevular.tsx — hastanın randevuları
+export default function Randevularim() {
+  const { data, isPending, refetch } = useQuery({ queryKey: ['randevular'], queryFn: getRandevular });
+  if (isPending) return &lt;ActivityIndicator /&gt;;
+  return (
+    &lt;FlatList data={data} keyExtractor={r =&gt; String(r.id)} onRefresh={refetch} refreshing={false}
+      renderItem={({ item }) =&gt; &lt;Text&gt;{item.tarih} · {item.doktor}&lt;/Text&gt;} /&gt;
+  );
+}</code></pre>
+
+<div class="dikkat">Telefondan geliştirme yaparken <code>localhost</code> telefonun kendisidir. API adresi makinenin ağ IP'si (ör. <code>http://192.168.x.x:5000</code>) olmalı; Android üretimde düz <code>http</code> engellenir → HTTPS.</div>
+
+<div class="tablewrap"><table class="data">
+<tr><th>Flutter (Flutter'dan geliyorsan)</th><th>React Native</th></tr>
+<tr><td>Widget, <code>StatelessWidget</code>/<code>StatefulWidget</code></td><td>Fonksiyon bileşen + <code>useState</code></td></tr>
+<tr><td><code>Column</code>/<code>Row</code>, <code>Container</code></td><td><code>View</code> + <code>flexDirection</code></td></tr>
+<tr><td><code>ListView.builder</code></td><td><code>FlatList</code></td></tr>
+<tr><td>go_router</td><td>Expo Router</td></tr>
+<tr><td>flutter_secure_storage</td><td>expo-secure-store</td></tr>
+</table></div>
+
+<details class="soru"><summary>React Native'de <code>&lt;div&gt;</code> yazılabilir mi?</summary><div class="cevap">Hayır; HTML yok. <code>View</code>, metin için <code>Text</code>.</div></details>
+<details class="soru"><summary>Token mobilde nerede saklanır?</summary><div class="cevap"><code>expo-secure-store</code> (iOS Keychain / Android Keystore).</div></details>
+<details class="soru"><summary>Uzun randevu listesi için hangi bileşen, neden?</summary><div class="cevap"><code>FlatList</code>; yalnız görünen satırları çizer (sanal liste).</div></details>
+<details class="soru"><summary>Telefonda test ederken API adresi neden <code>localhost</code> olamaz?</summary><div class="cevap">localhost telefonun kendisini gösterir; geliştirme makinesinin ağ IP'si kullanılmalı.</div></details>
+
+<h2 id="07-veri-cekme-backend"><span class="h-num">§ 7</span>Veri çekme ve backend bağlantısı</h2>
+<p class="ozet">jQuery'den geliyorsan: orada "isteği at, gelince DOM'u elle değiştir" yapılır. React'ta <b>DOM'a dokunmazsın</b>: veriyi state'e koyarsın, React çizer. Nereden çekeceğin bileşenin nerede çalıştığına bağlı: <b>tarayıcıda</b> (Vite SPA / Client Component) → TanStack Query (veya mecbursan <code>useEffect</code>+<code>fetch</code>); <b>sunucuda</b> (Next Server Component) → düz <code>await fetch</code>/ORM; <b>yazma</b> → Next'te Server Action, SPA'da <code>useMutation</code>. .NET API'ye tarayıcıdan gidiliyorsa CORS gerekir, Next sunucusundan gidiliyorsa gerekmez.</p>
+
+<h3>7.1 Yol haritası tablosu</h3>
+<div class="tablewrap"><table class="data">
+<tr><th>Durum</th><th>Okuma</th><th>Yazma</th><th>CORS?</th></tr>
+<tr><td>Vite SPA → .NET API</td><td>TanStack Query <code>useQuery</code></td><td><code>useMutation</code> + <code>invalidateQueries</code></td><td>Evet (farklı origin)</td></tr>
+<tr><td>Next Server Component → .NET API</td><td><code>await fetch(process.env.API_URL...)</code></td><td>Server Action içinde <code>fetch</code> POST</td><td>Hayır (sunucu-sunucu)</td></tr>
+<tr><td>Next, veritabanı kendi içinde</td><td>Server Component'te Prisma/Drizzle</td><td>Server Action + <code>revalidatePath</code>/<code>updateTag</code></td><td>Yok</td></tr>
+<tr><td>Next Client Component (canlı arama, polling)</td><td>TanStack Query → kendi Route Handler'ın</td><td><code>useMutation</code> veya Server Action</td><td>Aynı origin</td></tr>
+<tr><td>Mobil (Expo) → Next veya .NET</td><td>TanStack Query → Route Handler / .NET</td><td><code>useMutation</code></td><td>Yerel uygulamada CORS yok</td></tr>
+</table></div>
+
+<h3>7.2 jQuery Ajax → React (aynı iş)</h3>
+<div class="iki-sutun">
+<pre><code>// Eski: jQuery
+$.get('/api/hastalar', { q }, data =&gt; {
+  $('#liste').empty();
+  data.forEach(h =&gt;
+    $('#liste').append(`&lt;li&gt;${h.ad}&lt;/li&gt;`));
+});</code></pre>
+<pre><code>// React: veri → state → JSX
+const [hastalar, setHastalar] = useState&lt;Hasta[]&gt;([]);
+// ... veriyi çekip setHastalar(data)
+return &lt;ul&gt;{hastalar.map(h =&gt;
+  &lt;li key={h.id}&gt;{h.ad}&lt;/li&gt;)}&lt;/ul&gt;;</code></pre>
+</div>
+
+<h3>7.3 <code>useEffect</code> + <code>fetch</code> (öğrenmek için; tuzaklarıyla)</h3>
+<pre><code>useEffect(() =&gt; {
+  const ctrl = new AbortController();               // 1) yarış ve sızıntıya karşı iptal
+  setYukleniyor(true); setHata(null);
+  fetch(`${API}/api/patients?q=${encodeURIComponent(q)}`, { signal: ctrl.signal })
+    .then(r =&gt; { if (!r.ok) throw new Error(r.status + ''); return r.json(); })  // 2) res.ok
+    .then(setHastalar)
+    .catch(e =&gt; { if (e.name !== 'AbortError') setHata(e.message); })
+    .finally(() =&gt; setYukleniyor(false));
+  return () =&gt; ctrl.abort();                         // 3) temizlik
+}, [q]);                                             // 4) bağımlılık: q değişince yeniden</code></pre>
+<div class="tablewrap"><table class="data">
+<tr><th>Tuzak</th><th>Belirti</th><th>Çare</th></tr>
+<tr><td>Bağımlılık dizisi eksik/yanlış</td><td>Sonsuz döngü ya da eski veri</td><td>ESLint <code>react-hooks</code> kuralını dinle</td></tr>
+<tr><td>Yarış durumu (race)</td><td>"ah" sonucu "ahmet"in üstüne yazılır</td><td><code>AbortController</code> / TanStack Query</td></tr>
+<tr><td><code>useEffect(async () =&gt; ...)</code></td><td>Uyarı; temizlik bozulur</td><td>İçeride async fonksiyon tanımla</td></tr>
+<tr><td>Strict Mode çift çalışma</td><td>Geliştirmede 2 istek</td><td>Normal; temizlik doğruysa sorun yok</td></tr>
+<tr><td>Önbellek/yeniden dene yok</td><td>Her sayfa geçişinde yeniden yükleniyor</td><td>TanStack Query</td></tr>
+<tr><td>Şelale (waterfall)</td><td>Ebeveyn bitince çocuk çeker, yavaş</td><td>Veriyi üstte/sunucuda paralel çek</td></tr>
+</table></div>
+<div class="kural">react.dev'in önerisi: veri çekmeyi elle efektle yazmak yerine çerçevenin mekanizmasını (Next Server Component) ya da bir kütüphaneyi (TanStack Query) kullan. Elle yazmayı <b>bir kez</b> öğren ki neyi çözdüklerini anla.</div>
+
+<h3>7.4 TanStack Query (istemci tarafı standart)</h3>
+<pre><code>// main.tsx: &lt;QueryClientProvider client={new QueryClient()}&gt;&lt;App/&gt;&lt;/QueryClientProvider&gt;
+const { data, isPending, error } = useQuery({
+  queryKey: ['hastalar', q],                  // anahtar değişince yeniden çeker, önbelleğe alır
+  queryFn: () =&gt; api.get&lt;Hasta[]&gt;(`/api/patients?q=${q}`),
+  enabled: q.length &gt;= 2,                     // 2 harften önce istek yok
+});
+const qc = useQueryClient();
+const geldi = useMutation({
+  mutationFn: (id: number) =&gt; api.post(`/api/appointments/${id}/checkin`),
+  onSuccess: () =&gt; qc.invalidateQueries({ queryKey: ['randevular'] }),   // listeyi tazele
+});</code></pre>
+<p><b>axios mu fetch mi?</b> İkisi de olur. <code>fetch</code> yerleşik ve Next.js'in önbelleğiyle entegre; axios'un artısı interceptor (her isteğe token ekleme) ve otomatik JSON/hata. Öneri: küçük bir <code>api.ts</code> sarmalayıcı (fetch + <code>res.ok</code> + token) yaz, her yerde onu kullan.</p>
+
+<h3>7.5 Next.js: Server Component'te okuma, Server Action'la yazma</h3>
+<pre><code>// src/lib/api.ts — YALNIZ SUNUCU (import 'server-only')
+export async function apiGet&lt;T&gt;(path: string): Promise&lt;T&gt; {
+  const token = (await cookies()).get('session')?.value;
+  const r = await fetch(`${process.env.API_URL}${path}`, { headers: { Authorization: `Bearer ${token}` } });
+  if (!r.ok) throw new Error(`API ${r.status}`);
+  return r.json();
+}
+
+// src/app/randevular/page.tsx — Server Component
+export default async function Page({ searchParams }: { searchParams: Promise&lt;{ tarih?: string }&gt; }) {
+  const { tarih = bugun() } = await searchParams;
+  const liste = await apiGet&lt;Randevu[]&gt;(`/api/appointments?date=${tarih}`);
+  return &lt;RandevuTablosu randevular={liste} /&gt;;          // tablo 'use client' olabilir
+}
+
+// src/app/randevular/actions.ts
+'use server';
+const Sema = z.object({ hastaId: z.coerce.number(), tarih: z.string().min(1), doktorId: z.coerce.number() });
+export async function randevuOlustur(_: unknown, form: FormData) {
+  await yetkiKontrol('randevu:yaz');                     // her action'da!
+  const v = Sema.safeParse(Object.fromEntries(form));
+  if (!v.success) return { hata: 'Eksik alan' };
+  await apiPost('/api/appointments', v.data);
+  revalidatePath('/randevular');
+  return { tamam: true };
+}
+// Client form: const [durum, gonder, bekliyor] = useActionState(randevuOlustur, null);
+//              &lt;form action={gonder}&gt;...&lt;button disabled={bekliyor}&gt;Kaydet&lt;/button&gt;&lt;/form&gt;</code></pre>
+
+<h3>7.6 Route Handler (dışarıya JSON ucu)</h3>
+<pre><code>// src/app/api/patients/route.ts  →  GET /api/patients?q=ali
+export async function GET(req: NextRequest) {
+  const q = req.nextUrl.searchParams.get('q') ?? '';
+  const sonuc = await db.query.patients.findMany({ where: ilike(patients.name, `%${q}%`), limit: 20 });
+  return Response.json(sonuc);
+}</code></pre>
+<p>Ne zaman: mobil uygulama, webhook (WhatsApp/Meta), başka sistemlerin çağıracağı uç. Kendi Next sayfaların için çoğunlukla gereksiz (Server Component + Server Action yeter).</p>
+
+<h3>7.7 .NET Web API'ye bağlanma + CORS</h3>
+<pre><code>// Program.cs — yalnız tarayıcıdan doğrudan çağrılıyorsa (Vite SPA, Next Client Component)
+builder.Services.AddCors(o =&gt; o.AddPolicy("web", p =&gt; p
+    .WithOrigins("http://localhost:5173", "http://localhost:3000", "https://panel.example.com")
+    .AllowAnyHeader().AllowAnyMethod().AllowCredentials()));   // çerez gerekiyorsa
+app.UseCors("web");   // UseAuthentication'dan önce</code></pre>
+<ul>
+<li><b>CORS tarayıcı kuralıdır</b>: Next sunucusu, Postman, mobil uygulama için gerekmez. <code>AllowAnyOrigin()</code> + <code>AllowCredentials()</code> birlikte çalışmaz.</li>
+<li>Geliştirmede CORS'tan kaçınmak için: Vite <code>server.proxy</code> ya da Next <code>rewrites</code> (<code>/api/*</code> → .NET).</li>
+<li>JSON adları: .NET varsayılan camelCase üretir → TS tipleri <code>hastaAdi</code> biçiminde.</li>
+<li>Swagger/OpenAPI'den TS tipi/istemci üretilebilir (ör. openapi-typescript) — elle DTO yazmayı azaltır.</li>
+</ul>
+
+<h3>7.8 Ortam değişkenleri ve token</h3>
+<div class="tablewrap"><table class="data">
+<tr><th>Yer</th><th>Dosya / önek</th><th>Kural</th></tr>
+<tr><td>Vite</td><td><code>.env</code>, <code>VITE_API_URL</code> → <code>import.meta.env.VITE_API_URL</code></td><td>Hepsi tarayıcıya gider; sır koyma</td></tr>
+<tr><td>Next sunucu</td><td><code>.env.local</code>, <code>API_URL</code>, <code>API_SECRET</code> → <code>process.env</code></td><td>Sırlar burada; <code>.env.local</code> git'e girmez</td></tr>
+<tr><td>Next tarayıcı</td><td><code>NEXT_PUBLIC_...</code></td><td>Derleme anında gömülür</td></tr>
+<tr><td>Expo</td><td><code>EXPO_PUBLIC_...</code></td><td>Uygulama paketine gömülür</td></tr>
+</table></div>
+<div class="tablewrap"><table class="data">
+<tr><th>Token nerede?</th><th>Artı</th><th>Eksi</th></tr>
+<tr><td><b>httpOnly + Secure + SameSite çerez</b> (Next oturumu)</td><td>JS okuyamaz → XSS ile çalınmaz</td><td>CSRF'e dikkat (Server Action'lar Origin kontrolü yapar)</td></tr>
+<tr><td><code>localStorage</code> + <code>Authorization: Bearer</code></td><td>Basit, SPA'da yaygın</td><td>XSS ile çalınabilir; hasta verisinde önerilmez</td></tr>
+<tr><td>BFF: tarayıcı ↔ Next (çerez), Next ↔ .NET (Bearer)</td><td>Token tarayıcıya hiç çıkmaz</td><td>Bir katman daha</td></tr>
+<tr><td>Mobil: <code>expo-secure-store</code> + Bearer</td><td>Cihaz kasası</td><td>Yenileme (refresh) akışı gerekir</td></tr>
+</table></div>
+
+<details class="soru"><summary>Next Server Component'ten .NET API'yi çağırırken CORS ayarı gerekir mi?</summary><div class="cevap">Hayır; istek tarayıcıdan değil Node sunucusundan gider. CORS yalnız tarayıcının uyguladığı kuraldır.</div></details>
+<details class="soru"><summary><code>useEffect</code> ile arama yaparken "eski sonuç yenisinin üstüne yazılıyor" — çözüm?</summary><div class="cevap">Temizlikte <code>AbortController.abort()</code> veya TanStack Query (anahtar başına sonuç tutar).</div></details>
+<details class="soru"><summary>Randevu eklendikten sonra liste nasıl tazelenir (TanStack Query / Next)?</summary><div class="cevap"><code>queryClient.invalidateQueries({queryKey:['randevular']})</code> / Server Action içinde <code>revalidatePath('/randevular')</code> veya <code>updateTag</code>.</div></details>
+<details class="soru"><summary>Server Action içinde yetki kontrolü neden şart?</summary><div class="cevap">Action dışarıdan çağrılabilen bir POST ucudur; butonu gizlemek koruma değildir.</div></details>
+<details class="soru"><summary>Hasta verisi gösteren bir panelde token için en güvenli web seçeneği?</summary><div class="cevap">httpOnly/Secure/SameSite çerez + BFF (Next sunucusu .NET'e Bearer ile gider).</div></details>
+
+<h2 id="08-surum-farklari"><span class="h-num">§ 8</span>Sürüm farkları ve "eski eğitim" işaretleri</h2>
+<p class="ozet">Bugün (26 Kas 2026) güncel kararlı: <b>React 19.3.1</b>, <b>Next.js 16.4.6</b>, <b>React Native 0.88.1</b>, <b>Expo SDK 58</b>. Eğitim seçerken iki çizgi önemli: React tarafında <b>Hooks (16.8, 2019)</b> ve <b>React 19 (Ara 2024)</b>; Next.js tarafında <b>App Router kararlı (13.4, May 2023)</b>. CRA ile başlayan, <code>pages/</code> kullanan, class component yazan eğitim eskidir — okumak için tanı, öğrenmek için kullanma.</p>
+
+<h3>8.1 Doğrulanmış güncel sürümler</h3>
+<div class="tablewrap"><table class="data">
+<tr><th>Paket</th><th>Sürüm</th><th>Seri başlangıcı</th><th>Kaynak</th></tr>
+<tr><td>react / react-dom</td><td>19.3.1 (npm, 14 Eki 2026)</td><td>19.3: 9 Eyl 2026</td><td>react.dev/blog, npm</td></tr>
+<tr><td>next / create-next-app</td><td>16.4.6 (npm, 9 Kas 2026)</td><td>16.4: 6 Eki 2026; 16.0: 21 Eki 2025</td><td>nextjs.org/blog, npm</td></tr>
+<tr><td>react-native</td><td>0.88.1 (npm, 27 Eki 2026)</td><td>0.88: blog 19 Eki 2026</td><td>reactnative.dev/blog, npm</td></tr>
+<tr><td>expo / expo-router</td><td>58.0.26 / 58.0.32 (npm, 17 Kas 2026)</td><td>SDK 58: 15 Eki 2026 (RN 0.88)</td><td>expo.dev/changelog, npm</td></tr>
+<tr><td>Node.js gereksinimi</td><td>Next 16: ≥ 20.9; Expo 58 / RN 0.88: 22.13+, 24.3+ veya ≥ 26</td><td colspan="2">Kurulu sürüm <code>node -v</code> ile kontrol edilir; Node ≥ 26 ikisini de karşılar (engines alanına göre)</td></tr>
+</table></div>
+
+<h3>8.2 React sürümleri</h3>
+<div class="tablewrap"><table class="data">
+<tr><th>Sürüm</th><th>Tarih</th><th>Ne getirdi / değişti</th></tr>
+<tr><td>16.8</td><td>6 Şub 2019</td><td><b>Hooks</b> (<code>useState</code>, <code>useEffect</code>…): fonksiyon bileşen dönemi başlar; class component'ler eskir</td></tr>
+<tr><td>17</td><td>20 Eki 2020</td><td>"Özelliksiz" sürüm; yeni JSX dönüşümü (<code>import React</code> gerekmez), olaylar köke bağlanır</td></tr>
+<tr><td>18</td><td>29 Mar 2022</td><td><code>createRoot</code> (<code>ReactDOM.render</code> yerine), concurrent render, <b>otomatik batching</b>, <code>useTransition</code>, <code>useId</code>, sunucuda Suspense + streaming, Strict Mode çift efekt</td></tr>
+<tr><td>19</td><td>5 Ara 2024</td><td><b>Actions</b>, <code>useActionState</code>, <code>useFormStatus</code>, <code>useOptimistic</code>, <code>use()</code>, <b>ref prop olarak</b> (forwardRef gereksiz), <code>&lt;Context&gt;</code> provider olarak, Server Components/Actions kararlı, belge metadata'sı (<code>&lt;title&gt;</code>) bileşen içinde</td></tr>
+<tr><td>Compiler 1.0</td><td>7 Eki 2025</td><td>Otomatik memo; <code>useMemo/useCallback</code> ihtiyacını azaltır</td></tr>
+<tr><td>19.2</td><td>1 Eki 2025</td><td><code>&lt;Activity&gt;</code>, <code>useEffectEvent</code>, Performance Tracks</td></tr>
+<tr><td>19.3</td><td>9 Eyl 2026</td><td><code>&lt;ViewTransition&gt;</code> ve Fragment Refs kararlı, <code>browser()</code> (SSR dışı bırakma), Trusted Types</td></tr>
+</table></div>
+<p>Ayrıca: <b>Create React App</b> 14 Şub 2025'te yeni projeler için kullanımdan kaldırıldı (react.dev); öneri çerçeve (Next.js vb.) ya da Vite/Parcel/RSBuild. React, Şub 2026'dan beri Linux Foundation altındaki React Foundation'da.</p>
+
+<h3>8.3 Next.js sürümleri</h3>
+<div class="tablewrap"><table class="data">
+<tr><th>Sürüm</th><th>Tarih</th><th>Önemli</th></tr>
+<tr><td>9 – 12</td><td>2019–2021</td><td><b>Pages Router</b>: <code>pages/</code>, <code>getServerSideProps</code>, <code>getStaticProps</code>, <code>pages/api</code>, <code>_app.js</code></td></tr>
+<tr><td>13</td><td>25 Eki 2022</td><td><code>app/</code> dizini (beta), layouts, Server Components, streaming, Turbopack (alfa)</td></tr>
+<tr><td>13.4</td><td>4 May 2023</td><td><b>App Router kararlı</b>; Server Actions deneysel</td></tr>
+<tr><td>14</td><td>26 Eki 2023</td><td>Server Actions kararlı</td></tr>
+<tr><td>15</td><td>21 Eki 2024</td><td>React 19 desteği; <code>fetch</code>/GET Route Handler artık <b>varsayılan önbelleksiz</b>; <code>params</code>, <code>cookies()</code> async; <code>next dev --turbo</code> kararlı</td></tr>
+<tr><td>16</td><td>21 Eki 2025</td><td>Turbopack varsayılan; <b>Cache Components</b> (<code>'use cache'</code>, isteğe bağlı önbellek); <code>middleware.ts</code> → <b><code>proxy.ts</code></b>; senkron <code>params/cookies</code> kaldırıldı; <code>next lint</code> kaldırıldı; Node ≥ 20.9; <code>updateTag</code>, <code>refresh</code>; React Compiler desteği kararlı</td></tr>
+<tr><td>16.2 – 16.4</td><td>Mar – Eki 2026</td><td><code>AGENTS.md</code> şablonda, Adapter API, Instant Navigations, 16.4'te yeni projelerde Cache Components varsayılan (17'de genel varsayılan olacağı duyuruldu), React 19.3</td></tr>
+</table></div>
+
+<h3>8.4 React Native / Expo</h3>
+<div class="tablewrap"><table class="data">
+<tr><th>Sürüm</th><th>Tarih</th><th>Önemli</th></tr>
+<tr><td>RN 0.74</td><td>Nis 2024</td><td>Bridgeless (yeni mimaride) varsayılan</td></tr>
+<tr><td>RN 0.76</td><td>23 Eki 2024</td><td><b>New Architecture varsayılan</b> (Fabric renderer, TurboModules, JSI)</td></tr>
+<tr><td>RN 0.80</td><td>12 Haz 2025</td><td>Eski mimari donduruldu; React 19.1</td></tr>
+<tr><td>RN 0.82</td><td>8 Eki 2025</td><td>Yalnız New Architecture</td></tr>
+<tr><td>RN 0.84 / 0.88</td><td>Şub / Eki 2026</td><td>Eski mimari bileşenleri silindi, Hermes V1 varsayılan / SceneDelegate, olay dağıtımı</td></tr>
+<tr><td>Expo SDK 58</td><td>15 Eki 2026</td><td>RN 0.88; Expo Router'da loader, SSR, middleware, native tabs kararlı; React Navigation çatalı büyük ölçüde kaldırıldı</td></tr>
+</table></div>
+
+<h3>8.5 "Bu eğitim eski" işaretleri</h3>
+<div class="tablewrap"><table class="data">
+<tr><th>Görürsen</th><th>Bugünkü karşılığı</th></tr>
+<tr><td><code>class X extends React.Component</code>, <code>this.state</code>, <code>this.setState</code></td><td>Fonksiyon bileşen + <code>useState</code></td></tr>
+<tr><td><code>componentDidMount</code> / <code>componentDidUpdate</code> / <code>componentWillUnmount</code></td><td><code>useEffect</code> (+ temizlik)</td></tr>
+<tr><td><code>npx create-react-app</code>, <code>react-scripts</code></td><td>Vite veya <code>create-next-app</code></td></tr>
+<tr><td><code>ReactDOM.render(&lt;App/&gt;, ...)</code></td><td><code>createRoot(el).render(&lt;App/&gt;)</code></td></tr>
+<tr><td><code>import React from 'react'</code> her dosyada zorunlu</td><td>Gerekmez (React 17+)</td></tr>
+<tr><td><code>forwardRef</code>, <code>propTypes</code>, <code>defaultProps</code></td><td><code>ref</code> prop; TypeScript; varsayılan parametre</td></tr>
+<tr><td><code>pages/</code>, <code>pages/_app.js</code>, <code>_document.js</code></td><td><code>app/layout.tsx</code></td></tr>
+<tr><td><code>getServerSideProps</code>, <code>getStaticProps</code>, <code>getInitialProps</code></td><td>Async Server Component + <code>'use cache'</code></td></tr>
+<tr><td><code>pages/api/x.js</code> (<code>req, res</code>)</td><td><code>app/api/x/route.ts</code> (<code>GET/POST</code> + <code>Response</code>)</td></tr>
+<tr><td><code>middleware.ts</code></td><td><code>proxy.ts</code> (Next 16)</td></tr>
+<tr><td><code>params.id</code> doğrudan (await'siz)</td><td><code>(await params).id</code> (15+, 16'da zorunlu)</td></tr>
+<tr><td><code>export const revalidate</code>, <code>fetch(..., {cache:'force-cache'})</code> ile örtük önbellek anlatımı</td><td>Cache Components: <code>'use cache'</code>, <code>cacheLife</code></td></tr>
+<tr><td><code>next lint</code>, <code>next export</code></td><td><code>eslint</code> / Biome; <code>output: 'export'</code></td></tr>
+<tr><td>Redux + <code>connect()</code> her şey için</td><td>TanStack Query (sunucu verisi) + Context/Zustand</td></tr>
+<tr><td><code>react-navigation</code> v4/v5 (<code>createStackNavigator</code> kurulumu), <code>react-native init</code></td><td>Expo Router; <code>create-expo-app</code></td></tr>
+<tr><td>"Bridge", <code>NativeModules</code> anlatımı</td><td>New Architecture (TurboModules, Expo Modules)</td></tr>
+<tr><td>NextAuth v4 <code>pages/api/auth/[...nextauth].js</code></td><td>Better Auth veya Auth.js v5 (beta) — Bölüm 9</td></tr>
+</table></div>
+
+<details class="soru"><summary>Bir videoda <code>getServerSideProps</code> görüyorsun; ne anlamalısın?</summary><div class="cevap">Pages Router dönemi (Next ≤12 veya eski stil). App Router'da yerini async Server Component alır.</div></details>
+<details class="soru"><summary>React 18'in getirdiği, eski kodda en çok görülen değişiklik?</summary><div class="cevap"><code>ReactDOM.render</code> yerine <code>createRoot</code>; ayrıca otomatik batching ve Strict Mode'da çift efekt.</div></details>
+<details class="soru"><summary>Next 15 ile önbellek varsayılanı nasıl değişti, 16 ne ekledi?</summary><div class="cevap">15'te fetch varsayılan önbelleksiz oldu; 16'da önbellek <code>'use cache'</code> ile açıkça işaretlenen Cache Components modeline geçti.</div></details>
+<details class="soru"><summary>CRA ne zaman kullanımdan kaldırıldı, yerine ne?</summary><div class="cevap">14 Şubat 2025 (react.dev). Çerçeve (Next.js) veya Vite.</div></details>
+<details class="soru"><summary>RN'de New Architecture hangi sürümde varsayılan oldu?</summary><div class="cevap">0.76 (23 Eki 2024); 0.82'den beri tek mimari.</div></details>
+
+<h2 id="09-ekosistem"><span class="h-num">§ 9</span>Ekosistem: hangi işe hangi araç</h2>
+<p class="ozet">Örnek bir kurum içi panel için "varsayılan yığın": <b>Next.js + TypeScript + Tailwind + shadcn/ui + React Hook Form + Zod + TanStack Query (gerekirse) + Better Auth + Drizzle veya Prisma (PostgreSQL)</b>; yayın: <code>output: 'standalone'</code> + PM2 veya Docker + Nginx. Hepsi ücretsiz/açık kaynak ve kendi sunucuda çalışır. Sürümler npm registry, 26 Kas 2026.</p>
+
+<div class="tablewrap"><table class="data">
+<tr><th>İş</th><th>Öneri (sürüm)</th><th>Alternatif</th><th>Not / .NET karşılığı</th></tr>
+<tr><td>Stil</td><td><b>Tailwind CSS</b> 4.3.5</td><td>CSS Modules</td><td>Next şablonunda hazır; v4 (Oca 2025) yapılandırması CSS içinde</td></tr>
+<tr><td>Bileşen seti</td><td><b>shadcn/ui</b> (paket değil, kodu projeye kopyalar)</td><td>Mantine, MUI, Ant Design</td><td>Tablo, dialog, form hazır; kod senin → AI ile değiştirmesi kolay. Sürüm: doğrulanmadı (CLI)</td></tr>
+<tr><td>Tablo</td><td>TanStack Table (+ shadcn Data Table)</td><td>AG Grid</td><td>Sıralama, sayfalama, filtre</td></tr>
+<tr><td>Form</td><td><b>React Hook Form</b> 7.92 + <b>Zod</b> 4.6</td><td>Yalnız Server Action + <code>useActionState</code></td><td>Zod şeması hem istemci hem sunucuda ≈ FluentValidation</td></tr>
+<tr><td>Sunucu verisi (istemci)</td><td><b>TanStack Query</b> 5.108</td><td>SWR</td><td>Next'te çoğu okuma Server Component'te; canlı arama/polling için</td></tr>
+<tr><td>İstemci durumu</td><td>Context (az) / <b>Zustand</b> 5.1</td><td>Redux Toolkit, Jotai</td><td>Seçili hat, açık panel gibi UI durumu</td></tr>
+<tr><td>HTTP</td><td><code>fetch</code> sarmalayıcı</td><td>axios 1.21</td><td>Bölüm 7.4</td></tr>
+<tr><td>Kimlik doğrulama</td><td><b>Better Auth</b> 1.7.28 (kendi veritabanında)</td><td>Auth.js v5 (<code>next-auth@beta</code> 5.0.0-beta.32), Clerk (<code>@clerk/nextjs</code> 7.10, ücretli SaaS)</td><td>Auth.js 22 Eyl 2025'ten beri Better Auth ekibinde; yeni projeye Better Auth öneriliyor. Better Auth 7 Tem 2026'da Vercel'e katıldı. Clerk: kullanıcı verisi yurt dışı SaaS'ta → hasta/KVKK için dikkat</td></tr>
+<tr><td>ORM</td><td><b>Drizzle</b> 0.45.4 veya <b>Prisma</b> 7.10.1</td><td>Doğrudan SQL (<code>postgres</code>/<code>pg</code>)</td><td>≈ EF Core. Prisma npm <code>latest</code> etiketi şu an 8.0.0-rc.36 (aday sürüm!) → <code>prisma@7</code> sabitle. Drizzle SQL'e yakın, Prisma şema dosyası + migrate ile EF'e daha benzer</td></tr>
+<tr><td>Gerçek zamanlı</td><td>SSE (Route Handler stream) / WebSocket (ayrı servis)</td><td>.NET SignalR</td><td>WhatsApp gelen mesaj için; SignalR biliyorsan .NET tarafında tutmak mantıklı</td></tr>
+<tr><td>Arka plan işleri</td><td>.NET (Hangfire/BackgroundService)</td><td>BullMQ (Redis)</td><td>Next.js istek-cevap için; uzun işleri ona yükleme</td></tr>
+<tr><td>Test</td><td>Vitest + Testing Library; Playwright (uçtan uca)</td><td>Jest</td><td>≈ xUnit + Selenium</td></tr>
+<tr><td>Lint/biçim</td><td>ESLint (flat config) veya Biome; Prettier</td><td></td><td><code>next lint</code> 16'da kaldırıldı</td></tr>
+<tr><td>Mobil</td><td>Expo SDK 58 + Expo Router + TanStack Query + expo-secure-store</td><td>NativeWind (Tailwind)</td><td>Bölüm 6</td></tr>
+</table></div>
+
+<h3>Yayın (kurumun kendi sunucusu; ör. bir hastane)</h3>
+<div class="tablewrap"><table class="data">
+<tr><th>Adım</th><th>Ne</th><th>.NET karşılığı</th></tr>
+<tr><td>1</td><td><code>next.config.ts</code>: <code>output: 'standalone'</code> → <code>.next/standalone</code> (yalnız gerekli node_modules ile <code>server.js</code>); <code>public/</code> ve <code>.next/static</code> elle kopyalanır</td><td><code>dotnet publish</code></td></tr>
+<tr><td>2</td><td><code>npm run build</code> sonra <code>node server.js</code> (PORT, HOSTNAME ortam değişkeni)</td><td><code>dotnet App.dll</code></td></tr>
+<tr><td>3a</td><td><b>PM2</b>: <code>pm2 start server.js --name panel</code>, <code>pm2 save</code>, <code>pm2 startup</code> (çökünce/yeniden başlayınca ayağa kaldırır)</td><td>Windows Service / systemd</td></tr>
+<tr><td>3b</td><td><b>Docker</b>: çok aşamalı Dockerfile (Next.js resmî örneği <code>with-docker</code>), <code>docker compose</code> ile PostgreSQL + .NET API + Next</td><td>Aynı</td></tr>
+<tr><td>4</td><td><b>Nginx</b> reverse proxy: 443 (TLS, Let's Encrypt) → <code>127.0.0.1:3000</code>; <code>proxy_set_header Host/X-Forwarded-*</code>; gzip</td><td>IIS ARR / Nginx → Kestrel</td></tr>
+<tr><td>5</td><td>Ortam değişkenleri sunucuda (<code>.env.production</code> değil, servis/compose ortamı); <code>NEXT_PUBLIC_</code> olanlar <b>derleme</b> sırasında verilmeli</td><td><code>appsettings.Production.json</code></td></tr>
+<tr><td>6</td><td>Güvenlik güncellemesi: Next.js 13 Tem 2026'da planlı güvenlik sürümü sürecine geçti (Tem, Ağu, Eyl, Kas 2026 güvenlik sürümleri yayımlandı) → düzenli <code>npm update next</code></td><td>Windows Update / NuGet audit</td></tr>
+</table></div>
+
+<details class="soru"><summary>Hastane verisi için Clerk'e neden temkinli yaklaşılır?</summary><div class="cevap">Kullanıcı/oturum verisi yurt dışındaki üçüncü taraf SaaS'ta tutulur; KVKK ve kurum politikası açısından kendi sunucuda çalışan Better Auth daha uygun.</div></details>
+<details class="soru"><summary><code>output: 'standalone'</code> ne işe yarar?</summary><div class="cevap">Sunucuda çalıştırmak için gereken minimum dosyaları ve <code>server.js</code>'i tek klasörde toplar (Docker imajını küçültür).</div></details>
+<details class="soru"><summary><code>npm i prisma</code> bugün neden dikkat ister?</summary><div class="cevap"><code>latest</code> etiketi 8.0.0-rc (aday sürüm) gösteriyor; kararlı 7.x için sürüm sabitlenmeli.</div></details>
+<details class="soru"><summary>PM2 ne yapar?</summary><div class="cevap">Node sürecini arka planda çalıştırır, çökünce/yeniden başlatmada ayağa kaldırır, log tutar (systemd/Windows Service benzeri).</div></details>
+<details class="soru"><summary>Form doğrulamasını istemci ve sunucuda tek yerden nasıl yaparsın?</summary><div class="cevap">Zod şemasını ortak dosyada tanımla; React Hook Form <code>zodResolver</code> ile istemcide, Server Action'da <code>safeParse</code> ile sunucuda kullan.</div></details>
+
+<h2 id="10-ai-talimat-kaliplari"><span class="h-num">§ 10</span>AI'ya doğru talimat verme kalıpları</h2>
+<p class="ozet">AI eski eğitimlerle de beslendi; sürüm ve yapı söylemezsen CRA, <code>pages/</code>, <code>getServerSideProps</code>, <code>middleware.ts</code> üretebilir. Her talimatta beş şey: <b>sürüm + konum + bileşen türü + kütüphane + kısıt</b>. Ve sonuna: "<b>her satırı bana açıkla</b>". Next.js 16.2+ projelerde <code>AGENTS.md</code> ve <code>node_modules/next/dist/docs/</code> AI'ya sürüme uygun doküman verir — AI'ya "önce AGENTS.md'yi oku" de.</p>
+
+<div class="kural"><b>Şablon:</b> "<i>[Next.js 16.4 App Router / React 19 / Expo SDK 58]</i> projesinde, <i>[src/app/... dosyası]</i> içinde, <i>[Server Component | 'use client' Client Component | Server Action | Route Handler]</i> olarak, <i>[TanStack Query / Zod / shadcn/ui / Drizzle]</i> kullanarak <i>[iş]</i> yaz. Kısıtlar: TypeScript strict, <code>any</code> yok, <i>[yetki kontrolü, hata durumu, yükleniyor durumu]</i>. Eski API kullanma (<code>pages/</code>, <code>getServerSideProps</code>, <code>middleware.ts</code>, class component). Sonunda her bloğu Türkçe açıkla."</div>
+
+<div class="tablewrap"><table class="data">
+<tr><th>Konu</th><th>Kısa prompt kalıbı</th></tr>
+<tr><td>Proje kurulumu</td><td>"<code>create-next-app@latest</code> varsayılanlarıyla (TS, Tailwind, App Router) kur, src/ dizinini seç (varsayılanda yok); shadcn/ui ekle; klasör yapısını <code>src/app</code>, <code>src/components</code>, <code>src/lib</code> olarak öner ve nedenini yaz."</td></tr>
+<tr><td>Liste sayfası</td><td>"<code>src/app/randevular/page.tsx</code> async <b>Server Component</b>; <code>src/lib/api.ts</code>'teki <code>apiGet</code> ile .NET'ten <code>/api/appointments?date=</code> çek; <code>searchParams</code>'ı await et; tabloyu ayrı <code>'use client'</code> bileşene props ile ver; <code>loading.tsx</code> ve <code>error.tsx</code> ekle."</td></tr>
+<tr><td>Form + kayıt</td><td>"<code>actions.ts</code>'te <code>'use server'</code> <b>Server Action</b>; girdi Zod ile <code>safeParse</code>; önce oturum ve rol kontrolü; başarıda <code>revalidatePath</code>. İstemci formu <code>useActionState</code> + shadcn Form + React Hook Form + <code>zodResolver</code>; aynı şemayı paylaş."</td></tr>
+<tr><td>Canlı arama</td><td>"<code>'use client'</code> <code>HastaArama</code> bileşeni; TanStack Query <code>useQuery</code>, <code>queryKey: ['hastalar', q]</code>, 300 ms debounce, en az 2 harf (<code>enabled</code>); veri kaynağı <code>/api/patients</code> Route Handler."</td></tr>
+<tr><td>API ucu</td><td>"<code>src/app/api/patients/route.ts</code> <b>Route Handler</b>, <code>GET</code>; <code>req.nextUrl.searchParams</code>; Drizzle ile <code>ilike</code> sorgu, limit 20; <code>Response.json</code>; yetkisizse 401."</td></tr>
+<tr><td>.NET bağlantısı</td><td>"Next sunucusundan .NET API'ye <code>fetch</code> sarmalayıcı yaz (<code>import 'server-only'</code>); adres <code>process.env.API_URL</code>; token httpOnly çerezden okunup Bearer olarak eklenir; <code>res.ok</code> değilse anlamlı hata fırlat. Tarayıcı .NET'i doğrudan çağırmayacak."</td></tr>
+<tr><td>CORS (.NET)</td><td>"ASP.NET Core (projedeki .NET sürümü) <code>Program.cs</code>'e yalnız <code>http://localhost:5173</code> ve üretim alan adına izin veren, çerezli CORS politikası ekle; middleware sırasını açıkla."</td></tr>
+<tr><td>Kimlik doğrulama</td><td>"Better Auth'u Next.js 16 App Router'a, PostgreSQL + Drizzle adaptörü ile kur; e-posta/şifre; <code>proxy.ts</code> ile <code>/panel</code> korunsun; Server Action'larda oturum kontrolü için yardımcı fonksiyon yaz."</td></tr>
+<tr><td>Önbellek</td><td>"Cache Components açık. Doktor listesi az değişir: <code>'use cache'</code> + <code>cacheLife('hours')</code> + <code>cacheTag('doktorlar')</code>; doktor eklenince Server Action'da <code>updateTag('doktorlar')</code>."</td></tr>
+<tr><td>Yayın</td><td>"<code>output: 'standalone'</code> için çok aşamalı Dockerfile + <code>docker-compose.yml</code> (Next, .NET API, PostgreSQL) + Nginx reverse proxy yapılandırması yaz; ortam değişkenlerinden hangisi derleme, hangisi çalışma anında gerekir ayır."</td></tr>
+<tr><td>Mobil</td><td>"Expo SDK 58, Expo Router, <code>app/(tabs)/randevular.tsx</code>; TanStack Query ile <code>EXPO_PUBLIC_API_URL</code>'den randevular; token <code>expo-secure-store</code>'da; <code>FlatList</code> + çekip yenile."</td></tr>
+<tr><td>Eski kodu çevirme</td><td>"Bu class component / <code>getServerSideProps</code> kodunu React 19 fonksiyon bileşen / App Router Server Component'e çevir; farkları tablo halinde göster."</td></tr>
+<tr><td>Öğrenme</td><td>"Bu kodu <i>[bildiğin dil/çerçeve, ör. C#/.NET]</i> bilen birine anlatır gibi satır satır açıkla; oradaki karşılıklarını ver; bana 3 soru sor."</td></tr>
+<tr><td>Hata ayıklama</td><td>"Hata mesajı + dosya + Next sürümü şu. Önce olası nedenleri sırala, sonra en küçük düzeltmeyi öner; kodu baştan yazma."</td></tr>
+</table></div>
+
+<div class="dikkat">AI'nın ürettiği koda bakarken kontrol listesi: <code>'use client'</code> gereksiz yere en üst bileşende mi? Server Action'da yetki kontrolü var mı? <code>NEXT_PUBLIC_</code> ile sır sızıyor mu? <code>params</code> await edilmiş mi? <code>middleware.ts</code> mı yazmış? <code>useEffect</code> içinde gereksiz veri çekme var mı?</div>
+
+<details class="soru"><summary>Bir prompt'ta en az hangi beş bilgi olmalı?</summary><div class="cevap">Sürüm, dosya konumu, bileşen türü (Server/Client/Action/Route Handler), kullanılacak kütüphane, kısıtlar (TS strict, yetki, hata/yükleniyor durumu).</div></details>
+<details class="soru"><summary>AI <code>pages/api/hasta.js</code> üretti. Ne dersin?</summary><div class="cevap">"App Router kullan: <code>src/app/api/hasta/route.ts</code> içinde <code>GET</code>/<code>POST</code> fonksiyonu ve <code>Response.json</code>."</div></details>
+<details class="soru"><summary>Next 16.2+ projesinde AI'ya güncel bilgi vermenin yerleşik yolu?</summary><div class="cevap"><code>AGENTS.md</code> dosyası ve paketle gelen <code>node_modules/next/dist/docs/</code>; AI'ya bunları okumasını söylemek.</div></details>
+
+<h2 id="11-task-senaryolari"><span class="h-num">§ 11</span>Örnek proje senaryoları — mimari iskeletler</h2>
+<p class="ozet">Örnek senaryo: bir kurumun (ör. bir hastanenin) iç yazılımı. Olası konular: <b>WhatsApp çok hat paneli</b>, <b>randevu ekranı</b>, <b>hasta iletişim mobil uygulaması</b>, yapay zekâ destekli iç araç. Her biri için: hangi parça nerede çalışır, hangi Next.js yapı taşı kullanılır, neyi ayrı bir backend'e (ör. .NET) bırakırsın. Kod değil iskelet; "nasıl yaparım" tartışmasının başlangıcı.</p>
+
+<h3>11.1 WhatsApp çok hat yönetim paneli</h3>
+<div class="tablewrap"><table class="data">
+<tr><th>Parça</th><th>Nerede</th><th>Yapı taşı</th></tr>
+<tr><td>Gelen mesaj (Meta WhatsApp Cloud API webhook)</td><td>Next <code>app/api/webhooks/whatsapp/route.ts</code> (GET doğrulama, POST mesaj) <i>veya</i> .NET</td><td>Route Handler; imza (<code>X-Hub-Signature-256</code>) doğrula, hızlı 200 dön, işi kuyruğa at</td></tr>
+<tr><td>Veri modeli</td><td>PostgreSQL</td><td><code>Hat</code>(telefon no id, ad, kalite durumu), <code>Konusma</code>(hat, hasta tel, atanan personel, durum), <code>Mesaj</code>(yön, tür, metin, durum: sent/delivered/read)</td></tr>
+<tr><td>Gelen kutusu ekranı</td><td><code>app/(panel)/mesajlar/page.tsx</code> + <code>[konusmaId]</code></td><td>Server Component liste; Client Component sohbet penceresi</td></tr>
+<tr><td>Canlı güncelleme</td><td>SSE Route Handler veya .NET SignalR</td><td>Yeni mesajda ilgili konuşmayı tazele (TanStack Query <code>invalidateQueries</code>)</td></tr>
+<tr><td>Mesaj gönderme</td><td>Server Action → Cloud API</td><td>24 saat penceresi dışında yalnız onaylı <b>şablon</b>; Zod; rol kontrolü</td></tr>
+<tr><td>Ban önleme</td><td>Kurallar katmanı</td><td>Hat başına hız sınırı, opt-in kaydı, şablon kalitesi/hesap kalitesi takibi, toplu gönderimde kuyruk + gecikme</td></tr>
+<tr><td>Yetki</td><td>Better Auth + rol</td><td>Personel yalnız atandığı hatları görür (sunucuda filtre)</td></tr>
+<tr><td>AI katmanı (isteğe bağlı)</td><td>Server Action / .NET</td><td>Mesaj özetleme, niyet sınıflama (randevu/fiyat/şikâyet), taslak cevap — personel onayıyla gönderilir</td></tr>
+</table></div>
+
+<h3>11.2 Randevu ekranı</h3>
+<div class="tablewrap"><table class="data">
+<tr><th>Parça</th><th>Yapı taşı</th></tr>
+<tr><td><code>/randevular?tarih=&amp;doktor=</code></td><td>Server Component; filtreler URL'de (<code>searchParams</code>) → paylaşılabilir, geri tuşu çalışır</td></tr>
+<tr><td>Filtre çubuğu</td><td>Client Component; <code>useRouter().push</code> ile URL'yi günceller</td></tr>
+<tr><td>Randevu oluştur</td><td>Dialog + RHF + Zod → Server Action; çakışma kontrolü <b>sunucuda/veritabanında</b> (benzersiz kısıt: doktor + saat), yarış durumuna karşı transaction</td></tr>
+<tr><td>"Geldi" / "İptal"</td><td>Server Action + <code>useOptimistic</code></td></tr>
+<tr><td>Hasta arama</td><td>Route Handler + TanStack Query (debounce)</td></tr>
+<tr><td>Veri kaynağı</td><td>Kurumun mevcut sisteminin (ör. hastane bilgi yönetim sistemi) API'si varsa .NET üzerinden (BFF); yoksa kendi tablolar (Drizzle/Prisma)</td></tr>
+<tr><td>Hatırlatma</td><td>Arka plan iş (.NET BackgroundService/Hangfire) → WhatsApp şablon / SMS / push</td></tr>
+</table></div>
+
+<h3>11.3 Hasta iletişim mobil uygulaması</h3>
+<pre><code>[Expo uygulaması] ──HTTPS+Bearer──► [Next Route Handlers /api/mobile/*] ──► [.NET API / PostgreSQL]
+   Expo Router sekmeleri: Randevularım · Mesajlar · Doktorlar · Profil
+   Giriş: telefon + SMS/WhatsApp kodu (OTP) → token → expo-secure-store
+   Bildirim: expo-notifications (randevu hatırlatma, sonuç hazır)
+   Dil: birden çok dil gerekiyorsa (ör. TR / EN / RU) → i18n baştan</code></pre>
+<p>Tek backend, iki istemci: web paneli (personel) ve mobil (hasta) aynı API'yi kullanır; iş kuralı tek yerde.</p>
+
+<h3>11.4 Proje isteği gelince ilk adımlar (sıra)</h3>
+<ol class="iki-sutun">
+<li>İsteği maddele; belirsizleri yazılı sor.</li>
+<li>Veri modelini çiz (tablolar, ilişkiler).</li>
+<li><code>create-next-app</code> + shadcn/ui + Drizzle/Prisma iskeleti.</li>
+<li>Bir uçtan uca dilim: liste → oluştur → listede gör.</li>
+<li>Giriş/yetki, sonra hata/yükleniyor durumları.</li>
+<li>README: kurulum, mimari şema, "neden böyle" kararları.</li>
+<li>Docker compose ile tek komutla çalışır hâle getir.</li>
+<li>Her dosyayı anlatabildiğini kontrol et (AI ile yazılmış olsa da anlamak şart).</li>
+</ol>
+
+<details class="soru"><summary>WhatsApp webhook'u neden hızlı 200 dönmeli, iş nerede yapılmalı?</summary><div class="cevap">Meta zaman aşımında tekrar gönderir; mesaj kaydedilip kuyruğa atılır, ağır iş (AI, bildirim) arka planda yapılır.</div></details>
+<details class="soru"><summary>Randevu çakışmasını yalnız istemcide kontrol etmek neden yetmez?</summary><div class="cevap">İki kişi aynı anda kaydedebilir (race condition); veritabanı benzersiz kısıtı/transaction ile sunucuda garanti edilmeli.</div></details>
+<details class="soru"><summary>Randevu filtreleri neden state yerine URL'de tutulur?</summary><div class="cevap">Server Component <code>searchParams</code> ile okuyabilir, link paylaşılabilir, geri/ileri tuşu çalışır.</div></details>
+<details class="soru"><summary>Mobil uygulama ile web paneli backend'i nasıl paylaşır?</summary><div class="cevap">Mobil Route Handler (veya .NET API) uçlarını Bearer token ile çağırır; web paneli aynı servis katmanını Server Component/Action üzerinden kullanır.</div></details>
+<details class="soru"><summary>Personelin yalnız kendi hatlarını görmesi nerede sağlanır?</summary><div class="cevap">Sunucuda: sorguda oturumdaki kullanıcının hatlarına göre filtre. İstemcide gizlemek güvenlik değildir.</div></details>
+
+<h2 id="12-kaynaklar"><span class="h-num">§ 12</span>Doğrulama kaynakları</h2>
+<p class="ozet">Sürüm ve tarihler 26 Kas 2026'da resmî bloglardan ve npm registry'den (<code>npm view &lt;paket&gt; version</code> / <code>time</code>) doğrulandı. Doğrulanamayanlar aşağıda ayrıca yazıldı.</p>
+<ul class="iki-sutun">
+<li>react.dev/blog — React 19 (5 Ara 2024), 19.2 (1 Eki 2025), 19.3 (9 Eyl 2026), Compiler v1.0 (7 Eki 2025), CRA kapanışı (14 Şub 2025), React Foundation (24 Şub 2026)</li>
+<li>nextjs.org/blog/next-16 — proxy.ts, Cache Components, Turbopack varsayılan, Node 20.9, async params/cookies, kaldırılanlar</li>
+<li>nextjs.org/blog/next-16-4 — Cache Components yeni projede varsayılan, React 19.3</li>
+<li>nextjs.org/docs/app/getting-started/installation — create-next-app varsayılanları, AGENTS.md</li>
+<li>reactnative.dev/blog — 0.76 New Arch varsayılan, 0.80 dondurma, 0.82 yalnız New Arch, 0.84 Hermes V1, 0.88</li>
+<li>expo.dev/changelog/sdk-58 — RN 0.88, Expo Router kararlı özellikler, Node 22.13+/24.3+/26+</li>
+<li>better-auth.com/blog/authjs-joins-better-auth (22 Eyl 2025), better-auth-joins-vercel (7 Tem 2026)</li>
+<li>npm registry — tüm paket sürümleri ve major sürüm tarihleri (react, next, react-native, expo, tailwindcss, zod, prisma dist-tags vb.)</li>
+</ul>
+<div class="dikkat"><b>Doğrulanmadı:</b> shadcn/ui CLI sürümü; React 17'nin ayrıntıları ve RN 0.74 "Bridgeless varsayılan" ifadesi blog başlığından (yazının tamamı okunmadı); Expo Go'da giriş zorunluluğu yalnız changelog başlığından (3 Eyl 2026); Next.js 17 çıkış tarihi (yalnız "Cache Components 17'de varsayılan olacak" duyurusu var).</div>
+
+      </div>
+
+    </div>
+  </main>
+</div>
+
+<script src="../../../assets/app.js"></script>
+</body>
+</html>
