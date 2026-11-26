@@ -7,7 +7,7 @@
 ├─ _sablonlar/            Yeni konu/HTML/README açarken kopyalanacak şablonlar
 ├─ Dil/
 │  ├─ Turkce/             01-temel-kavramlar/ … 09-denklem-ozeti/
-│  └─ Ingilizce/          01-temel-denklemler/ … 07-yol-haritasi/, 08-defter-calisma/ (deftere yazarak çalışma rehberi)
+│  └─ Ingilizce/          01-temel-denklemler/ … 07-yol-haritasi/, 08-defter-calisma/ (deftere yazarak çalışma rehberi), 09-calisma-kitabi/ (alıştırmalı tek sayfa kitap)
 ├─ Programlama/
 │  ├─ proje-fikirleri/    Seviyelere göre proje fikirleri kataloğu
 │  ├─ CSharp-DotNet/      01-csharp-dili/ … 10-kutuphaneler/ (Redis, RabbitMQ… burada alt klasör olur)
