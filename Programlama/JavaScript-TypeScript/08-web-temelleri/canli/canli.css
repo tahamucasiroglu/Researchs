@@ -1,0 +1,101 @@
+/* canli.css — canlı (düzenlenip çalıştırılabilen) örnek bileşeni. kitap.css renk değişkenlerini kullanır
+   (--fg --bg --muted --acc --acc2 --ok --box --line --code); yalnız aşağıdaki birkaç ek renk burada. */
+:root{--canli-uyari:#7a4b00;--canli-uyari-bg:#fff4d6;--canli-hata-bg:#fdeceb;--canli-ok-bg:#e9f6ee;--canli-numara:#6b7280;--canli-onizleme:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--canli-uyari:#f2c66d;--canli-uyari-bg:#2f2714;--canli-hata-bg:#3a201e;--canli-ok-bg:#16301f;--canli-numara:#8b93a1}}
+:root[data-theme="dark"]{--canli-uyari:#f2c66d;--canli-uyari-bg:#2f2714;--canli-hata-bg:#3a201e;--canli-ok-bg:#16301f;--canli-numara:#8b93a1}
+
+pre.canli.canli-kaynak{display:none}                 /* JS çalışınca özgün <pre> gizlenir (yazdırırken görünür) */
+.canli-kutu{position:relative;margin:.6em 0;border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:6px;background:var(--bg);overflow:hidden}
+.canli-kutu [hidden]{display:none!important}
+.canli-gizli{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ---- üst çubuk ---- */
+.canli-cubuk{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:5px 8px;background:var(--box);border-bottom:1px solid var(--line)}
+.canli-dil{font-size:.74em;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.canli-baslik{font-size:.9em;font-weight:600;min-width:0;overflow-wrap:anywhere}
+.canli-beklenen,.canli-degisti{font-size:.74em;padding:0 6px;border-radius:9px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.canli-beklenen{border-color:var(--acc2);color:var(--acc2)}
+.canli-bosluk{flex:1 1 0}
+.canli-dugme{font:inherit;font-size:.84em;line-height:1.2;min-height:32px;padding:5px 11px;border:1px solid var(--line);border-radius:5px;background:var(--bg);color:var(--fg);cursor:pointer;white-space:nowrap}
+.canli-dugme:hover{border-color:var(--acc)}
+.canli-dugme:active{transform:translateY(1px)}
+.canli-calistir{background:var(--acc);border-color:var(--acc);color:var(--bg);font-weight:600}
+.canli-calistir:hover{filter:brightness(1.08)}
+.canli-durdur{border-color:var(--acc2);color:var(--acc2);font-weight:600}
+.canli-dugme kbd{font:inherit;font-size:.78em;opacity:.85;margin-left:6px;padding:0 4px;border:1px solid currentColor;border-radius:3px;background:none}
+.canli-kutu :focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.canli-kutu .canli-calistir:focus-visible{outline-color:var(--fg)}
+
+/* ---- kod alanı: satır numarası + textarea ---- */
+.canli-editor{display:flex;align-items:stretch;background:var(--code)}
+.canli-editor:focus-within{box-shadow:inset 0 0 0 2px var(--acc)}
+.canli-satirlar,.canli-kod{font-family:Consolas,"Cascadia Mono","Cascadia Code",Menlo,monospace;font-size:14px;line-height:1.45}
+.canli-satirlar{flex:0 0 auto;min-width:2.6em;padding:8px 6px 8px 4px;text-align:right;color:var(--canli-numara);border-right:1px solid var(--line);user-select:none}
+.canli-satirlar span{display:block}
+.canli-satirlar .canli-hatali{color:var(--acc2);font-weight:700;background:var(--canli-hata-bg)}
+.canli-kod{display:block;flex:1 1 auto;min-width:0;width:100%;margin:0;padding:8px 10px;border:0;border-radius:0;resize:none;overflow-x:auto;overflow-y:hidden;
+  background:transparent;color:var(--fg);tab-size:2;white-space:pre;caret-color:var(--acc)}
+.canli-kod:focus,.canli-kod:focus-visible{outline:none}   /* odak çerçevesi .canli-editor:focus-within ile */
+.canli-yazar-uyari{padding:5px 10px;font-size:.85em;background:var(--canli-uyari-bg);color:var(--canli-uyari);border-bottom:1px solid var(--line)}
+
+/* ---- durum ve çıktı ---- */
+.canli-durum{font-size:.8em;color:var(--muted)}
+.canli-durum:not(:empty){padding:3px 10px;border-top:1px solid var(--line)}
+.canli-cikti{border-top:1px solid var(--line)}
+.canli-onizleme{display:block;width:100%;height:120px;border:0;background:var(--canli-onizleme);color-scheme:light}
+.canli-calistirici{position:absolute;left:0;bottom:0;width:1px;height:1px;border:0;opacity:0;pointer-events:none}
+.canli-konsol{max-height:420px;overflow:auto;padding:4px 0;font-family:Consolas,"Cascadia Mono",Menlo,monospace;font-size:13px;line-height:1.45;border-top:1px solid var(--line)}
+.canli-onizleme-yeri+.canli-konsol,.canli-cikti>.canli-konsol:first-child{border-top:0}
+.canli-satir{padding:1px 10px;white-space:pre-wrap;overflow-wrap:anywhere;border-left:3px solid transparent}
+.canli-satir+.canli-satir{border-top:1px solid color-mix(in srgb,var(--line) 45%,transparent)}
+.canli-info{color:var(--acc)}
+.canli-debug,.canli-sistem{color:var(--muted)}
+.canli-sistem{font-style:italic;font-family:"Segoe UI",system-ui,sans-serif;font-size:.95em}
+.canli-grup{font-weight:700}
+.canli-warn{background:var(--canli-uyari-bg);color:var(--canli-uyari);border-left-color:var(--canli-uyari)}
+.canli-error{background:var(--canli-hata-bg);color:var(--acc2);border-left-color:var(--acc2)}
+.canli-etiket{display:inline-block;margin-right:6px;padding:0 5px;font:600 .78em/1.5 "Segoe UI",system-ui,sans-serif;border:1px solid currentColor;border-radius:3px;vertical-align:1px}
+.canli-hata-baslik{font-family:"Segoe UI",system-ui,sans-serif;font-weight:600}
+.canli-hata-mesaj{color:var(--fg);margin-top:1px}
+.canli-ipucu,.canli-tip-tr{color:var(--muted);font-style:italic;font-family:"Segoe UI",system-ui,sans-serif;font-size:.92em}
+.canli-beklenen-hata{background:var(--canli-ok-bg);color:var(--ok);border-left-color:var(--ok)}
+.canli-konum{font:inherit;font-weight:600;color:inherit;background:none;border:0;padding:0;text-decoration:underline;text-underline-offset:2px;cursor:pointer}
+.canli-tablo{overflow-x:auto;padding:3px 10px}
+.canli-tablo table{width:auto;min-width:50%;margin:0;font-size:inherit}
+.canli-tablo th,.canli-tablo td{padding:1px 8px;white-space:pre}
+
+/* ---- TypeScript tip hataları ---- */
+.canli-tip{padding:6px 10px 8px;background:var(--canli-hata-bg);border-left:3px solid var(--acc2);font-size:.92em}
+.canli-tip.canli-tip-beklenen{background:var(--canli-ok-bg);border-left-color:var(--ok)}
+.canli-tip-baslik{font-weight:700;color:var(--acc2);margin-bottom:3px}
+.canli-tip-beklenen .canli-tip-baslik{color:var(--ok)}
+.canli-tip-hata{padding:4px 0;border-top:1px dashed var(--line)}
+.canli-tip-ust{font-size:.9em;color:var(--muted)}
+.canli-tip-ust .canli-konum{color:var(--fg)}
+.canli-tip-mesaj{font-weight:600;white-space:pre-wrap;overflow-wrap:anywhere}
+.canli-alinti{font-family:Consolas,"Cascadia Mono",Menlo,monospace;margin:3px 0 0;padding:4px 8px;font-size:12.5px;line-height:1.35;background:var(--bg);border:1px solid var(--line);overflow-x:auto;white-space:pre}
+.canli-yine-de{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:6px;padding-top:6px;border-top:1px dashed var(--line);font-size:.92em}
+.canli-js{border-top:1px solid var(--line);font-size:.9em}
+.canli-js summary{cursor:pointer;padding:4px 10px;color:var(--muted)}
+.canli-js pre{margin:0;border-radius:0;border-top:1px solid var(--line);max-height:360px;overflow:auto}
+
+/* ---- telefon ---- */
+@media (max-width:640px){
+  .canli-cubuk{padding:5px 6px}
+  .canli-dugme{padding:5px 9px}
+  .canli-dugme kbd{display:none}
+  .canli-satirlar,.canli-kod{font-size:16px}       /* iOS: 16px altı odakta yakınlaştırır */
+  .canli-satirlar{min-width:2.1em;padding-left:2px}
+  .canli-konsol{font-size:12.5px}
+}
+
+/* ---- baskı: bileşen yerine özgün kod ---- */
+@media print{
+  .canli-kutu{display:none!important}
+  pre.canli.canli-kaynak{display:block!important}
+}
+
+/* ---- dar ekran: uzun kodlu tablo hücreleri sayfayı yatay taşırmasın (27 Kas 2026, 390px'te 554px'e taşıyordu) ---- */
+@media screen and (max-width:640px){
+  td,th{overflow-wrap:anywhere}
+}

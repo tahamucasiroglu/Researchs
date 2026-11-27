@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Prova — soru-cevap ve kelime tekrarı</title>
+<link rel="stylesheet" href="stil.css">
+<script>
+  /* Tema tercihini ilk boyamadan önce uygula (sayfa yanıp sönmesin). Depo yoksa sessizce geç. */
+  try { var a = JSON.parse(localStorage.getItem('prova-v1') || '{}').ayar;
+    if (a && (a.tema === 'light' || a.tema === 'dark')) document.documentElement.setAttribute('data-theme', a.tema); } catch (e) {}
+</script>
+</head>
+<body>
+<a class="atla" href="#ana">İçeriğe geç</a>
+
+<header class="ust">
+  <div class="marka"><b>Prova</b><span>soru-cevap · aralıklı tekrar · çevrimdışı</span></div>
+  <nav class="sekmeler" aria-label="Görünüm">
+    <button type="button" data-gorunum="desteler" aria-current="page">Desteler</button>
+    <button type="button" data-gorunum="liste">Liste</button>
+    <button type="button" data-gorunum="istatistik">İstatistik</button>
+  </nav>
+  <div class="ust-sag">
+    <button type="button" id="temaBtn" class="ikon-btn" title="Tema değiştir (T)" aria-label="Tema: otomatik">◐</button>
+    <button type="button" id="yardimBtn" class="ikon-btn" title="Nasıl çalışır, kısayollar (?)" aria-label="Yardım ve kısayollar">?</button>
+  </div>
+</header>
+
+<main id="ana" tabindex="-1">
+  <!-- 1) Deste seçimi -->
+  <section id="g-desteler" class="gorunum" aria-labelledby="desteBaslik">
+    <h1 id="desteBaslik" class="gizli">Desteler</h1>
+    <div class="arac">
+      <label class="arama"><span class="gizli">Ara</span>
+        <input id="ara" type="search" placeholder="Ara: deste ya da kart içeriği (useEffect, randevu, went…)  —  kısayol /" autocomplete="off" spellcheck="false">
+      </label>
+      <button type="button" class="btn" id="tumuBtn" title="Görünen tüm desteleri seç">Tümü</button>
+      <button type="button" class="btn" id="hicbiriBtn">Hiçbiri</button>
+    </div>
+    <p id="aramaBilgi" class="bilgi" hidden></p>
+    <div id="agac"></div>
+
+    <div class="baslat" id="baslat">
+      <div class="ozet" id="secimOzet" aria-live="polite">Deste seç.</div>
+      <div class="ayarlar">
+        <label>Oturum
+          <select id="boyut">
+            <option value="10">10 kart</option><option value="20">20 kart</option><option value="30">30 kart</option>
+            <option value="50">50 kart</option><option value="0">Tümü</option>
+          </select>
+        </label>
+        <label><input type="checkbox" id="karistir"> Karıştır</label>
+        <label id="yonEtiket">Kelime yönü
+          <select id="yon"><option value="en-tr">EN → TR</option><option value="tr-en">TR → EN</option><option value="karisik">Karışık</option></select>
+        </label>
+        <label id="hizEtiket">Ses
+          <select id="hiz"><option value="1">Normal</option><option value="0.75">Yavaş</option></select>
+        </label>
+      </div>
+      <div class="eylem">
+        <button type="button" class="btn" id="listeleBtn">Listele</button>
+        <button type="button" class="btn birincil" id="calisBtn">Çalış ▶</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2) Kart modu -->
+  <section id="g-calis" class="gorunum calis" hidden aria-label="Kart çalışması">
+    <div class="oturum-ust">
+      <button type="button" class="btn kucuk" id="bitirBtn">✕ Bitir<kbd>Esc</kbd></button>
+      <div class="ilerleme" aria-hidden="true"><i id="oturumCubuk"></i></div>
+      <span class="sayac" id="oturumSayac"></span>
+    </div>
+    <p id="oturumUyari" class="uyari" hidden></p>
+    <div id="kartAlan">
+      <article id="kart" class="kart" tabindex="-1" aria-live="polite"></article>
+      <div class="kart-eylem">
+        <button type="button" class="btn birincil genis" id="gosterBtn">Cevabı göster<kbd>Boşluk</kbd></button>
+        <div class="notlar" id="notlar" hidden>
+          <button type="button" class="not n1" data-not="1">Bilemedim<kbd>1</kbd><small>yine sorulsun</small></button>
+          <button type="button" class="not n2" data-not="2">Zorlandım<kbd>2</kbd><small>kutu aynı</small></button>
+          <button type="button" class="not n3" data-not="3">Bildim<kbd>3</kbd><small>üst kutuya</small></button>
+        </div>
+      </div>
+    </div>
+    <div id="sonuc" class="sonuc" hidden></div>
+  </section>
+
+  <!-- 3) Liste modu -->
+  <section id="g-liste" class="gorunum" hidden aria-labelledby="listeBaslik">
+    <div class="liste-ust">
+      <h2 id="listeBaslik">Liste</h2>
+      <div class="dugmeler">
+        <button type="button" class="btn kucuk" id="hepsiniAcBtn">Tümünü aç</button>
+        <button type="button" class="btn kucuk" id="hepsiniKapatBtn">Tümünü kapat</button>
+      </div>
+    </div>
+    <div id="liste"></div>
+  </section>
+
+  <!-- 4) İstatistik -->
+  <section id="g-istatistik" class="gorunum" hidden aria-labelledby="istBaslik">
+    <h1 id="istBaslik" class="gizli">İstatistik</h1>
+    <div id="istatistik"></div>
+  </section>
+</main>
+
+<dialog id="yardimDlg" aria-labelledby="yardimBaslik">
+  <h2 id="yardimBaslik">Prova nasıl çalışır?</h2>
+  <p class="ozet30">Deste seç → <b>Çalış</b>. Soruyu oku, cevabı kafanda (ya da sesli) söyle, <b>Boşluk</b> ile aç, dürüstçe
+    <b>1</b> / <b>2</b> / <b>3</b>'e bas. Bilemediğin kart aynı oturumda birkaç kart sonra yine gelir; bildiğin kart bir üst kutuya çıkar
+    ve günler sonra sorulur.</p>
+  <table>
+    <tr><th>Kutu</th><th>Ne zaman yine sorulur</th></tr>
+    <tr><td>1</td><td>Hemen (bilemediklerin burada)</td></tr>
+    <tr><td>2 · 3 · 4 · 5</td><td>1 · 2 · 4 · 8 gün sonra</td></tr>
+  </table>
+  <p>Oturum sırası: önce zamanı gelen kartlar (küçük kutu önce), sonra yeni kartlar; o da bitince zamanı gelmemiş kartlar (erken tekrar).
+    <b>Zorlandım</b> kartı kutusunda tutar, aralığı yarıya indirir. <b>Yanlışlarım</b>: bir kez bilemediğin ve henüz kutu 3'e çıkmamış kartlar.</p>
+  <table>
+    <tr><th>Tuş</th><th>İş</th></tr>
+    <tr><td><kbd>Boşluk</kbd> / <kbd>Enter</kbd></td><td>Cevabı göster</td></tr>
+    <tr><td><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd></td><td>Bilemedim · Zorlandım · Bildim</td></tr>
+    <tr><td><kbd>D</kbd></td><td>Dinle (İngilizce)</td></tr>
+    <tr><td><kbd>Esc</kbd></td><td>Oturumu bitir</td></tr>
+    <tr><td><kbd>/</kbd></td><td>Aramaya git</td></tr>
+    <tr><td><kbd>T</kbd> · <kbd>?</kbd></td><td>Tema · bu pencere</td></tr>
+  </table>
+  <p id="sesBilgi"></p>
+  <p>İlerleme kartın metnine bağlıdır: soru metni değişirse o kart yeni sayılır.</p>
+  <menu><button type="button" class="btn birincil" data-kapat>Tamam</button></menu>
+</dialog>
+
+<dialog id="sifirlaDlg" aria-labelledby="sifirlaBaslik">
+  <form method="dialog">
+    <h2 id="sifirlaBaslik">İlerlemeyi sıfırla</h2>
+    <p>Bu işlem geri alınamaz. İstersen önce <b>Yedek indir</b>.</p>
+    <label><input type="radio" name="kapsam" value="secili" checked> <span id="sifirlaSecili">Seçili desteler</span></label>
+    <label><input type="radio" name="kapsam" value="tum"> <span id="sifirlaTum">Tüm ilerleme</span></label>
+    <menu>
+      <button class="btn" value="iptal">Vazgeç</button>
+      <button class="btn tehlike" value="tamam">Sıfırla</button>
+    </menu>
+  </form>
+</dialog>
+
+<noscript><div class="hata">Prova JavaScript ister. Tarayıcıda JavaScript'i açıp sayfayı yenileyin.</div></noscript>
+<script src="veri.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

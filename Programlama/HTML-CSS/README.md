@@ -12,6 +12,7 @@ HTML anlatım: [index.html](index.html) (bölümün genel bakışı: öğrenme s
 ## İlgili
 
 - [JavaScript ve TypeScript](../JavaScript-TypeScript/) — bu bölümden sonra gelen katman.
+- [Web Temelleri (canlı örnekli)](../JavaScript-TypeScript/08-web-temelleri/) — HTML ve CSS'i de kapsayan, sayfada çalıştırılabilen örneklerle anlatım.
 - Resmi kaynak: [MDN — HTML](https://developer.mozilla.org/en-US/docs/Web/HTML) · [MDN — CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
 ---

@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Çalışma Planı: HTML → CSS → JS → TS → React → Next.js → React Native</title>
+<meta name="description" content="Web temellerinden React Native'e yoğun ve normal hızda çalışma planı, anahtar kelime → video eşlemesi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<style>
+  .content { --fg: var(--ink); --bg: var(--paper); --muted: var(--ink-soft); --acc: var(--accent); --acc2: var(--flag); --ok: var(--accent); --box: var(--paper-sink); --line: var(--rule); --code: var(--paper-sink); }
+  .content td.ornek { font-size: .93em; }
+  .content td.ornek .tr { display: inline; }
+  .content .grup-baslik { font-family: var(--f-mono); font-size: .74rem; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-faint); border-top: 1px solid var(--rule); padding-top: 1.2rem; margin: 3rem 0 -1rem; }
+  .content pre.canli { white-space: pre; }
+  .content .ozet { border-left: 3px solid var(--accent); background: var(--accent-wash); padding: .6rem .9rem; margin: 1rem 0; border-radius: var(--radius); }
+  .content .ozet::before { content: "Özet: "; font-weight: 600; color: var(--accent-ink); }
+  .content .kural { border: 1px solid var(--accent); background: var(--paper-raise); padding: .6rem .9rem; margin: 1rem 0; border-radius: var(--radius); }
+  .content .dikkat { border-left: 3px solid var(--flag); background: var(--flag-wash); padding: .6rem .9rem; margin: 1rem 0; border-radius: var(--radius); }
+  .content .dikkat::before { content: "Dikkat: "; font-weight: 600; color: var(--flag); }
+  .content .tr { color: var(--ink-soft); font-style: italic; }
+  .content .en { font-weight: 600; }
+  .content .dogru { color: var(--accent); font-weight: 600; }
+  .content .yanlis { color: var(--flag); text-decoration: line-through; }
+  .content .iki-sutun { columns: 2; column-gap: 1.4rem; }
+  .content .uc-sutun { columns: 3; column-gap: 1.1rem; }
+  .content .iki-sutun li, .content .uc-sutun li { break-inside: avoid; }
+  .content details.soru { border: 1px dashed var(--rule-strong); padding: .35rem .7rem; margin: .4rem 0; border-radius: var(--radius); }
+  .content details.soru summary { cursor: pointer; font-weight: 600; }
+  .content .cevap { color: var(--accent); }
+  .content .etiket { display: inline-block; font-family: var(--f-mono); font-size: .72rem; padding: 0 .35rem; border: 1px solid var(--rule-strong); border-radius: var(--radius); color: var(--ink-soft); }
+  .content pre { margin: 1rem 0 1.4rem; padding: .9rem 1rem; background: var(--paper-sink); border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: var(--radius); overflow-x: auto; font-size: .82rem; line-height: 1.5; }
+  .content pre code { background: none; border: 0; padding: 0; font-size: inherit; white-space: pre; }
+  .content table.data th { text-transform: none; }
+  @media (max-width: 640px) { .content .iki-sutun, .content .uc-sutun { columns: 1; } }
+  @media print { .content details.soru > * { display: block; } }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <button class="iconbtn" type="button" data-menu-toggle aria-expanded="false" aria-controls="sidebar">İÇİNDEKİLER</button>
+  <span class="topbar__title">Çalışma Planı</span>
+</div>
+
+<div class="layout">
+
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="../index.html">
+      <span class="brand__mark">Programlama · JavaScript / TypeScript</span>
+      <span class="brand__name">JavaScript ve TypeScript Anahtar Listesi</span>
+      <span class="brand__sub">JS → TS → React → Araçlar</span>
+    </a>
+
+    <nav aria-label="Bölümler">
+      <div class="nav-group">
+        <div class="nav-group__title">Başlangıç</div>
+        <ul class="nav-list">
+          <li><a class="nav-item" href="../index.html"><span class="nav-num">00</span><span>Genel Bakış</span></a></li>
+        </ul>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-group__title">Dil</div>
+        <ul class="nav-list">
+          <li><a class="nav-item" href="../01-javascript/index.html"><span class="nav-num">01</span><span>JavaScript</span></a></li>
+          <li><a class="nav-item" href="../02-typescript/index.html"><span class="nav-num">02</span><span>TypeScript</span></a></li>
+        </ul>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-group__title">Kütüphane ve araçlar</div>
+        <ul class="nav-list">
+          <li><a class="nav-item" href="../03-react/index.html"><span class="nav-num">03</span><span>React</span></a></li>
+          <li><a class="nav-item" href="../04-ekosistem-ve-araclar/index.html"><span class="nav-num">04</span><span>Ekosistem ve Araçlar</span></a></li>
+          <li><a class="nav-item" href="../05-react-next-yol-haritasi/index.html"><span class="nav-num">05</span><span>React · Next.js Yol Haritası</span></a></li>
+          <li><a class="nav-item" href="../06-turkce-egitimler/index.html"><span class="nav-num">06</span><span>Türkçe Eğitimler</span></a></li>
+          <li><a class="nav-item" href="../07-kurulum-ve-yayinlama/index.html"><span class="nav-num">07</span><span>Kurulum ve Yayınlama</span></a></li>
+          <li><a class="nav-item" href="../08-web-temelleri/index.html"><span class="nav-num">08</span><span>Web Temelleri (canlı örnekli)</span></a></li>
+          <li><a class="nav-item" href="index.html"><span class="nav-num">09</span><span>Çalışma Planı</span></a></li>
+        </ul>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-group__title">Kütüphaneler</div>
+        <ul class="nav-list">
+          <li><a class="nav-item" href="../kutuphaneler/index.html"><span class="nav-num">10</span><span>Kütüphaneler</span></a></li>
+          <li><a class="nav-item" href="../kutuphaneler/image-to-pixel/index.html"><span class="nav-num">·</span><span>Image-to-Pixel</span></a></li>
+          <li><a class="nav-item" href="../kutuphaneler/react-next-kutuphane-secimi/index.html"><span class="nav-num">·</span><span>React / Next Kütüphane Seçimi</span></a></li>
+        </ul>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-group__title">Diğer dosyalar</div>
+        <ul class="nav-list">
+          <li><a class="nav-item" href="../../index.html"><span class="nav-num">&larr;</span><span>Programlama (ana sayfa)</span></a></li>
+          <li><a class="nav-item" href="../../HTML-CSS/index.html"><span class="nav-num">&larr;</span><span>HTML ve CSS</span></a></li>
+          <li><a class="nav-item" href="../../CSharp-DotNet/index.html"><span class="nav-num">&larr;</span><span>.NET</span></a></li>
+          <li><a class="nav-item" href="../../Java/index.html"><span class="nav-num">&larr;</span><span>Java</span></a></li>
+          <li><a class="nav-item" href="../../Python/index.html"><span class="nav-num">&larr;</span><span>Python</span></a></li>
+          <li><a class="nav-item" href="../../Go/index.html"><span class="nav-num">&larr;</span><span>Go</span></a></li>
+          <li><a class="nav-item" href="../../Rust/index.html"><span class="nav-num">&larr;</span><span>Rust</span></a></li>
+          <li><a class="nav-item" href="../../Blockchain/index.html"><span class="nav-num">&larr;</span><span>Blockchain</span></a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="sidebar__foot">
+Sıralı bir yol haritası: React'a doğrudan atlamak yerine altındaki dili kurar. Anlatım yok, araştırma başlığı var. Ön koşul: HTML ve CSS bölümü.
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="wrap">
+
+      <header class="page-head">
+        <div class="eyebrow">Bölüm 09 · Plan</div>
+        <h1 class="page-title">HTML'den React Native'e <em>çalışma planı</em></h1>
+        <p class="lede">Web temellerinden React, Next.js ve React Native'e iki hızda çalışma planı: yoğun yol (günde 6–8 saat, 18 gün) ve normal yol (günde 2–3 saat, 53 gün). Üniteler, gün sonu kontrol listeleri, anahtar kelime → Türkçe video eşlemesi ve video listeleri.</p>
+        <div class="head-meta">Hazırlanma tarihi 27 Kasım 2026 &middot; Video bağlantıları ve süreleri değişebilir</div>
+      </header>
+
+      <div class="content">
+
+<p class="grup-baslik">Plan</p>
+
+<h2 id="01-genel-bakis"><span class="h-num">§ 1</span>Genel bakış: sıra, iki yol, kurallar</h2>
+<p class="ozet">Sıra <b>HTML+CSS → JavaScript → TypeScript → React → Next.js → React Native</b>, İngilizce her gün paralel. İlk dört konu bu repodaki etkileşimli <b>Web Temelleri</b> kitapçığından (41 bölüm) ve onu destekleyen Türkçe videolardan çalışılır. React, Next.js ve React Native <b>yalnız videodan ve resmî dokümandan</b> öğrenilir (27 Kas kararı); kod alıştırması, videodaki projeyi videoya bakmadan kendin yazmaktır. Ayırabildiğin zamana göre iki yol var: günde 6–8 saat ayırabiliyorsan ya da kısa sürede yetiştirmen gerekiyorsa <b>yoğun yol</b> (günde 6–8 sa, 18 gün, bölüm 2); günde 2–3 saat ayırabiliyorsan <b>normal yol</b> (günde 2–3 sa, 53 gün, bölüm 3). İki yol da aynı <b>ünitelerden</b> oluşur; üniteler, kontrol listeleri ve sınama soruları bölüm 4–7'de.</p>
+
+<h3>1.1 Üniteler</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Ünite</th><th>Konu</th><th>Ana kaynak</th><th>Çekirdek video 1x → 1.5x</th></tr></thead>
+<tbody>
+<tr><td>T1</td><td>HTML</td><td>Web Temelleri 01–07 · Koray Aslan HTML</td><td>2 sa 25 dk → 1 sa 37 dk</td></tr>
+<tr><td>T2–T3</td><td>CSS temeli, yerleşim</td><td>Web Temelleri 10–15, 20–25 · Koray Aslan CSS (seçili) · Zafer Ayan Grid + Responsive</td><td>~3 sa 30 dk + 26 dk → ~2 sa 37 dk</td></tr>
+<tr><td>T4–T5</td><td>JavaScript dili, tarayıcı</td><td>Web Temelleri 30–35, 40–46 · Mehmet Pekcan · PROTOTURK ve Arin (seçili)</td><td>Pekcan 3 sa → 2 sa; seçili günler/videolar: süre kaynakta yok</td></tr>
+<tr><td>T6–T7</td><td>TypeScript, mini proje</td><td>Web Temelleri 50–56, 60–61 · Emin Başbayan · Gökhun Yayla</td><td>70 dk + ~1 sa 18 dk → ~1 sa 39 dk</td></tr>
+<tr><td>R1–R3</td><td>React 19</td><td>Arin "React 2025" · Enes Bayram React+TS · TanStack Query ve React 19 tek videoları · tr.react.dev</td><td>5 sa 7 dk + ~2 sa 25 dk → ~5 sa 1 dk</td></tr>
+<tr><td>N1–N3</td><td>Next.js 16</td><td>Can Boz (ücretsiz YouTube serisi) · Efe Görkem Ümit · nextjs.org</td><td>~4 sa 44 dk → ~3 sa 10 dk</td></tr>
+<tr><td>M1–M4</td><td>React Native + Expo</td><td>Zafer Ayan "React Native Semester" 1–14 · docs.expo.dev</td><td>14 ders, her biri 43–106 dk (serinin tamamı ~21 sa)</td></tr>
+</tbody>
+</table></div>
+<p class="tr">Süreler Türkçe Eğitimler raporundaki ve bu kitapçığın liste bölümlerindeki (13–15) gerçek video sürelerinin toplamıdır; "~" kaynağın kendisi yaklaşık verdiyse. Okuma ve alıştırma süreleri ölçülmüş değildir, ayrılmış bloktur.</p>
+
+<h3>1.2 Bir ünite nasıl çalışılır</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Adım</th><th>Temel (T)</th><th>React, Next.js, React Native (R, N, M)</th></tr></thead>
+<tbody>
+<tr><td>1. Oku / izle</td><td>Web Temelleri bölümü ekrandan; canlı örnekleri değiştirip çalıştır</td><td>Video, en çok 20 dk'lık parçalarla</td></tr>
+<tr><td>2. Destek</td><td>Önerilen video aynı konuyu ikinci kez, başka ağızdan anlatır</td><td>tr.react.dev / nextjs.org / docs.expo.dev'in ilgili sayfası</td></tr>
+<tr><td>3. Yaz</td><td>Bölümdeki mini görev</td><td>Videodaki projeyi videoya bakmadan, <code>.tsx</code> ile kendin yaz (<code>React/</code>, <code>NextJS/</code>, <code>ReactNative/</code> altında). Takılınca 30 sn geri sar.</td></tr>
+<tr><td>4. Anlat</td><td colspan="2">Yazdığını iki cümleyle sesli anlat; ünitenin kontrol listesini işaretle; sınama sorularını çöz</td></tr>
+</tbody>
+</table></div>
+
+<h3>1.3 İzleme kuralları</h3>
+<ul class="iki-sutun">
+<li><b>Hız:</b> kavram 1.25x, kurulum ve tekrar 1.5x; anlamadığında 1x ve 10 sn geri. YouTube'da <code>Shift + &gt;</code> / <code>Shift + &lt;</code>.</li>
+<li><b>20 dk kuralı:</b> 20 dk izle, dur, aynısını kendin yaz.</li>
+<li><b>50/10:</b> 50 dk çalış, 10 dk mola. Telefon başka odada, tek sekme.</li>
+<li><b>JS → TS:</b> Arin ve Can Boz JavaScript yazar. Sen <code>.tsx</code> yaz ve props'a tip ver (C#'ta parametreye tip vermek gibi).</li>
+<li><b>AI:</b> "bu kodu satır satır açıkla, sonra bana 3 soru sor". Açıklayamadığın satırı geçme.</li>
+<li><b>Gün sonu:</b> kontrol listesini sesli yap; işaretleyemediğin madde ertesi günün ilk işi.</li>
+</ul>
+
+<h3>1.4 İngilizce</h3>
+<p>Her gün 45–60 dk, İngilizce çalışma kitabı <b>62.3</b> tablosundaki aynı numaralı gün (yoğun yolda 1–18. günler; normal yolda 28. günden sonra 62.3'ü baştan, bu kez Karışık yönde tekrar et). 62.1'deki 1–2 saatlik şablonu şöyle sıkıştır: konuşma 15 dk (<b>hiç atlanmaz</b>) · kitap 15–20 dk · kelime tekrar turu 5–10 dk · Haluk Tatar videosu 1.5x 10 dk · o günün ünitesinden 3 teknik cümle 5 dk.</p>
+
+<h3>1.5 İşaretler ve kısaltmalar</h3>
+<div class="kural"><b>İ</b> izle · <b>H</b> hızlı geç (1.5x ya da üstü) · <b>O</b> isteğe bağlı · <b>A</b> atla. <b>T1a, R2b…</b>: ünite ve parça (normal yolun bir günü = bir parça). <b>13WT 20</b> = Web Temelleri bölüm 20. <b>Video bağlantısı:</b> <code>youtu.be/</code> + tablodaki kimlik.</div>
+
+<h3>1.6 Kaynaklar ve erişim</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Kaynak</th><th>Yer · ücret</th><th>Sürüm kanıtı / not</th></tr></thead>
+<tbody>
+<tr><td>Web Temelleri (41 bölüm)</td><td>Bu repo, web temelleri kitapçığı</td><td>HTML/CSS/JS/TS'in ana anlatımı, C# köprülü, canlı örnekli. Ekrandan çalışılır.</td></tr>
+<tr><td>Koray Aslan, "2024 HTML Dersleri" (11 video, 2:25) ve "2024 CSS Dersleri" (22 video, 5:12)</td><td>YouTube · ücretsiz</td><td>Kesin güncel (ders kodu GitHub'da). CSS listesi ters sıralı, "1. Bölüm"den başla. Grid yok.</td></tr>
+<tr><td>Zafer Ayan, "Sıfırdan Web Geliştirme" 5. (Grid, 15 dk) ve 15. ders (Responsive, 11 dk)</td><td>YouTube · ücretsiz</td><td>Kesin güncel (2025)</td></tr>
+<tr><td>Mehmet Pekcan "Modern JavaScript" (24 video, 3,0 sa) · PROTOTURK "30 Günde Javascript" · Arin "JavaScript Karmaşası"</td><td>YouTube · ücretsiz</td><td>Muhtemelen güncel / eski ama konu geçerli. Modül, npm, Vite için MDN + vite.dev.</td></tr>
+<tr><td>Emin Başbayan "1 Saatte TypeScript" (70 dk) · Gökhun Yayla "A-Z'ye TypeScript" (22 video, 1,3 sa)</td><td>YouTube · ücretsiz</td><td>Emin: ekranda TS 7.0.2. Gökhun: Eki–Kas 2026, sürüm çıkarım.</td></tr>
+<tr><td>Arin Yazılım, "React 2025" (24 video, 6:37:00)</td><td>YouTube · ücretsiz</td><td>Ekranda <code>react ^19.0.0</code>, <code>vite ^6.0.1</code>. JS ile yazılıyor.</td></tr>
+<tr><td>Can Boz, "Next.js 15 Eğitim Serisi" (29 video, ~3 sa 1 dk) = Udemy "Next.js 16" kursunun 1–3. bölümleri</td><td>YouTube · ücretsiz (Udemy kursu ücretli, 86 ders, 9:52:03)</td><td>Udemy kurulum dersinde Next.js 16.1.6; JavaScript. "Middleware", NextAuth v4 ve eski önbellek modeli anlatılıyor.</td></tr>
+<tr><td>Efe Görkem Ümit, "Next.js 16 Tüm Yenilikler" (50 dk) ve "Next.JS 15" serisi (43 video, 13:17:02)</td><td>YouTube · ücretsiz</td><td>Next 16 videosu: repoda <code>next 16.0.1</code>, TypeScript. Seri: <code>next 15.1.6</code>.</td></tr>
+<tr><td>Zafer Ayan, "React Native Semester" (15 canlı ders, ~21 sa)</td><td>YouTube · ücretsiz</td><td>Kurs deposunda Expo SDK 54, Expo Router 6, TanStack Query 5, SecureStore, RHF + Zod. Güncel sürüm SDK 58.</td></tr>
+<tr><td>Görkemli Yazılım "2026 React Native Dersleri" · Efe RN serisi · BTK React JS / İleri Seviye</td><td>YouTube / BTK (e-Devlet) · ücretsiz</td><td>İsteğe bağlı yedek. BTK ders süreleri girişsiz görünmüyor.</td></tr>
+<tr><td>tr.react.dev · nextjs.org/docs · docs.expo.dev · reactnative.dev · MDN · web.dev</td><td>Resmî</td><td>React 19.3, Next.js 16.4, RN 0.88, Expo SDK 58. tr.react.dev "Öğren" Türkçe; diğerleri İngilizce (web.dev'in makine çevirisi var).</td></tr>
+</tbody>
+</table></div>
+
+<h2 id="02-yogun-yol"><span class="h-num">§ 2</span>Yoğun yol: günde 6–8 saat, 18 gün</h2>
+<p class="ozet">Her gün bir ünite: sabah a parçası, öğleden sonra b, akşam c, sonra İngilizce. 1–7. günler Temel (Web Temelleri + video), 8–10 React, 11–13 Next.js, 14–17 React Native, 18 tekrar ve prova. Günün kontrol listesi, ünitenin bölüm 4–7'deki tablosunun son sütunudur (a, b, c satırlarının hepsi). Araya kısa sürede teslim etmen gereken bir proje girerse bölüm 8'e geç.</p>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Blok</th><th>Saat (öneri)</th><th>İçerik</th></tr></thead>
+<tbody>
+<tr><td>Sabah</td><td>09:00–12:00</td><td>Parça a: oku/izle → kendin yaz → anlat</td></tr>
+<tr><td>Öğle</td><td>13:00–16:00</td><td>Parça b</td></tr>
+<tr><td>Akşam</td><td>17:00–19:00</td><td>Parça c + gün sonu kontrol listesi + sınama soruları</td></tr>
+<tr><td>Gece</td><td>20:00–21:00</td><td>İngilizce 45–60 dk (İngilizce çalışma kitabı 62.3'ün aynı numaralı günü, 1.4'teki sıkıştırılmış şablonla)</td></tr>
+</tbody>
+</table></div>
+
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Gün</th><th>Ünite · içerik</th><th>Çekirdek video 1x → 1.5x</th><th>Gün sonu kontrol</th><th>İngilizce (62.3 günü · teknik cümle)</th></tr></thead>
+<tbody>
+<tr><td>1</td><td><b>T1 HTML</b> · 13WT 01–07 · Koray HTML 1–11</td><td>2:25 → 1:37</td><td>4.1 T1a–c</td><td>1 · <span class="en">A form sends data to the server.</span></td></tr>
+<tr><td>2</td><td><b>T2 CSS temeli</b> · 13WT 10–15 · Koray CSS 1–3, 7–9, 13–17 (H: 4–6, 10–12)</td><td>Koray "mutlaka" setinin 11 dersi (setin tamamı ~3 sa 30 dk)</td><td>4.2 T2a–c</td><td>2 · <span class="en">The most specific rule wins.</span></td></tr>
+<tr><td>3</td><td><b>T3 CSS yerleşim</b> · 13WT 20–25 · Koray CSS 20–22 · Zafer Ayan 5, 15</td><td>Koray 3 ders + 26 dk → + 17 dk</td><td>4.2 T3a–c</td><td>3 · <span class="en">On a phone the page has one column.</span></td></tr>
+<tr><td>4</td><td><b>T4 JS dili</b> · 13WT 30–35 · Pekcan 1–24 · O: Arin JS Karmaşası 01, 03–04, 08</td><td>3:00 → 2:00</td><td>4.3 T4a–c</td><td>4 · <span class="en">map and filter are like LINQ in C#.</span></td></tr>
+<tr><td>5</td><td><b>T5 JS tarayıcı</b> · 13WT 40–46 · PROTOTURK 18, 21–23. günler · Arin JS Karmaşası 10–11</td><td>Süre kaynakta yok (PROTOTURK günü 9–95 dk)</td><td>4.3 T5a–c</td><td>5 · <span class="en">fetch does not fail on a 404 response.</span></td></tr>
+<tr><td>6</td><td><b>T6 TypeScript</b> · 13WT 50–56 · Emin Başbayan · Gökhun Yayla 1–22</td><td>~2:28 → ~1:39</td><td>4.4 T6a–c</td><td>6 · <span class="en">Types are removed when the code runs.</span></td></tr>
+<tr><td>7</td><td><b>T7 mini proje</b> · 13WT 60–61 · Temel hızlı tekrarlarında yanlışlar</td><td>—</td><td>4.4 T7a–b</td><td>7 · <span class="en">I built the form first in HTML, then in React.</span></td></tr>
+<tr><td>8</td><td><b>R1 React temeli</b> · Arin 02, 03, 05–13 → <code>.tsx</code> ile yeniden yaz</td><td>2:49:58 → 1:53</td><td>5.1 R1a–c</td><td>8 · <span class="en">Props are like method parameters.</span></td></tr>
+<tr><td>9</td><td><b>R2 form, effect, CRUD</b> · Arin 14–19, 22</td><td>2:16:43 → 1:31</td><td>5.1 R2a–c</td><td>9 · <span class="en">The effect needs a cleanup function.</span></td></tr>
+<tr><td>10</td><td><b>R3 TS, TanStack Query, React 19</b> · Enes Bayram 41–44 · Your Casual Developer · Yılmaz Kadan · tr.react.dev</td><td>~2:25 → ~1:37</td><td>5.1 R3a–c</td><td>10 · <span class="en">The query key identifies the cached data.</span></td></tr>
+<tr><td>11</td><td><b>N1 yönlendirme</b> · Can Boz 3–14, 16 · Efe #4 · nextjs.org Getting Started</td><td>1:12:13 → 48</td><td>6.1 N1a–c</td><td>11 · <span class="en">The folder name becomes the URL.</span></td></tr>
+<tr><td>12</td><td><b>N2 veri ve Server Action</b> · Can Boz 17–29, 31, 32 · Furkan Özay</td><td>2:05:26 → 1:24</td><td>6.1 N2a–c</td><td>12 · <span class="en">A Server Action runs on the server.</span></td></tr>
+<tr><td>13</td><td><b>N3 Next 16, API, yayın</b> · Efe "Next.js 16 Tüm Yenilikler" · Efe #21–23, #14</td><td>1:26:43 → 58</td><td>6.1 N3a–c</td><td>13 · <span class="en">The mobile app calls the API route.</span></td></tr>
+<tr><td>14</td><td><b>M1</b> · Zafer Ayan RN Semester 1–3</td><td>3 ders × 43–106 dk</td><td>7.1 M1</td><td>14 · <span class="en">Every text must be inside a Text component.</span></td></tr>
+<tr><td>15</td><td><b>M2</b> · Zafer Ayan 4–7 (NativeWind, Expo Router)</td><td>4 ders × 43–106 dk</td><td>7.1 M2</td><td>15 · <span class="en">Each file in the app folder is a screen.</span></td></tr>
+<tr><td>16</td><td><b>M3</b> · Zafer Ayan 8–11 (TanStack Query, SecureStore)</td><td>4 ders × 43–106 dk</td><td>7.1 M3</td><td>16 · <span class="en">I store the token in secure storage.</span></td></tr>
+<tr><td>17</td><td><b>M4</b> · Zafer Ayan 12–14 (giriş, RHF + Zod) · EAS, bildirim dokümanı</td><td>3 ders × 43–106 dk</td><td>7.1 M4</td><td>17 · <span class="en">EAS builds the APK in the cloud.</span></td></tr>
+<tr><td>18</td><td><b>Tekrar ve prova</b> · işaretlenmemiş kontrol maddeleri · bölüm 4–7 sınama soruları · 3 dk Türkçe anlatım</td><td>—</td><td>Hepsi</td><td>18 · 61'i kâğıtsız anlat, 3 cümle: ne öğrendin, ne yaptın, yeni bir projeye nasıl başlarsın</td></tr>
+</tbody>
+</table></div>
+<div class="dikkat">M günlerinde dersler uzun (canlı kayıt). 1.5x izle, açıklamadaki listede işine yarayan kısma odaklan; yetişmeyen ders ertesi güne kayar, 18. gün tampondur. Teslim edeceğin proje yalnız web ise M günleri teslim sonrasına kalabilir.</div>
+
+<h2 id="03-normal-yol"><span class="h-num">§ 3</span>Normal yol: günde 2–3 saat, 53 gün</h2>
+<p class="ozet">Her gün bir parça (yaklaşık 1,5–2 sa konu) + 45–60 dk İngilizce. Parçanın içeriği ve <b>gün sonu kontrol listesi</b>, bölüm 4–7'deki aynı adlı satırdadır (ör. 12. gün → bölüm 4.3, T4c satırı). Temel 1–20. günler, React 21–29, Next.js 30–38, React Native 39–52, 53. gün tekrar. Araya kısa sürede teslim etmen gereken bir proje girerse bölüm 8'e geç; o güne kadar biten ünite kazançtır.</p>
+<div class="kural">Günlük akış (~2,5–3 sa): 13WT bölümünü ya da videoyu 20 dk'lık parçalarla çalış (60–80 dk) → kendin yaz (30–40 dk) → kontrol listesi ve o ünitenin sınama soruları (10 dk) → İngilizce 45–60 dk. İngilizce sütunu İngilizce çalışma kitabı 62.3'ün gün numarasıdır; 28. günden sonra 62.3 baştan, kelime yönü "Karışık" ile ikinci tur.</div>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Gün</th><th>Parça</th><th>İçerik</th><th>Video 1x → 1.5x</th><th>İng. (62.3)</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>T1a</td><td>13WT 01–03 · Koray HTML 1–8</td><td>liste içinde (HTML toplam 2:25)</td><td>1</td></tr>
+<tr><td>2</td><td>T1b</td><td>13WT 04–05 · Koray HTML 9, 10</td><td>9: 35 dk</td><td>2</td></tr>
+<tr><td>3</td><td>T1c</td><td>13WT 06–07 · Koray HTML 11 · web.dev Formlar, Odak</td><td>11 dk → 7 dk</td><td>3</td></tr>
+<tr><td>4</td><td>T2a</td><td>13WT 10–11 · Koray CSS 1–3</td><td>liste içinde</td><td>4</td></tr>
+<tr><td>5</td><td>T2b</td><td>13WT 12–13 · Koray CSS 7–9 (H: 4–6)</td><td>liste içinde</td><td>5</td></tr>
+<tr><td>6</td><td>T2c</td><td>13WT 14–15 · Koray CSS 13–17 (H: 10–12)</td><td>liste içinde</td><td>6</td></tr>
+<tr><td>7</td><td>T3a</td><td>13WT 20–21 · Zafer Ayan 5 Grid</td><td>15 dk → 10 dk</td><td>7</td></tr>
+<tr><td>8</td><td>T3b</td><td>13WT 22–23 · Koray CSS 20–22 · Zafer Ayan 15 Responsive</td><td>Koray 3 ders + 11 dk</td><td>8</td></tr>
+<tr><td>9</td><td>T3c</td><td>13WT 24–25 · web.dev kapsayıcı sorguları, <code>:has()</code></td><td>—</td><td>9</td></tr>
+<tr><td>10</td><td>T4a</td><td>13WT 30–31 · Pekcan 1–8</td><td>Pekcan toplam 3:00</td><td>10</td></tr>
+<tr><td>11</td><td>T4b</td><td>13WT 32–33 · Pekcan 9–16 · MDN modules</td><td>liste içinde</td><td>11</td></tr>
+<tr><td>12</td><td>T4c</td><td>13WT 34–35 · Pekcan 17–24</td><td>liste içinde</td><td>12</td></tr>
+<tr><td>13</td><td>T5a</td><td>13WT 40–41 · PROTOTURK 21–23</td><td>kaynakta yok</td><td>13</td></tr>
+<tr><td>14</td><td>T5b</td><td>13WT 42–43 · PROTOTURK 18 · Arin JS Karmaşası 10–11</td><td>kaynakta yok</td><td>14</td></tr>
+<tr><td>15</td><td>T5c</td><td>13WT 44–46 · vite.dev Getting Started</td><td>—</td><td>15</td></tr>
+<tr><td>16</td><td>T6a</td><td>13WT 50–51 · Emin Başbayan TS</td><td>70 dk → 47 dk</td><td>16</td></tr>
+<tr><td>17</td><td>T6b</td><td>13WT 52–53 · Gökhun Yayla 1–12</td><td>Gökhun toplam ~1:18</td><td>17</td></tr>
+<tr><td>18</td><td>T6c</td><td>13WT 54–56 · Gökhun Yayla 13–22</td><td>liste içinde</td><td>18</td></tr>
+<tr><td>19</td><td>T7a</td><td>13WT 60 (HTML → CSS → JS)</td><td>—</td><td>19</td></tr>
+<tr><td>20</td><td>T7b</td><td>13WT 60 (TS → React) · 61 · Temel yanlışları</td><td>—</td><td>20</td></tr>
+<tr><td>21</td><td>R1a</td><td>Arin 02, 03, 05, 06, 07</td><td>1:08:14 → 45 dk</td><td>21</td></tr>
+<tr><td>22</td><td>R1b</td><td>Arin 08, 09, 10, 11</td><td>1:08:03 → 45 dk</td><td>22</td></tr>
+<tr><td>23</td><td>R1c</td><td>Arin 12, 13 · R1 kodunu <code>.tsx</code> ile baştan yaz</td><td>33:41 → 22 dk</td><td>23</td></tr>
+<tr><td>24</td><td>R2a</td><td>Arin 14, 15</td><td>43:19 → 29 dk</td><td>24</td></tr>
+<tr><td>25</td><td>R2b</td><td>Arin 16, 17, 18 · tr.react.dev Efektler</td><td>49:46 → 33 dk</td><td>25</td></tr>
+<tr><td>26</td><td>R2c</td><td>Arin 19, 22 · uygulamayı hasta verisiyle yaz</td><td>43:38 → 29 dk</td><td>26</td></tr>
+<tr><td>27</td><td>R3a</td><td>Enes Bayram 41–44 · tr.react.dev/learn/typescript</td><td>~1:30 → ~1:00</td><td>27</td></tr>
+<tr><td>28</td><td>R3b</td><td>Your Casual Developer TanStack Query</td><td>39 dk → 26 dk</td><td>28</td></tr>
+<tr><td>29</td><td>R3c</td><td>Yılmaz Kadan React 19 · tr.react.dev Ref, Context, Reducer, Özel Hook</td><td>16 dk → 11 dk</td><td>1 (2. tur)</td></tr>
+<tr><td>30</td><td>N1a</td><td>Can Boz 3–10</td><td>30:01 → 20 dk</td><td>2 (2. tur)</td></tr>
+<tr><td>31</td><td>N1b</td><td>Can Boz 11–14, 16</td><td>23:32 → 16 dk</td><td>3 (2. tur)</td></tr>
+<tr><td>32</td><td>N1c</td><td>Efe Next 15 #4 · nextjs.org server-and-client-components</td><td>18:40 → 12 dk</td><td>4 (2. tur)</td></tr>
+<tr><td>33</td><td>N2a</td><td>Can Boz 17–21</td><td>35:19 → 24 dk</td><td>5 (2. tur)</td></tr>
+<tr><td>34</td><td>N2b</td><td>Can Boz 22–25</td><td>31:59 → 21 dk</td><td>6 (2. tur)</td></tr>
+<tr><td>35</td><td>N2c</td><td>Can Boz 26–29, 31, 32 · Furkan Özay Zod</td><td>58:08 → 39 dk</td><td>7 (2. tur)</td></tr>
+<tr><td>36</td><td>N3a</td><td>Efe Next.js 16 Tüm Yenilikler · nextjs.org caching, proxy</td><td>50 dk → 33 dk</td><td>8 (2. tur)</td></tr>
+<tr><td>37</td><td>N3b</td><td>Efe #21–23 · nextjs.org route-handlers, env</td><td>25:37 → 17 dk</td><td>9 (2. tur)</td></tr>
+<tr><td>38</td><td>N3c</td><td>Efe #14 VDS deploy · nextjs.org self-hosting, authentication</td><td>11:06 → 7 dk</td><td>10 (2. tur)</td></tr>
+<tr><td>39</td><td>M1a</td><td>Zafer Ayan RN Semester ders 1</td><td>43–106 dk</td><td>11 (2. tur)</td></tr>
+<tr><td>40</td><td>M1b</td><td>Zafer Ayan RN Semester ders 2</td><td>43–106 dk</td><td>12 (2. tur)</td></tr>
+<tr><td>41</td><td>M1c</td><td>Zafer Ayan RN Semester ders 3</td><td>43–106 dk</td><td>13 (2. tur)</td></tr>
+<tr><td>42</td><td>M2a</td><td>Zafer Ayan RN Semester ders 4</td><td>43–106 dk</td><td>14 (2. tur)</td></tr>
+<tr><td>43</td><td>M2b</td><td>Zafer Ayan RN Semester ders 5</td><td>43–106 dk</td><td>15 (2. tur)</td></tr>
+<tr><td>44</td><td>M2c</td><td>Zafer Ayan RN Semester ders 6</td><td>43–106 dk</td><td>16 (2. tur)</td></tr>
+<tr><td>45</td><td>M2d</td><td>Zafer Ayan RN Semester ders 7</td><td>43–106 dk</td><td>17 (2. tur)</td></tr>
+<tr><td>46</td><td>M3a</td><td>Zafer Ayan RN Semester ders 8</td><td>43–106 dk</td><td>18 (2. tur)</td></tr>
+<tr><td>47</td><td>M3b</td><td>Zafer Ayan RN Semester ders 9</td><td>43–106 dk</td><td>19 (2. tur)</td></tr>
+<tr><td>48</td><td>M3c</td><td>Zafer Ayan RN Semester ders 10</td><td>43–106 dk</td><td>20 (2. tur)</td></tr>
+<tr><td>49</td><td>M3d</td><td>Zafer Ayan RN Semester ders 11</td><td>43–106 dk</td><td>21 (2. tur)</td></tr>
+<tr><td>50</td><td>M4a</td><td>Zafer Ayan RN Semester ders 12</td><td>43–106 dk</td><td>22 (2. tur)</td></tr>
+<tr><td>51</td><td>M4b</td><td>Zafer Ayan RN Semester ders 13</td><td>43–106 dk</td><td>23 (2. tur)</td></tr>
+<tr><td>52</td><td>M4c</td><td>Zafer Ayan RN Semester ders 14</td><td>43–106 dk</td><td>24 (2. tur)</td></tr>
+<tr><td>53</td><td>—</td><td>Genel tekrar: işaretsiz maddeler, bölüm 4–7 soruları, 3 dk anlatım</td><td>—</td><td>25 (2. tur)</td></tr>
+</tbody>
+</table></div>
+<p class="tr">"liste içinde": o parçanın dersleri ayrı ayrı süreli değil, yalnız listenin toplamı biliniyor (Koray HTML 2:25, Koray CSS "mutlaka" seti ~3 sa 30 dk, Pekcan 3:00, Gökhun ~1 sa 18 dk). React Native günlerinde ders 43–106 dk: uzun dersi iki güne bölmek serbest; plan bir gün kayar.</p>
+
+<p class="grup-baslik">Üniteler</p>
+
+<h2 id="04-temel-uniteler"><span class="h-num">§ 4</span>Temel üniteler (T1–T7): HTML, CSS, JavaScript, TypeScript</h2>
+<p class="ozet">Ana anlatım Web Temelleri'dir (ekrandan, canlı örneklerle); videolar aynı konuyu ikinci kez dinlemek içindir. Her satır bir <b>parça</b>: normal yolda bir gün, yoğun yolda günün üçte biri. Son sütun o parçanın gün sonu kontrol listesidir: işaretleyemediğin madde ertesi günün ilk işi. Koray Aslan CSS, PROTOTURK ve Arin JS'in ders başına süreleri kaynakta yok; yalnız liste toplamı var, o yüzden bu parçalarda süre yerine ders numarası yazıldı.</p>
+<div class="kural">.NET köprüsü, dört cümle: HTML ≈ Razor'daki işaretleme (yalnız yapı) · CSS ≈ görünüm katmanı, kurallar "en özgül kazanır" ile çözülür · JavaScript ≈ tipsiz C#: <code>Promise</code> ≈ <code>Task</code>, <code>map/filter</code> ≈ LINQ <code>Select/Where</code> · TypeScript ≈ JS'in üstüne derleme zamanı tipleri; tipler çalışma zamanında <b>silinir</b> (C#'ta yaşar).</div>
+
+<h3>4.1 T1 HTML (video: Koray Aslan HTML, 11 video, 2:25 → 1.5x 1:37)</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Parça</th><th>13WT</th><th>Video</th><th>Gün sonu: şunu yapabiliyor / anlatabiliyor olmalısın</th></tr></thead>
+<tbody>
+<tr><td>T1a</td><td>01–03</td><td>Koray HTML 1–8 (1'deki editör kısmı H)</td><td>☐ İstek → yanıt → durum kodu akışını anlatırım; DevTools Network'te bir isteği gösteririm. ☐ Etiket, öğe, özellik farkı. ☐ <code>div</code> yerine <code>header/nav/main/article/footer</code> seçerim.</td></tr>
+<tr><td>T1b</td><td>04–05</td><td>Koray HTML 9 (form, 35 dk), 10</td><td>☐ Randevu tablosunu <code>thead/tbody</code>, <code>th scope</code> ile yazarım. ☐ <code>label for</code>, <code>name</code>, <code>required</code>, <code>type="date"</code> ile form yazarım; GET ile POST farkını söylerim.</td></tr>
+<tr><td>T1c</td><td>06–07</td><td>Koray HTML 11 (semantik, 11 dk) · web.dev Learn HTML "Formlar", "Odak" (okuma)</td><td>☐ <code>alt</code>, <code>aria-label</code>'ın ne zaman gerektiğini, sayfanın klavyeyle gezilebildiğini gösteririm. ☐ <code>charset</code>, <code>viewport</code>, <code>title</code> ne işe yarar. ☐ 07'deki 15 sorudan en az 12'si.</td></tr>
+</tbody>
+</table></div>
+
+<h3>4.2 T2 CSS temeli ve T3 yerleşim (video: Koray Aslan CSS "mutlaka" seti 1–3, 7–9, 13–17, 20–22 toplam ~3 sa 30 dk + Zafer Ayan 26 dk)</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Parça</th><th>13WT</th><th>Video</th><th>Gün sonu</th></tr></thead>
+<tbody>
+<tr><td>T2a</td><td>10–11</td><td>Koray CSS 1–3 (liste ters sıralı: en alttan başla)</td><td>☐ CSS'i bağlamanın üç yolu. ☐ Hangi kuralın kazandığını özgüllükle (id &gt; class &gt; etiket) ve sırayla açıklarım; kalıtımı gösteririm.</td></tr>
+<tr><td>T2b</td><td>12–13</td><td>Koray CSS 7–9 · H: 4–6</td><td>☐ <code>rem</code>, <code>em</code>, <code>%</code>, <code>px</code> farkı. ☐ Kutu modelini çizerim; <code>box-sizing: border-box</code>'ı neden her projede açtığımızı söylerim.</td></tr>
+<tr><td>T2c</td><td>14–15</td><td>Koray CSS 13–17 · H: 10–12</td><td>☐ <code>display</code> block/inline/none. ☐ <code>position</code> relative/absolute/fixed/sticky ve <code>z-index</code>. ☐ 15'teki 12 sorudan en az 9'u.</td></tr>
+<tr><td>T3a</td><td>20–21</td><td>Zafer Ayan 5 "CSS Grid" (15 dk) <a href="https://youtu.be/T01NU_rxjgY">T01NU_rxjgY</a> · O: Emin Başbayan Css Ders 7 (24 dk) <a href="https://youtu.be/mCIOcFGJh-Y">mCIOcFGJh-Y</a></td><td>☐ Flexbox ile satır (<code>justify-content</code>, <code>align-items</code>, <code>gap</code>). ☐ Grid ile <code>grid-template-columns: repeat(3, 1fr)</code>. ☐ Hangisini ne zaman seçtiğimi söylerim.</td></tr>
+<tr><td>T3b</td><td>22–23</td><td>Koray CSS 20–22 (nesting, değişken, media query) · H: 18–19 · Zafer Ayan 15 "Responsive" (11 dk) <a href="https://youtu.be/1xExPQU3HKY">1xExPQU3HKY</a></td><td>☐ Mobil önce yazıp <code>@media (min-width: …)</code> ile üç sütuna çıkarım. ☐ CSS değişkeniyle koyu tema yaparım.</td></tr>
+<tr><td>T3c</td><td>24–25</td><td>web.dev (Türkçe çeviri) "Kapsayıcı sorguları", "Sözde sınıflar" (<code>:has()</code>) · okuma</td><td>☐ <code>flex p-4 md:grid-cols-3</code> gibi Tailwind sınıflarını okur ve CSS karşılığını söylerim. ☐ 25'teki 12 sorudan en az 9'u.</td></tr>
+</tbody>
+</table></div>
+
+<h3>4.3 T4 JavaScript dili ve T5 tarayıcıda JavaScript</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Parça</th><th>13WT</th><th>Video</th><th>Gün sonu</th></tr></thead>
+<tbody>
+<tr><td>T4a</td><td>30–31</td><td>Pekcan 1–8 (değişken, tip, dizi, nesne, fonksiyon)</td><td>☐ <code>let/const</code>, <code>===</code>, truthy/falsy. ☐ Arrow fonksiyon ve closure'ı C# lambda'sıyla karşılaştırırım.</td></tr>
+<tr><td>T4b</td><td>32–33</td><td>Pekcan 9–16 (dizi metotları, destructuring, spread) · MDN "JavaScript modules" (okuma)</td><td>☐ <code>map/filter/find/some/reduce</code>'u LINQ karşılığıyla yazarım. ☐ Spread ile kopya, destructuring. ☐ <code>import/export</code>, sınıf.</td></tr>
+<tr><td>T4c</td><td>34–35</td><td>Pekcan 17–24 (DOM projeleri, Promise, async/await, yeni operatörler) · O: Arin "JS Karmaşası" 01, 03–04, 08 (hoisting, <code>this</code>, prototype)</td><td>☐ <code>try/catch</code>, <code>?.</code>, <code>??</code>, şablon metin. ☐ <code>this</code>'in neden C#'taki gibi sabit olmadığını bir örnekle söylerim. ☐ 35'teki 15 sorudan 11'i.</td></tr>
+<tr><td>T5a</td><td>40–41</td><td>PROTOTURK 21–23. günler (DOM, olaylar)</td><td>☐ <code>querySelector</code>, <code>addEventListener</code>, form <code>submit</code> + <code>preventDefault</code>. ☐ Tek dinleyiciyle (event delegation) liste tıklaması.</td></tr>
+<tr><td>T5b</td><td>42–43</td><td>PROTOTURK 18. gün (Promise, fetch, async) · Arin "JS Karmaşası" 10–11 (call stack, Promise)</td><td>☐ Olay döngüsünü anlatırım; <code>Promise</code> ≈ <code>Task</code>, <code>Promise.all</code> ≈ <code>Task.WhenAll</code>. ☐ <code>fetch</code> + <code>res.ok</code> + JSON; CORS'un neden tarayıcıda çıktığını söylerim.</td></tr>
+<tr><td>T5c</td><td>44–46</td><td>vite.dev "Getting Started" (okuma) · O: PROTOTURK 9–11, 14–17, 19. günler</td><td>☐ Hasta arama mini uygulamasını (44) baştan yazıp anlatırım. ☐ <code>localStorage</code>, <code>setTimeout</code>, <code>Intl.DateTimeFormat</code>. ☐ 46'daki 15 sorudan 11'i.</td></tr>
+</tbody>
+</table></div>
+<p class="tr">Pekcan'ın 24 videosu sırayla üçe bölündü; parça sınırları konu sırasına göre yaklaşıktır. PROTOTURK'te her gün 9–95 dk, listenin tamamı 18,1 sa; Arin "JS Karmaşası" 12 video, 8,7 sa.</p>
+
+<h3>4.4 T6 TypeScript ve T7 mini proje (video: Emin Başbayan 70 dk <a href="https://youtu.be/Iutd8W1Ol0E">Iutd8W1Ol0E</a> + Gökhun Yayla 22 video ~1 sa 18 dk)</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Parça</th><th>13WT</th><th>Video</th><th>Gün sonu</th></tr></thead>
+<tbody>
+<tr><td>T6a</td><td>50–51</td><td>Emin Başbayan "1 Saatte TypeScript" (70 dk → 47 dk)</td><td>☐ <code>tsc</code>'nin ne yaptığını, tiplerin çalışma zamanında silindiğini söylerim. ☐ Tip çıkarımı, <code>string | null</code> ≈ <code>string?</code>.</td></tr>
+<tr><td>T6b</td><td>52–53</td><td>Gökhun Yayla 1–12 (temel tipler → tip daraltma, sınıf)</td><td>☐ <code>type</code> ile <code>interface</code> farkı; generic fonksiyon. ☐ Birleşim tipi + daraltma; <code>unknown</code> ile <code>any</code> farkı. ☐ enum yerine birleşim.</td></tr>
+<tr><td>T6c</td><td>54–56</td><td>Gökhun Yayla 13–22 (generics, utility types, tip güvenli fetch, discriminated union) · O: Vierone 14–18, 21, 27</td><td>☐ <code>Partial/Pick/Omit</code>. ☐ Tipli <code>fetch</code> yazarım ve API verisine neden yine de güvenilmediğini (Zod) söylerim. ☐ 55'teki TSX ön izlemesini okurum. ☐ 56'daki 15 sorudan 11'i.</td></tr>
+<tr><td>T7a</td><td>60 (HTML → CSS → JS adımları)</td><td>—</td><td>☐ Randevu formunu HTML, CSS ve JS ile kendim kurarım; her dosyayı anlatırım.</td></tr>
+<tr><td>T7b</td><td>60 (localStorage → TS → React) · 61</td><td>—</td><td>☐ Aynı formun TS ve React sürümünde neyin değiştiğini söylerim. ☐ 07, 15, 25, 35, 46, 56'da yanlış yaptığım soruları yeniden çözerim. ☐ 61'deki 12 mülakat sorusunu sesli cevaplarım.</td></tr>
+</tbody>
+</table></div>
+
+<h3>4.5 Sınama soruları</h3>
+<details class="soru"><summary>Buton neden mavi görünüyor?</summary><pre class="ek"><code>&lt;button id="kaydet" class="btn"&gt;Kaydet&lt;/button&gt;
+
+.btn { color: red; }
+#kaydet { color: blue; }
+button.btn { color: green; }</code></pre><div class="cevap">Özgüllük sırayla değil "en özgül" kuralla çözülür: id (1,0,0) &gt; <code>button.btn</code> (0,1,1) &gt; <code>.btn</code> (0,1,0). Sıra yalnız özgüllük eşitken belirleyicidir.</div></details>
+<details class="soru"><summary>Bu kod neden ekrana <code>[object Promise]</code> basıyor?</summary><pre class="ek"><code>const yanit = await fetch('/api/hastalar');
+const veri = yanit.json();
+liste.textContent = veri;</code></pre><div class="cevap"><code>json()</code> da bir Promise döndürür; <code>await</code> unutulmuş. Doğrusu <code>const veri = await yanit.json();</code>. Ayrıca önce <code>if (!yanit.ok) throw new Error(...)</code> yazılmalı. C#'ta <code>ReadFromJsonAsync</code>'i await etmemek gibi.</div></details>
+<details class="soru"><summary>LINQ'daki <code>hastalar.Where(h =&gt; h.Yas &gt; 65).Select(h =&gt; h.Ad)</code> JavaScript'te nasıl yazılır?</summary><div class="cevap"><code>hastalar.filter((h) =&gt; h.yas &gt; 65).map((h) =&gt; h.ad)</code>. Fark: LINQ tembeldir (ertelenmiş), JS dizi metotları her adımda hemen yeni dizi üretir.</div></details>
+<details class="soru"><summary>API'den gelen veriyi <code>as Hasta[]</code> ile tiplemek neden güvenlik sağlamaz?</summary><div class="cevap">TS tipleri derlemede silinir; <code>as</code> yalnız derleyiciye "bana güven" der, çalışma zamanında hiçbir şey denetlenmez. Dış veri Zod gibi bir şemayla çalışma zamanında doğrulanır.</div></details>
+<details class="soru"><summary>Formda <code>&lt;label&gt;</code>'ı input'a bağlamak neden önemli?</summary><div class="cevap">Ekran okuyucu alanın adını okur, etikete tıklayınca alan odaklanır (dokunmatikte büyük hedef). Bağlama: <code>&lt;label for="tc"&gt;</code> + <code>&lt;input id="tc"&gt;</code> ya da input'u label'ın içine koymak.</div></details>
+
+<h2 id="05-react-uniteleri"><span class="h-num">§ 5</span>React üniteleri (R1–R3): yalnız video ve resmî doküman</h2>
+<p class="ozet">Ana kaynak Arin Yazılım "React 2025": çekirdek 18 video, <b>5 sa 7 dk</b> (1.5x <b>3 sa 24 dk</b>). Arin JS yazar; sen her videodaki kodu videoya bakmadan <code>.tsx</code> ile <code>React/ilk-proje</code> içinde yeniden yaz (Vite + React 19.3 + TS). Arin'de olmayanlar (TypeScript ile React, TanStack Query, React 19 API'leri, Context, useReducer, custom hook) R3'te tek videolar ve tr.react.dev'in Türkçe sayfalarıyla kapanır. Video listesi ve kimlikler bölüm 13'te.</p>
+
+<h3>5.1 Parçalar</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Parça</th><th>Video (1x → 1.5x)</th><th>Resmî doküman</th><th>Gün sonu: şunu yapabiliyor / anlatabiliyor olmalısın</th></tr></thead>
+<tbody>
+<tr><td>R1a</td><td>Arin 02, 03, 05, 06, 07 (1:08:14 → 45 dk) · 02 ve 05 H</td><td>tr.react.dev/learn/your-first-component, …/writing-markup-with-jsx</td><td>☐ Bileşen ≈ Razor bileşeni, JSX kuralları (tek kök, <code>className</code>, <code>{}</code>). ☐ Vite projesini çalıştırır, dosyaları tanırım.</td></tr>
+<tr><td>R1b</td><td>Arin 08, 09, 10, 11 (1:08:03 → 45 dk) · 11 günün en önemlisi</td><td>…/passing-props-to-a-component, …/rendering-lists, …/state-a-components-memory</td><td>☐ Props'a tip veririm (≈ parametre). ☐ <code>map</code> + <code>key</code>; key'in neden index olmadığını söylerim. ☐ <code>useState</code> ve set'in yeniden render ettirmesi.</td></tr>
+<tr><td>R1c</td><td>Arin 12, 13 (33:41 → 22 dk)</td><td>…/sharing-state-between-components</td><td>☐ State'i ortak ebeveyne taşırım (lifting state up). ☐ R1 kodunu <code>.tsx</code> ile baştan yazmış olurum.</td></tr>
+<tr><td>R2a</td><td>Arin 14, 15 (43:19 → 29 dk) · 15 H</td><td>…/responding-to-events, …/reacting-to-input-with-state</td><td>☐ Controlled input, <code>onSubmit</code> + <code>preventDefault</code>. ☐ <code>onClick={fn}</code> ile <code>onClick={fn()}</code> farkı.</td></tr>
+<tr><td>R2b</td><td>Arin 16, 17, 18 (49:46 → 33 dk)</td><td>…/synchronizing-with-effects, …/you-might-not-need-an-effect</td><td>☐ Prop drilling'i tanırım. ☐ <code>useEffect</code>'i bağımlılık dizisi ve <b>temizlik</b> fonksiyonuyla yazarım; Strict Mode'da neden iki kez çalıştığını bilirim.</td></tr>
+<tr><td>R2c</td><td>Arin 19, 22 (43:38 → 29 dk) · 19 H</td><td>…/updating-arrays-in-state, …/choosing-the-state-structure</td><td>☐ Ekleme/silme/güncellemeyi değişmez yaparım (spread, <code>filter</code>, <code>map</code>). ☐ Türetilmiş değeri state'e koymam. ☐ Arin'in uygulamasını (form, düzenleme, silme) kendim yazmış olurum.</td></tr>
+<tr><td>R3a</td><td>Enes Bayram "TypeScript Kullanımı #1–#4" (React Dersleri 41–44, ~1,5 sa → ~1 sa) <a href="https://youtu.be/l8xzL62jeQk">l8xzL62jeQk</a></td><td>tr.react.dev/learn/typescript</td><td>☐ Props, state ve olay tiplerini (<code>ChangeEvent&lt;HTMLInputElement&gt;</code>) yazarım.</td></tr>
+<tr><td>R3b</td><td>Your Casual Developer "TanStack Query" (39 dk → 26 dk) <a href="https://youtu.be/fpuHIS_bhXI">fpuHIS_bhXI</a></td><td>tanstack.com/query/latest/docs/framework/react/quick-start</td><td>☐ Listeyi <code>useQuery</code> ile çeker, <code>isPending/isError</code> gösteririm. ☐ <code>useMutation</code> + <code>invalidateQueries</code>; <code>queryKey</code>'in işi.</td></tr>
+<tr><td>R3c</td><td>Yılmaz Kadan "React 19'un Tüm Yeni Özellikleri" (16 dk → 11 dk) <a href="https://youtu.be/i8yEqE29peg">i8yEqE29peg</a></td><td>tr.react.dev: "Ref ile Değerlere Referans Verme", "Context ile Veriyi Derinlemesine Aktarma", "State Mantığını Bir Reducer'a Aktarma", "Özel Hook'lar ile Mantığı Tekrar Kullanma"; react.dev/reference/react/useActionState</td><td>☐ <code>useActionState</code>'in üç dönüş değerini sayarım. ☐ Context (≈ <code>CascadingValue</code> / scoped servis), <code>useRef</code>, <code>useReducer</code>, custom hook'u birer cümleyle anlatırım.</td></tr>
+</tbody>
+</table></div>
+<p class="tr">"…/" = <code>tr.react.dev/learn/</code>. Toplam: R1 2:49:58 · R2 2:16:43 · R3 ~2 sa 25 dk. <b>O:</b> Arin 04, 20, 21, 24 (1:05:23) · Zafer Ayan "React ile Modern Web Geliştirme" (14 video, ~2,4 sa; Router, RHF, test) · BTK React JS 6–9. bölümler · BTK İleri Seviye Router, RHF, Vitest bölümleri (süreler girişsiz görünmüyor). <b>A:</b> Arin 01, 23.</p>
+<div class="kural"><b>Kod alıştırması:</b> her parçada videodaki kodu önce izle, sonra kapat ve kendin yaz. R2 sonunda Arin'in uygulamasını veri adlarını hastaya çevirerek (ad, doğum yılı, bölüm) tekrar yaz. R3'te aynı uygulamanın verisini TanStack Query ile bir API'den çek: kendi yazdığın küçük bir API (ör. .NET'ten geliyorsan bir minimal API, <code>GET /api/hastalar</code>) ya da proje klasörüne kurulan json-server. .NET köprüsü: TanStack Query ≈ <code>HttpClient</code> + <code>IMemoryCache</code> + yeniden deneme, tek hook'ta.</div>
+
+<h3>5.2 Sınama soruları</h3>
+<details class="soru"><summary>"Hasta ekle"ye basınca liste ekranda neden değişmiyor?</summary><pre class="ek"><code>import { useState } from 'react';
+
+type Hasta = { id: number; ad: string };
+
+export default function HastaListesi() {
+  const [hastalar, setHastalar] = useState&lt;Hasta[]&gt;([{ id: 1, ad: 'Ayşe Yılmaz' }]);
+
+  function ekle() {
+    hastalar.push({ id: Date.now(), ad: 'Yeni hasta' });
+    setHastalar(hastalar);
+  }
+
+  return (
+    &lt;&gt;
+      &lt;button onClick={ekle}&gt;Hasta ekle&lt;/button&gt;
+      &lt;ul&gt;
+        {hastalar.map((h) =&gt; (
+          &lt;li key={h.id}&gt;{h.ad}&lt;/li&gt;
+        ))}
+      &lt;/ul&gt;
+    &lt;/&gt;
+  );
+}</code></pre><div class="cevap"><code>push</code> aynı diziyi değiştirir ve <code>setHastalar</code>'a aynı referans gider. React <code>Object.is</code> ile karşılaştırır, "değişmemiş" sayar ve render etmez. Doğrusu: <code>setHastalar((onceki) =&gt; [...onceki, { id: Date.now(), ad: 'Yeni hasta' }])</code>.</div></details>
+<details class="soru"><summary>Bu saat bileşeninde ne eksik? Geliştirmede neden iki zamanlayıcı çalışıyor?</summary><pre class="ek"><code>import { useEffect, useState } from 'react';
+
+export default function SiraEkrani() {
+  const [saat, setSaat] = useState(() =&gt; new Date().toLocaleTimeString('tr-TR'));
+
+  useEffect(() =&gt; {
+    setInterval(() =&gt; {
+      setSaat(new Date().toLocaleTimeString('tr-TR'));
+    }, 1000);
+  }, []);
+
+  return &lt;p&gt;Saat: {saat}&lt;/p&gt;;
+}</code></pre><div class="cevap">Temizlik fonksiyonu yok. Strict Mode geliştirmede efekti bağla, çöz, yeniden bağla sırasıyla çalıştırır; çözme boş olduğu için iki <code>setInterval</code> kalır ve bileşen kapansa da zamanlayıcı sürer. Doğrusu: <code>const id = setInterval(...); return () =&gt; clearInterval(id);</code> (.NET'teki <code>Dispose</code> gibi).</div></details>
+<details class="soru"><summary>TanStack Query'de <code>queryKey</code> ne işe yarar?</summary><div class="cevap">Önbellekteki verinin kimliğidir. Aynı key'i kullanan bileşenler aynı veriyi paylaşır, <code>invalidateQueries</code> bu key'le veriyi yeniden çektirir. Filtre de key'e girer: <code>['hastalar', arama]</code>.</div></details>
+<details class="soru"><summary><code>useActionState</code> ne döndürür?</summary><div class="cevap"><code>[state, formAction, isPending]</code>: son eylemin sonucu (ör. hata mesajı), forma verilecek eylem ve "gönderiliyor" bilgisi.</div></details>
+
+<h2 id="06-nextjs-uniteleri"><span class="h-num">§ 6</span>Next.js üniteleri (N1–N3): yalnız video ve resmî doküman</h2>
+<p class="ozet">Ana kaynak Can Boz'un <b>ücretsiz</b> YouTube serisi "Next.js 15 Eğitim Serisi" (29 video, ~3 sa 1 dk): içerik, Udemy'deki "Next.js 16" kursunun 1–3. bölümleriyle aynı. Ders numaraları ve süreler Udemy müfredatından (bölüm 14); YouTube'daki numara farklı, dersi <b>adıyla</b> eşle. Next 16'nın yenilikleri (<code>proxy.ts</code>, <code>"use cache"</code>, <code>updateTag</code>, <code>after()</code>) için Efe Görkem Ümit'in 50 dakikalık videosu, gerisi nextjs.org. Toplam çekirdek video <b>~4 sa 44 dk</b> (1.5x <b>~3 sa 10 dk</b>). Kod alıştırması: Can Boz'un öğrenci CRUD uygulamasını <code>NextJS/ilk-proje</code> içinde TypeScript ile, "öğrenci" yerine "randevu" diyerek kendin yaz.</p>
+<div class="dikkat">Can Boz JavaScript, "Middleware" adı, Formik/Yup ve eski önbellek modeliyle anlatıyor. <code>NextJS/ilk-proje</code> 16.4.6'da <code>cacheComponents: true</code> açık: önbelleksiz veri, <code>params</code>, <code>searchParams</code> ya da <code>cookies()</code> okuyan bileşen bir <code>&lt;Suspense&gt;</code> sınırında olmalı, yoksa geliştirmede "blocking-route" uyarısı çıkar. En kolay çözüm aynı klasöre <code>loading.tsx</code> koymak (sayfayı otomatik Suspense ile sarar).</div>
+
+<h3>6.1 Parçalar</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Parça</th><th>Video (1x → 1.5x)</th><th>Resmî doküman (nextjs.org/docs/app/…)</th><th>Gün sonu: şunu yapabiliyor / anlatabiliyor olmalısın</th></tr></thead>
+<tbody>
+<tr><td>N1a</td><td>Can Boz 3–10: kurulum, route, nested, dinamik, params, catch-all (H), search params (30:01 → 20 dk)</td><td>getting-started/installation, …/project-structure</td><td>☐ <code>app/</code> klasöründen URL'yi söylerim. ☐ <code>[id]</code> sayfasında <code>const { id } = await params;</code> yazarım (16'da <code>params</code> Promise).</td></tr>
+<tr><td>N1b</td><td>Can Boz 11–14, 16: layout, Link, bileşen, CSS (H), route groups (23:32 → 16 dk) · O: 15 paralel route</td><td>…/layouts-and-pages, …/linking-and-navigating</td><td>☐ <code>layout</code> ≈ <code>_Layout.cshtml</code>; <code>(panel)</code> klasörü URL'ye girmez. ☐ <code>Link</code>, <code>redirect</code>, <code>notFound</code>.</td></tr>
+<tr><td>N1c</td><td>Efe Next.JS 15 #4 "Server/client data fetching" (18:40 → 12 dk) <a href="https://youtu.be/u3ij3JjLYrU">u3ij3JjLYrU</a></td><td>…/server-and-client-components</td><td>☐ Server ve Client Component farkı; <code>'use client'</code>'ı neden yalnız yaprak bileşene koyduğum. ☐ Server Component'te <code>useState</code> neden olmaz.</td></tr>
+<tr><td>N2a</td><td>Can Boz 17–21: proje, header, json-server, listeleme (35:19 → 24 dk) · 17–19 H</td><td>…/fetching-data</td><td>☐ Async Server Component'te <code>await</code> ile veri çekerim; burada <code>useEffect</code> ve CORS derdi olmadığını söylerim.</td></tr>
+<tr><td>N2b</td><td>Can Boz 22–25: ekleme, Server Action, <code>useActionState</code>, loading (31:59 → 21 dk)</td><td>…/mutating-data</td><td>☐ <code>'use server'</code> action yazarım: yetki → doğrulama → kaydet → tazele. ☐ Formu <code>useActionState</code> ile bağlar, hata ve bekleme durumunu gösteririm. Server Action ≈ <code>OnPostAsync</code>.</td></tr>
+<tr><td>N2c</td><td>Can Boz 26–29, 31, 32: detay, error, notFound, düzenleme, güncelleme (H), silme (43:08 → 29 dk) · A: 30 Formik/Yup · Furkan Özay "Zod ve Hook Form" (15 dk → 10 dk) <a href="https://youtu.be/Nodm7WDy0rs">Nodm7WDy0rs</a></td><td>…/error-handling</td><td>☐ <code>error.tsx</code> (<code>'use client'</code> zorunlu), <code>not-found.tsx</code>, <code>loading.tsx</code>. ☐ Formu Zod ile sunucuda doğrularım. ☐ Can Boz'un CRUD'unu kendim yazmış olurum.</td></tr>
+<tr><td>N3a</td><td>Efe "Next.js 16 Tüm Yenilikler" (50 dk → 33 dk) <a href="https://youtu.be/kmQGACqRi6k">kmQGACqRi6k</a> · repoyu videoyla birlikte aç</td><td>…/caching, …/revalidating, …/proxy</td><td>☐ <code>'use cache'</code> + <code>cacheTag</code>; <code>updateTag</code> (yalnız Server Action), <code>revalidatePath</code>, <code>refresh</code> farkı. ☐ <code>proxy.ts</code> = eski middleware.</td></tr>
+<tr><td>N3b</td><td>Efe Next.JS 15 #21 <code>usePathname</code>, #22 <code>useSearchParams</code>, #23 Zod + shadcn Forms (25:37 → 17 dk) · Ücretli seçenek: Can Boz Udemy 37–41 <code>route.js</code> GET/POST/PATCH/DELETE (28:08)</td><td>…/route-handlers, guides/environment-variables</td><td>☐ <code>app/api/randevular/route.ts</code> içinde <code>GET</code> yazar, <code>Response.json()</code> döndürürüm (≈ <code>app.MapGet</code>). ☐ Server Action ile Route Handler farkı: kim çağırıyor. ☐ <code>NEXT_PUBLIC_</code> neden sır taşımaz.</td></tr>
+<tr><td>N3c</td><td>Efe Next.JS 15 #14 "VDS deploy" (11:06 → 7 dk) <a href="https://youtu.be/6ghvezD8QnU">6ghvezD8QnU</a></td><td>guides/self-hosting, guides/authentication</td><td>☐ <code>npm run build</code> çıktısında ○ ve ƒ. ☐ Kendi sunucuya kurulum: <code>output: 'standalone'</code> + <code>node server.js</code>, önünde Nginx/IIS. ☐ Kimlik doğrulamanın Next'teki yerini (proxy, Server Action içinde yetki) anlatırım.</td></tr>
+</tbody>
+</table></div>
+<p class="tr">Toplam: N1 1:12:13 · N2 2:05:26 · N3 1:26:43. <b>O:</b> Can Boz Udemy 33–36 önbellek (14:42; eski model), 48–52 NextAuth v4 (39:25; kavram için) · Efe #34 NextAuth (39:44), #37 Clerk (15:22), #26–29 Prisma (1:03:45) · Efe "Çok Dilli Blog, Next.js 16" (4 sa 36 dk, tam proje) · BTK React İleri Seviye 9. bölüm (Next 15.1). Docker / <code>output: "standalone"</code> için Türkçe kaynak yok: nextjs.org.</p>
+
+<h3>6.2 Sınama soruları</h3>
+<details class="soru"><summary>Bu Server Action'da güvenlik açısından hangi iki şey eksik?</summary><pre class="ek"><code>'use server';
+
+import { revalidatePath } from 'next/cache';
+
+type Randevu = { id: number; hastaAdi: string; saat: string };
+
+const randevular: Randevu[] = [];
+
+export async function randevuEkle(formData: FormData) {
+  const hastaAdi = String(formData.get('hastaAdi') ?? '');
+  const saat = String(formData.get('saat') ?? '');
+  randevular.push({ id: randevular.length + 1, hastaAdi, saat });
+  revalidatePath('/randevular');
+}</code></pre><div class="cevap">(1) Yetki kontrolü yok. Server Action'lar arayüz dışından doğrudan POST ile çağrılabilir; her action oturumu ve yetkiyi kendisi denetlemeli (nextjs.org "Mutating Data"). (2) Girdi doğrulaması yok: Zod şemasıyla doğrulanmalı. Ayrıca bellekteki dizi sunucu yeniden başlayınca silinir; gerçek işte veritabanı.</div></details>
+<details class="soru"><summary>Arama kutusunu Server Component bir sayfada nasıl yaparsın?</summary><div class="cevap">Hook'lar yalnız Client Component'te çalışır. Arama kutusunu küçük bir <code>'use client'</code> bileşenine ayır, değeri URL'ye yaz (<code>?q=</code>); sayfa Server Component kalır ve filtreyi <code>searchParams</code> ile okur.</div></details>
+<details class="soru"><summary>Next 16'da <code>params</code> neden <code>await</code> ediliyor?</summary><div class="cevap">Next 15'ten beri <code>params</code> bir Promise; 16'da senkron erişim kaldırıldı. Aynı kural <code>searchParams</code>, <code>cookies()</code> ve <code>headers()</code> için de geçerli.</div></details>
+<details class="soru"><summary><code>updateTag</code>, <code>revalidatePath</code> ve <code>refresh</code> farkı ne?</summary><div class="cevap"><code>updateTag</code> etiketli önbelleği hemen geçersiz kılar, yalnız Server Action'da kullanılır. <code>revalidatePath</code> bir yolun önbelleğini geçersiz kılar. <code>refresh()</code> istemci router'ını tazeler ama etiketli veriyi tazelemez.</div></details>
+<details class="soru"><summary>Mobil uygulama veri için neden Server Action değil Route Handler çağırır?</summary><div class="cevap">Server Action'lar Next'in kendi arayüzünden çağrılmak için tasarlanmıştır. Dış istemcinin (mobil, webhook) bilinen adresi ve HTTP metodu olan açık bir uca ihtiyacı var: <code>app/api/.../route.ts</code>.</div></details>
+
+<h2 id="07-react-native-uniteleri"><span class="h-num">§ 7</span>React Native üniteleri (M1–M4): yalnız video ve resmî doküman</h2>
+<p class="ozet">Ana kaynak Zafer Ayan "React Native Semester" (YouTube, ücretsiz, 15 canlı ders, ~21 sa; kurs deposu <code>github.com/zaferayan/ReactSemester</code>): Expo Router, TanStack Query, SecureStore, Supabase ile giriş, RHF + Zod, NativeWind, TypeScript. Planda 1–14. dersler; final dersi isteğe bağlı. Dersler 43–106 dk ve ders başına süre kaynakta yok: her parça bir derstir, dersi açıklamasındaki "Bu derste neler yaptık" listesine göre parça parça izle. Kurs SDK 54, biz <code>ReactNative/ilk-proje</code>'de SDK 58 (RN 0.88) kullanıyoruz; fark çıkarsa docs.expo.dev geçerli. Kod alıştırması: dersin uygulamasını önce kendin yaz, takılınca depodaki <code>N.Ders/</code> klasörüne bak.</p>
+<div class="kural">.NET köprüsü: Expo Router dosya tabanlıdır, <code>app/</code> altındaki dosya adı = ekran adresi (Razor Pages'in <code>Pages/</code> klasörü gibi), <code>_layout.tsx</code> ≈ <code>_Layout.cshtml</code>. <code>FlatList</code> ≈ sanallaştırılmış <code>CollectionView</code>. Telefonda <code>localhost</code> telefonun kendisidir: API adresi bilgisayarın yerel IP'si, <code>EXPO_PUBLIC_API_URL</code> ile.</div>
+
+<h3>7.1 Parçalar</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Parça</th><th>Zafer Ayan dersi (bilinen konu)</th><th>Resmî doküman</th><th>Gün sonu: şunu yapabiliyor / anlatabiliyor olmalısın</th></tr></thead>
+<tbody>
+<tr><td>M1a</td><td>1 (proje Expo Router şablonuyla açılıyor; 40. dk'da <code>app/(tabs)/_layout.tsx</code>)</td><td>docs.expo.dev/get-started/create-a-project, …/start-developing</td><td>☐ <code>npx expo start</code> ile Expo Go'da açarım (aynı Wi-Fi ya da <code>--tunnel</code>; iPhone'da Expo hesabına giriş). ☐ Şablonun klasörlerini tanırım.</td></tr>
+<tr><td>M1b–M1c</td><td>2, 3 (konu: ders açıklamasından; doğrulanmadı)</td><td>reactnative.dev/docs/intro-react-native-components</td><td>☐ <code>View/Text/Image/TextInput/Pressable</code>'ı HTML karşılıklarıyla söylerim; metnin neden <code>Text</code> içinde olduğunu bilirim. ☐ Dersin uygulamasını kendim yazarım.</td></tr>
+<tr><td>M2a–M2b</td><td>4 · 5 (NativeWind)</td><td>reactnative.dev/docs/flexbox</td><td>☐ <code>StyleSheet</code> ve flexbox (varsayılan yön <code>column</code>) ile ekran dizerim; NativeWind sınıflarını Tailwind bilgimle okurum.</td></tr>
+<tr><td>M2c–M2d</td><td>6 · 7 (tamamı Expo Router: dosya tabanlı yönlendirme, <code>_layout</code>, Stack, Tabs)</td><td>docs.expo.dev/router/introduction, …/router/basics/core-concepts, …/router/reference/url-parameters</td><td>☐ <code>[id].tsx</code> + <code>useLocalSearchParams</code>; <code>Link</code> ve <code>router.push</code>. ☐ Stack ile Tabs farkı. ☐ <code>FlatList</code>'i <code>keyExtractor/renderItem</code> ile yazarım.</td></tr>
+<tr><td>M3a–M3b</td><td>8 · 9 (TanStack Query başlangıcı)</td><td>tanstack.com/query/latest/docs/framework/react/react-native · docs.expo.dev/guides/environment-variables</td><td>☐ N3b'deki <code>/api/randevular</code> ucunu telefondan çağırırım; <code>EXPO_PUBLIC_</code> değerinin derlemede gömüldüğünü (sır yazılmaz) söylerim.</td></tr>
+<tr><td>M3c–M3d</td><td>10 (<code>@tanstack/react-query</code>) · 11 (SecureStore ile AsyncStorage karşılaştırması)</td><td>docs.expo.dev/versions/latest/sdk/securestore</td><td>☐ <code>useQuery</code> + <code>ActivityIndicator</code> + hata mesajı. ☐ Token'ı <code>expo-secure-store</code>'da tutar, AsyncStorage'dan farkını söylerim.</td></tr>
+<tr><td>M4a–M4b</td><td>12 (Supabase ile giriş + SecureStore) · 13 (konu: açıklamadan; doğrulanmadı)</td><td>docs.expo.dev/router/advanced/protected, …/router/advanced/authentication</td><td>☐ <code>Stack.Protected guard</code> ile giriş yapmamışı korurum (<code>redirectTo</code> SDK 58+). ☐ Giriş akışını uçtan uca anlatırım.</td></tr>
+<tr><td>M4c</td><td>14 (React Hook Form + Zod)</td><td>docs.expo.dev/tutorial/eas/introduction · …/push-notifications/overview</td><td>☐ Formu RHF + Zod ile doğrularım. ☐ Expo Go ile development build farkını, EAS Build'in ürettiğini (APK/AAB) ve push bildirimin hangi parçalardan oluştuğunu anlatırım.</td></tr>
+</tbody>
+</table></div>
+<p class="tr">Normal yolda her ders bir gündür (M1a = ders 1, … M4c = ders 14). Push bildirim, kamera ve SDK 58 için Türkçe kaynak yok; EAS'ın seride anlatılıp anlatılmadığı doğrulanmadı. <b>O:</b> Görkemli Yazılım 12–24 temel bileşenler (1:15:46, kısa videolar) · Efe RN Part 12 FlatList (4:49), Part 29 EAS (8:13) · Zafer Ayan final dersi (Expo 55 önizlemesi, yapay zekâ ajanıyla uygulama). Liste: bölüm 15.</p>
+
+<h3>7.2 Sınama soruları</h3>
+<details class="soru"><summary>Bu ekran telefonda (Expo Go) neden boş kalıyor? İki düzeltme söyle.</summary><pre class="ek"><code>import { useEffect, useState } from 'react';
+import { FlatList, Text } from 'react-native';
+
+type Randevu = { id: number; hastaAdi: string; saat: string };
+
+export default function Randevular() {
+  const [liste, setListe] = useState&lt;Randevu[]&gt;([]);
+
+  useEffect(() =&gt; {
+    fetch('http://localhost:3000/api/randevular')
+      .then((res) =&gt; res.json())
+      .then((veri: Randevu[]) =&gt; setListe(veri));
+  }, []);
+
+  return (
+    &lt;FlatList
+      data={liste}
+      keyExtractor={(r) =&gt; String(r.id)}
+      renderItem={({ item }) =&gt; (
+        &lt;Text&gt;
+          {item.saat} {item.hastaAdi}
+        &lt;/Text&gt;
+      )}
+    /&gt;
+  );
+}</code></pre><div class="cevap">(1) Telefonda <code>localhost</code> telefonun kendisidir; adres bilgisayarın yerel IP'si olmalı ve <code>EXPO_PUBLIC_API_URL</code>'den okunmalı. (2) <code>res.ok</code> denetimi ve <code>catch</code> yok, hata olunca liste sessizce boş kalır. TanStack Query ile <code>isPending</code> / <code>isError</code> göster.</div></details>
+<details class="soru"><summary><code>&lt;View&gt;Merhaba&lt;/View&gt;</code> neden hata verir?</summary><div class="cevap">React Native'de metin yalnız <code>&lt;Text&gt;</code> içinde gösterilebilir: <code>&lt;View&gt;&lt;Text&gt;Merhaba&lt;/Text&gt;&lt;/View&gt;</code>.</div></details>
+<details class="soru"><summary>Oturum token'ı için AsyncStorage mı, <code>expo-secure-store</code> mu?</summary><div class="cevap"><code>expo-secure-store</code>: veriyi işletim sisteminin güvenli deposunda şifreli tutar. AsyncStorage şifresizdir, yalnız hassas olmayan ayarlar için.</div></details>
+<details class="soru"><summary><code>EXPO_PUBLIC_</code> önekli değişkene API gizli anahtarı yazılır mı?</summary><div class="cevap">Hayır. Derlemede koda gömülür ve derlenmiş uygulamada düz metin görünür (docs.expo.dev). Sır sunucuda (Next ya da .NET) kalır.</div></details>
+
+<h2 id="08-task-bugun-gelirse"><span class="h-num">§ 8</span>Proje isteği bugün gelirse: acil plan</h2>
+<p class="ozet">Kısa sürede bir proje teslim etmen gerekirse planı bırak, projeyi merkeze al. Önce isteği oku ve belirsizleri sor. Elindeki üniteyi bitir, sonra projenin istediği konuya atla: web ise R1–R2 → N1–N3, mobil de istenirse M üniteleri. Hiç vakit yoksa yalnız aşağıdaki videoları, takıldığın yere göre izle: <b>3 sa 53 dk</b> (1.5x <b>2 sa 36 dk</b>). AI ile yazabilirsin, ama her dosyayı anlatabilmen şart.</p>
+<ol class="iki-sutun">
+<li><b>İlk 30 dk:</b> proje isteğinin metnini maddele: ekranlar, veri, teslim biçimi (repo, zip, yayın), tarih, değerlendirme ölçütü. Belirsizleri tek mesajda sor; cevap gelene kadar varsayımları README'ye yaz.</li>
+<li><b>Yığın:</b> Next.js 16 + TS + Tailwind. Okuma Server Component'te, yazma Server Action'da, dış istemci ve webhook için <code>route.ts</code>. Mobil istenirse Expo.</li>
+<li><b>Yer:</b> çalışma klasörlerinden ayrı, yeni bir proje klasörü.</li>
+<li><b>Dikey dilim:</b> önce liste → ekle → listede gör uçtan uca; sonra Zod, yükleniyor ve hata durumları; en son giriş ve yetki.</li>
+<li><b>AI:</b> her dosya için "satır satır açıkla" iste, açıklamayı kendi cümlelerinle bir not dosyasına yaz.</li>
+<li><b>Teslim:</b> <code>npm run build</code> temiz; README'de kurulum, <code>.env.example</code>, mimari, kararlar, AI'ın nerede yardım ettiği; ekran görüntüleri.</li>
+<li><b>Prova:</b> 3 dk Türkçe anlatım + 3 cümle İngilizce; "neden böyle yaptın?" için üç cevap.</li>
+</ol>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Kaynak</th><th>Videolar</th><th>1x</th><th>1.5x</th></tr></thead>
+<tbody>
+<tr><td>Arin "React 2025"</td><td>06, 08, 09, 10, 11, 14</td><td>1 sa 45 dk</td><td>1 sa 10 dk</td></tr>
+<tr><td>Can Boz (ücretsiz YouTube serisinde, adıyla eşle)</td><td>3, 4, 7, 8, 11, 12, 21–25, 27, 28</td><td>1 sa 18 dk</td><td>52 dk</td></tr>
+<tr><td>Efe Görkem Ümit</td><td>"Next.js 16 Tüm Yenilikler"</td><td>50 dk</td><td>33 dk</td></tr>
+<tr><th colspan="2">Toplam</th><th>3 sa 53 dk</th><th>2 sa 36 dk</th></tr>
+</tbody>
+</table></div>
+<p class="tr">Route Handler için video gerekmez: nextjs.org/docs/app/getting-started/route-handlers (ücretli seçenek Can Boz Udemy 37–39, 18:13). HTML/CSS/JS/TS bitmemişse eksik konuyu Web Temelleri'nin hızlı tekrar bölümlerinden (07, 15, 25, 35, 46, 56) kapat.</p>
+<div class="dikkat">Bilmediğin şeyi biliyormuş gibi yazma. README'de "bu kısmı AI ile yazdım, şöyle doğruladım" demek güven verir. AI kullanımına açık bir ekip de yazdığın kodu bilmeni bekler.</div>
+
+<p class="grup-baslik">Anahtar kelime → kaynak</p>
+
+<h2 id="09-esleme-html-css"><span class="h-num">§ 9</span>Anahtar kelime → kaynak: HTML ve CSS</h2>
+<p class="ozet">Her anahtar kelime için önce Web Temelleri bölümü (ana anlatım), sonra destek video, sonra resmî doküman. ★ kısa sürede proje çıkarmak için şart, ◆ önemli. Koray Aslan derslerinin ayrı süreleri kaynakta yok; listeler: HTML 11 video 2:25, CSS 22 video 5:12. MDN yalnız İngilizce ve sözlük gibi kullanılır; web.dev'in Türkçe makine çevirisi var (Grid "Tablo", custom properties "Özel mülkler" diye geçer).</p>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Anahtar kelime</th><th>13WT</th><th>Video</th><th>Resmî / not</th></tr></thead>
+<tbody>
+<tr><th colspan="4">HTML (T1)</th></tr>
+<tr><td>★ HTTP isteği, yanıt, durum kodu, DevTools</td><td>01</td><td>—</td><td>Kestrel'in karşıladığı istek; Network sekmesi ≈ Fiddler</td></tr>
+<tr><td>★ etiket, öğe, özellik, <code>head/body</code></td><td>02</td><td>Koray HTML 1–8</td><td>MDN HTML başvurusu (sözlük gibi)</td></tr>
+<tr><td>★ anlamsal yapı: <code>header/nav/main/section/article/footer</code></td><td>03</td><td>Koray HTML 11 (11 dk)</td><td>Ekran okuyucu ve arama motoru sayfayı bu yapıdan anlar</td></tr>
+<tr><td>★ tablo: <code>thead/tbody/th scope</code></td><td>04</td><td>Koray HTML (tablo dersi)</td><td>Düzen için değil, veri için</td></tr>
+<tr><td>★ form: <code>label</code>, <code>name</code>, <code>required</code>, input tipleri, GET/POST</td><td>05</td><td>Koray HTML 9 (35 dk)</td><td>web.dev Learn HTML "Formlar". Razor'daki <code>asp-for</code>'un ürettiği HTML budur</td></tr>
+<tr><td>◆ erişilebilirlik: <code>alt</code>, <code>aria-*</code>, odak, klavye</td><td>06</td><td>Türkçe video yok</td><td>web.dev Learn HTML "Odak", Learn Accessibility ilk modüller</td></tr>
+<tr><td>◆ meta: <code>charset</code>, <code>viewport</code>, <code>title</code>, <code>description</code></td><td>06</td><td>Koray HTML (head/meta)</td><td>Next'te <code>metadata</code> nesnesi bunları üretir</td></tr>
+<tr><th colspan="4">CSS temeli (T2)</th></tr>
+<tr><td>★ bağlama, kural yapısı, seçiciler, birleştiriciler</td><td>10</td><td>Koray CSS 1–3</td><td>developer.mozilla.org/en-US/docs/Web/CSS/CSS_selectors</td></tr>
+<tr><td>★ cascade, özgüllük, kalıtım</td><td>11</td><td>Koray CSS 1–3</td><td>id &gt; class &gt; etiket; eşitse son yazılan</td></tr>
+<tr><td>◆ renk, <code>rem/em/%/vw</code>, yazı tipi</td><td>12</td><td>Koray CSS 4–6, 10–12 (H)</td><td>Metin boyutunda <code>rem</code></td></tr>
+<tr><td>★ kutu modeli, <code>box-sizing</code></td><td>13</td><td>Koray CSS 7–9</td><td><code>border-box</code> her projede açık</td></tr>
+<tr><td>★ <code>display</code>, <code>position</code>, <code>z-index</code>, <code>overflow</code></td><td>14</td><td>Koray CSS 13–17</td><td><code>sticky</code> tablo başlığı için</td></tr>
+<tr><td>◆ pseudo-class / pseudo-element (<code>:hover</code>, <code>::before</code>)</td><td>10, 23</td><td>Koray CSS 13–17 (pseudo dersi 30 dk)</td><td></td></tr>
+<tr><th colspan="4">Yerleşim ve modern CSS (T3)</th></tr>
+<tr><td>★ Flexbox</td><td>20</td><td>Koray CSS 13–17 (Flexbox 2 ders, 42 dk)</td><td>Tek eksen: menü, kart satırı. React Native'de varsayılan yön <code>column</code></td></tr>
+<tr><td>★ Grid, <code>fr</code>, <code>repeat</code></td><td>21</td><td>Zafer Ayan 5 (15 dk) <a href="https://youtu.be/T01NU_rxjgY">T01NU_rxjgY</a> · O: Emin Başbayan Css Ders 7 (24 dk) <a href="https://youtu.be/mCIOcFGJh-Y">mCIOcFGJh-Y</a></td><td>Koray serisinde Grid yok</td></tr>
+<tr><td>★ responsive, <code>@media</code>, mobil önce</td><td>22</td><td>Koray CSS 22 · Zafer Ayan 15 (11 dk) <a href="https://youtu.be/1xExPQU3HKY">1xExPQU3HKY</a></td><td><code>viewport</code> meta şart</td></tr>
+<tr><td>◆ container query</td><td>22</td><td>Türkçe video yok</td><td>web.dev Learn CSS "Kapsayıcı sorguları"</td></tr>
+<tr><td>◆ CSS değişkenleri, koyu tema, nesting</td><td>23</td><td>Koray CSS 20 (nesting), 21 (değişken)</td><td><code>prefers-color-scheme</code></td></tr>
+<tr><td>◆ <code>transition</code>, <code>transform</code>, animasyon</td><td>23</td><td>Koray CSS 18–19 (H)</td><td></td></tr>
+<tr><td>◆ <code>:has()</code>, <code>:focus-visible</code></td><td>10, 23</td><td>Türkçe video yok</td><td>web.dev Learn CSS "Sözde sınıflar"</td></tr>
+<tr><td>★ Tailwind CSS (sınıf okuma, <code>md:</code> öneki)</td><td>24</td><td>Türk React/Next kursları Tailwind kullanır (Can Boz Udemy 42–43 O)</td><td>tailwindcss.com/docs; Next şablonunda hazır gelir</td></tr>
+</tbody>
+</table></div>
+<p class="tr">Koray CSS ders numarası ↔ konu eşlemesi Türkçe Eğitimler'deki "mutlaka / hızlı geç" listesinden ve kapsam özetinden çıkarıldı; tek tek ders adlarıyla doğrulanmadı.</p>
+
+<h2 id="10-esleme-js-ts-react"><span class="h-num">§ 10</span>Anahtar kelime → kaynak: JavaScript, TypeScript ve React</h2>
+<p class="ozet">JS/TS'te ana anlatım Web Temelleri, video destektir. React'ta ana kaynak videodur (Arin, numara + süre + kimlik), videoda olmayan konu tr.react.dev'in Türkçe sayfasından, o da yoksa react.dev (İngilizce). "Not" sütununda atla / hızlı geç kararı ve .NET köprüsü. Video bağlantısı: <code>youtu.be/</code> + kimlik.</p>
+
+<h3>10.1 JavaScript / TypeScript (T4–T6)</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Anahtar kelime</th><th>13WT</th><th>Video</th><th>Resmî · not</th></tr></thead>
+<tbody>
+<tr><td>★ let/const, <code>===</code>, truthy/falsy</td><td>30</td><td>Pekcan 1–8</td><td><code>==</code> tür dönüştürür, hep <code>===</code>; <code>{0 &amp;&amp; &lt;X /&gt;}</code> ekrana 0 basar</td></tr>
+<tr><td>★ fonksiyon, arrow, closure, şablon metin</td><td>31</td><td>Pekcan 1–8 · O: PROTOTURK 19. gün (closure)</td><td>arrow ≈ lambda; <code>`${x}`</code> ≈ <code>$"{x}"</code></td></tr>
+<tr><td>★ nesne, dizi, destructuring, spread/rest</td><td>32</td><td>Pekcan 9–16 · O: PROTOTURK 9–11. günler</td><td>C# deconstruction; <code>[...dizi]</code> yeni kopya</td></tr>
+<tr><td>★ map/filter/find/some/reduce</td><td>32</td><td>Pekcan 9–16</td><td>Select / Where / FirstOrDefault / Any / Aggregate</td></tr>
+<tr><td>★ sınıf, <code>import/export</code>, npm, Vite</td><td>33</td><td>O: PROTOTURK 15. gün (sınıf)</td><td>MDN "JavaScript modules", vite.dev/guide (Türkçe kaynak yok). <code>import</code> ≈ <code>using</code>; npm ≈ NuGet</td></tr>
+<tr><td>◆ <code>this</code>, hoisting, prototype</td><td>30, 33</td><td>Arin "JS Karmaşası" 01, 03–04, 08</td><td>C#'tan gelenin en çok şaşırdığı yer</td></tr>
+<tr><td>★ try/catch, <code>?.</code>, <code>??</code></td><td>34</td><td>Pekcan 17–24 · O: PROTOTURK 14. gün</td><td><code>?.</code> ve <code>??</code> C# ile aynı</td></tr>
+<tr><td>★ DOM, <code>querySelector</code>, olaylar, delegation</td><td>40–41</td><td>PROTOTURK 21–23. günler</td><td>React bunu senin yerine yapar; ama ne yaptığını bilmek şart</td></tr>
+<tr><td>★ olay döngüsü, Promise, async/await, <code>Promise.all</code></td><td>42</td><td>PROTOTURK 18. gün · Arin "JS Karmaşası" 10–11</td><td><code>Task</code>, <code>await</code>, <code>Task.WhenAll</code>; tek iş parçacığı</td></tr>
+<tr><td>★ fetch + <code>res.ok</code>, JSON, CORS</td><td>43</td><td>PROTOTURK 18. gün</td><td>4xx/5xx'te reddetmez (<code>EnsureSuccessStatusCode</code> yok)</td></tr>
+<tr><td>◆ localStorage, zamanlayıcı, Date, Intl</td><td>45</td><td>O: PROTOTURK 17. gün (storage)</td><td>Hasta verisi localStorage'a konmaz</td></tr>
+<tr><td>★ TS neden, <code>tsc</code>, tip silinmesi</td><td>50</td><td>Emin Başbayan (70 dk) <a href="https://youtu.be/Iutd8W1Ol0E">Iutd8W1Ol0E</a></td><td>TS 7.0.2 (Go ile yazılmış derleyici, komut yine <code>tsc</code>)</td></tr>
+<tr><td>★ temel tipler, çıkarım, birleşim, opsiyonel</td><td>51</td><td>Emin Başbayan · Gökhun Yayla 1–12</td><td><code>string | null</code> ≈ <code>string?</code></td></tr>
+<tr><td>★ type/interface, generics, Partial/Pick/Omit</td><td>52</td><td>Gökhun Yayla 13–22 · O: Vierone 14–18</td><td>typescriptlang.org/docs/handbook/2/generics.html, …/utility-types.html</td></tr>
+<tr><td>◆ unknown/any, daraltma, discriminated union</td><td>51–52</td><td>Gökhun Yayla (tip daraltma, discriminated union dersleri)</td><td><code>any</code> ≈ <code>dynamic</code>, kaçın</td></tr>
+<tr><td>◆ enum yerine birleşim, modül, <code>.d.ts</code>, <code>@types</code></td><td>53</td><td>Gökhun Yayla (enum ve <code>as const</code>)</td><td>tsconfig <code>strict</code> TS 6'dan beri varsayılan</td></tr>
+<tr><td>★ tipli DOM ve fetch</td><td>54</td><td>Gökhun Yayla (tip güvenli fetch)</td><td>Dış veri çalışma zamanında Zod ile doğrulanır</td></tr>
+<tr><td>★ TSX, props tipi, olay tipleri</td><td>55</td><td>Enes Bayram React 41–44 (~1,5 sa) <a href="https://youtu.be/l8xzL62jeQk">l8xzL62jeQk</a></td><td>tr.react.dev/learn/typescript; props = parametre nesnesi</td></tr>
+</tbody>
+</table></div>
+
+<h3>10.2 React (R1–R3)</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Anahtar kelime</th><th>Kaynak (süre, kimlik)</th><th>Not</th></tr></thead>
+<tbody>
+<tr><td>★1 Vite projesi</td><td>Arin 02 "Vite.js React 19" (10:47) <a href="https://youtu.be/HNSyO0pI1Eo">HNSyO0pI1Eo</a>; 05 ".JSX vs .JS" (15:55) <a href="https://youtu.be/YrxCSIS2lGE">YrxCSIS2lGE</a></td><td>H: iskelet hazır (<code>React/ilk-proje</code>, react-ts)</td></tr>
+<tr><td>★2 Fonksiyon bileşen</td><td>Arin 06 (15:21) <a href="https://youtu.be/URBDkgayMPM">URBDkgayMPM</a>; tr.react.dev/learn/your-first-component</td><td>Razor bileşeni</td></tr>
+<tr><td>★3 JSX</td><td>Arin 07 (15:43) <a href="https://youtu.be/zx43s6K78OU">zx43s6K78OU</a></td><td>O: 04 "Saf React" (19:44) <a href="https://youtu.be/frGurGuNemA">frGurGuNemA</a></td></tr>
+<tr><td>★4 props, children</td><td>Arin 08 (16:49) <a href="https://youtu.be/GbG8yzeU5zg">GbG8yzeU5zg</a>, 09 (10:44) <a href="https://youtu.be/PNHZUZ3WC-c">PNHZUZ3WC-c</a>; tr.react.dev/learn/passing-props-to-a-component</td><td><code>children</code> ≈ <code>ChildContent</code></td></tr>
+<tr><td>★5 Koşullu render · ★6 Liste + key</td><td>Arin 08 (map), 09 (key, koşullu class); tr.react.dev/learn/conditional-rendering, …/rendering-lists</td><td>key kalıcı id olmalı</td></tr>
+<tr><td>★7 Olaylar · ★10 Controlled input</td><td>Arin 14 (22:01) <a href="https://youtu.be/kFXFi36N3PM">kFXFi36N3PM</a>, 15 (21:18) <a href="https://youtu.be/FL0n99QoI7A">FL0n99QoI7A</a>; tr.react.dev/learn/responding-to-events</td><td><code>onClick={fn}</code>: fonksiyonu ver, çağırma. 15 H</td></tr>
+<tr><td>★8 useState · ★12 saf render</td><td>Arin 10 (12:16) <a href="https://youtu.be/zJFMAdcRUQI">zJFMAdcRUQI</a>, 11 (28:14) <a href="https://youtu.be/nmmoi3JEw3w">nmmoi3JEw3w</a>; tr.react.dev/learn/state-a-components-memory, …/keeping-components-pure</td><td>Blazor alanı + <code>StateHasChanged</code>, ama otomatik</td></tr>
+<tr><td>★9 Değişmez güncelleme</td><td>Arin 11; 19 (23:15) <a href="https://youtu.be/AQt6Gz3SBNk">AQt6Gz3SBNk</a>; tr.react.dev/learn/updating-arrays-in-state</td><td><code>record</code> + <code>with</code> gibi. 19 H</td></tr>
+<tr><td>★11 Lifting state up, prop drilling</td><td>Arin 12 (14:53) <a href="https://youtu.be/E2zzcUQtxoo">E2zzcUQtxoo</a>, 13 (18:48) <a href="https://youtu.be/-JhGnp3J-TU">-JhGnp3J-TU</a>, 16 (16:52) <a href="https://youtu.be/VIO2w5IVlVw">VIO2w5IVlVw</a></td><td></td></tr>
+<tr><td>★13 useEffect</td><td>Arin 17 (20:10) <a href="https://youtu.be/Ntkx11c7IQ8">Ntkx11c7IQ8</a>, 18 (12:44) <a href="https://youtu.be/13Gji7MCqGw">13Gji7MCqGw</a>; tr.react.dev/learn/synchronizing-with-effects, …/you-might-not-need-an-effect</td><td>Temizliği dokümandan oku (videoda doğrulanmadı). ≈ <code>OnAfterRenderAsync</code> + <code>Dispose</code></td></tr>
+<tr><td>★14 TanStack Query</td><td>Your Casual Developer (39 dk) <a href="https://youtu.be/fpuHIS_bhXI">fpuHIS_bhXI</a>; tanstack.com/query/latest/docs/framework/react/quick-start</td><td><code>HttpClient</code> + <code>IMemoryCache</code> + yeniden deneme</td></tr>
+<tr><td>★15 Bileşen bölme, türetilmiş state</td><td>Arin 22 (20:23) <a href="https://youtu.be/_mMI5-oI4mA">_mMI5-oI4mA</a>; O: 21 (19:59) <a href="https://youtu.be/NxM5hUpAlvs">NxM5hUpAlvs</a></td><td>Filtrelenmiş liste state değildir</td></tr>
+<tr><td>★16 Tailwind</td><td>13WT 24; tailwindcss.com/docs/installation/using-vite</td><td>Next şablonunda hazır</td></tr>
+<tr><td>★17 DevTools, Strict Mode</td><td>tr.react.dev/learn/react-developer-tools; react.dev/reference/react/StrictMode</td><td>Efektler geliştirmede iki kez çalışır</td></tr>
+<tr><td>◆18 useRef · ◆19 ref prop</td><td>tr.react.dev/learn/referencing-values-with-refs; Yılmaz Kadan (16 dk) <a href="https://youtu.be/i8yEqE29peg">i8yEqE29peg</a> (forwardRef'in kalkması)</td><td>BTK React JS 7.4 O</td></tr>
+<tr><td>◆20 Context, <code>use</code></td><td>tr.react.dev/learn/passing-data-deeply-with-context; Yılmaz Kadan (<code>use()</code>)</td><td>≈ <code>CascadingValue</code>. BTK 9.4–9.6 O</td></tr>
+<tr><td>◆21 Custom hook · ◆22 useReducer</td><td>tr.react.dev/learn/reusing-logic-with-custom-hooks, …/extracting-state-logic-into-a-reducer</td><td>BTK 6.14, 9.7, 9.10 O</td></tr>
+<tr><td>◆23 Form actions · ◆24 useActionState, useFormStatus · ◆25 useOptimistic</td><td>Yılmaz Kadan (16 dk); react.dev/reference/react/useActionState; Can Boz 24 (11:06, N2b)</td><td>Next ile N2'de pekişir</td></tr>
+<tr><td>◆26 Suspense · ◆27 Error Boundary</td><td>react.dev/reference/react/Suspense; Can Boz 25 "Loading" (5:31), 27 "Error" (3:20)</td><td>Next'te <code>loading.tsx</code>, <code>error.tsx</code></td></tr>
+<tr><td>◆28 Server / Client Component</td><td>Efe Next 15 #4 (18:40) <a href="https://youtu.be/u3ij3JjLYrU">u3ij3JjLYrU</a>; nextjs.org/docs/app/getting-started/server-and-client-components</td><td>N1c</td></tr>
+<tr><td>◆29 React Router (yalnız SPA)</td><td>O: Zafer Ayan React serisi; BTK İleri 2.1–2.17; reactrouter.com/start/modes</td><td>Proje Next ile yapılacaksa A</td></tr>
+<tr><td>◆30 RHF + Zod</td><td>Furkan Özay (15 dk) <a href="https://youtu.be/Nodm7WDy0rs">Nodm7WDy0rs</a>; Efe Next 15 #23 (10:22) <a href="https://youtu.be/CbDCxGP2pe4">CbDCxGP2pe4</a>; Zafer Ayan RN 14; zod.dev</td><td>Next'te önce Zod + <code>useActionState</code> yeter</td></tr>
+</tbody>
+</table></div>
+<p class="tr">"…/" bir önceki adresle aynı kök.</p>
+
+<h2 id="11-esleme-nextjs"><span class="h-num">§ 11</span>Anahtar kelime → kaynak: Next.js</h2>
+<p class="ozet">Ana video kaynağı Can Boz: 1–32. derslerin içeriği ücretsiz YouTube serisinde ("Next.js 15 Eğitim Serisi", 29 video), 33 ve sonrası yalnız ücretli Udemy kursunda (<a href="https://www.udemy.com/course/nextjs-egitimi/">udemy.com/course/nextjs-egitimi</a>). Numaralar ve süreler Udemy müfredatından (bölüm 14); YouTube'da dersi adıyla bul. Next 16 yenilikleri (<code>proxy.ts</code>, <code>"use cache"</code>, <code>updateTag</code>, <code>after()</code>) için Efe Görkem Ümit "Next.js 16 Tüm Yenilikler" (50 dk) <a href="https://youtu.be/kmQGACqRi6k">kmQGACqRi6k</a>; kalan eksikler nextjs.org. Efe'nin Next 15 serisi ücretsiz ek kaynak.</p>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Anahtar kelime</th><th>Kaynak (süre)</th><th>Not</th></tr></thead>
+<tbody>
+<tr><td>★ create-next-app</td><td>Can Boz 3 "Kurulum" (6:39); <a href="https://nextjs.org/docs/app/getting-started/installation">nextjs.org/docs/app/getting-started/installation</a></td><td>16.4 varsayılanları: TS, Tailwind, App Router, Turbopack, Cache Components, AGENTS.md. İskelet hazır (Kurulum ve Yayınlama §3.2).</td></tr>
+<tr><td>★ dev / build / start</td><td><a href="https://nextjs.org/docs/app/api-reference/cli/next">nextjs.org/docs/app/api-reference/cli/next</a>; O (ücretli): Can Boz 33 "build &amp; start" (4:02)</td><td>Build çıktısında ○ statik, ƒ dinamik demek</td></tr>
+<tr><td>★ <code>app/</code> yönlendirme</td><td>Can Boz 4 "Route mantığı" (2:10), 5 "İlk route" (3:03), 6 "Nested route" (5:11); <a href="https://nextjs.org/docs/app/getting-started/project-structure">…/getting-started/project-structure</a></td><td></td></tr>
+<tr><td>★ page / layout</td><td>Can Boz 11 "Layout" (3:33); <a href="https://nextjs.org/docs/app/getting-started/layouts-and-pages">…/getting-started/layouts-and-pages</a></td><td>layout ≈ <code>_Layout.cshtml</code></td></tr>
+<tr><td>★ Link, useRouter, redirect, notFound</td><td>Can Boz 12 "Link ve navigation" (8:41), 28 "NotFound" (1:59); <a href="https://nextjs.org/docs/app/getting-started/linking-and-navigating">…/getting-started/linking-and-navigating</a></td><td></td></tr>
+<tr><td>★ <code>[id]</code>, <code>await params</code>, <code>searchParams</code></td><td>Can Boz 7 "Dinamik route" (3:27), 8 "Params, slug" (3:22), 10 "Search params" (1:54); 9 "Catch-all" (4:15) H; <a href="https://nextjs.org/docs/app/api-reference/file-conventions/dynamic-routes">…/api-reference/file-conventions/dynamic-routes</a></td><td>16'da <code>params</code> Promise. Kurs farklı yazıyorsa dokümana uy.</td></tr>
+<tr><td>★ Server Component</td><td>Can Boz 21 "Listeleme" (12:46); Efe 4 "Data fetching farkları" (18:40) <a href="https://youtu.be/u3ij3JjLYrU">u3ij3JjLYrU</a></td><td>async bileşen + <code>await</code></td></tr>
+<tr><td>★ <code>'use client'</code></td><td><a href="https://nextjs.org/docs/app/getting-started/server-and-client-components">…/getting-started/server-and-client-components</a>; Can Boz 24</td><td>Yalnız etkileşim gereken yaprak bileşene</td></tr>
+<tr><td>★ Sunucu/istemci sınırı</td><td>Aynı doküman sayfası; Efe Next 15 #4</td><td>Props serileştirilebilir olmalı. Client, Server'ı import edemez; <code>children</code> olarak alır.</td></tr>
+<tr><td>★ Server Component'te fetch / ORM</td><td>Can Boz 20 "JSON Server" (4:45), 21; <a href="https://nextjs.org/docs/app/getting-started/fetching-data">…/getting-started/fetching-data</a>; Efe 26–29 Prisma (1:03:45) O</td><td>Tarayıcı aradan çıktığı için CORS derdi yok</td></tr>
+<tr><td>★ loading / error / not-found</td><td>Can Boz 25 "Loading" (5:31), 27 "Error" (3:20), 28 "NotFound" (1:59); <a href="https://nextjs.org/docs/app/getting-started/error-handling">…/getting-started/error-handling</a></td><td><code>error.tsx</code> <code>'use client'</code> olmalı</td></tr>
+<tr><td>★ Server Action <code>'use server'</code></td><td>Can Boz 22 "Ekleme" (10:09), 23 "Server Action" (5:13), 24 "useActionState" (11:06); <a href="https://nextjs.org/docs/app/getting-started/mutating-data">…/getting-started/mutating-data</a></td><td>Her action'da yetki kontrolü + Zod</td></tr>
+<tr><td>★ revalidatePath / updateTag / refresh</td><td>Efe "Next.js 16 Tüm Yenilikler" (<code>updateTag</code>); <a href="https://nextjs.org/docs/app/getting-started/revalidating">…/getting-started/revalidating</a>; O (ücretli): Can Boz 35 "revalidatePath" (3:53)</td><td><code>updateTag</code> ve <code>refresh</code> kursta yok. <code>updateTag</code> yalnız Server Action'da kullanılır.</td></tr>
+<tr><td>★ Route Handler <code>route.ts</code></td><td><a href="https://nextjs.org/docs/app/getting-started/route-handlers">…/getting-started/route-handlers</a>; O (ücretli): Can Boz 37–41 "route.js, GET, POST, PATCH, DELETE" (28:08)</td><td>≈ minimal API. Ücretsiz Türkçe video seçilmedi (N3b)</td></tr>
+<tr><td>★ <code>.env.local</code>, <code>NEXT_PUBLIC_</code></td><td><a href="https://nextjs.org/docs/app/guides/environment-variables">nextjs.org/docs/app/guides/environment-variables</a>; Kurulum ve Yayınlama §4</td><td>Kursta yok (N3b)</td></tr>
+<tr><td>★ <code>await cookies()</code> / <code>headers()</code></td><td><a href="https://nextjs.org/docs/app/api-reference/functions/cookies">…/api-reference/functions/cookies</a>, <a href="https://nextjs.org/docs/app/api-reference/functions/headers">…/api-reference/functions/headers</a>; Efe "Next.js 16 Tüm Yenilikler" (cookie ile <code>proxy.ts</code>)</td><td>16'da yalnız async</td></tr>
+<tr><td>◆ Kimlik doğrulama</td><td>Can Boz 48–52 (39:25) O; Efe 34 "NextAuth" (39:44) <a href="https://youtu.be/z5dtHrox_Rc">z5dtHrox_Rc</a> O, 37 "Clerk" (15:22) <a href="https://youtu.be/3y9EghSIpCQ">3y9EghSIpCQ</a> O; <a href="https://nextjs.org/docs/app/guides/authentication">nextjs.org/docs/app/guides/authentication</a>; <a href="https://www.better-auth.com/docs/integrations/next">better-auth.com/docs/integrations/next</a></td><td>Kurs NextAuth v4 kullanıyor (ücretli bölüm). Kavramı videodan al, kodu güncel kütüphaneden yaz (Kütüphane Seçimi §6.1).</td></tr>
+<tr><td>◆ <code>proxy.ts</code> (eski middleware)</td><td>Efe "Next.js 16 Tüm Yenilikler" (50 dk); <a href="https://nextjs.org/docs/app/getting-started/proxy">nextjs.org/docs/app/getting-started/proxy</a>; O (ücretli): Can Boz 50 "Middleware" (6:40)</td><td>16'da dosyanın adı <code>proxy.ts</code></td></tr>
+<tr><td>◆ <code>'use cache'</code>, cacheLife, cacheTag</td><td>Efe "Next.js 16 Tüm Yenilikler" (<code>'use cache'</code>, <code>cacheLife</code>); <a href="https://nextjs.org/docs/app/getting-started/caching">nextjs.org/docs/app/getting-started/caching</a></td><td>Can Boz 33–36 (ücretli) eski modeli anlatıyor</td></tr>
+<tr><td>◆ Streaming, PPR</td><td><a href="https://nextjs.org/docs/app/guides/streaming">nextjs.org/docs/app/guides/streaming</a>; caching sayfasındaki "Prerendering" kısmı</td><td><code>&lt;Suspense&gt;</code> = akış sınırı</td></tr>
+<tr><td>◆ Route groups</td><td>Can Boz 16 (3:30); <a href="https://nextjs.org/docs/app/api-reference/file-conventions/route-groups">…/api-reference/file-conventions/route-groups</a></td><td><code>(panel)</code> klasörü URL'ye girmez</td></tr>
+<tr><td>◆ next/image, next/font, metadata</td><td>O (ücretli): Can Boz 45 "Image" (4:06); Efe 5 "Tema, font" (15:05) <a href="https://youtu.be/pfnhxqn03b8">pfnhxqn03b8</a> O, 6 "SEO metadata" (28:06) <a href="https://youtu.be/mO8DS_6otcc">mO8DS_6otcc</a> O; <a href="https://nextjs.org/docs/app/getting-started/metadata-and-og-images">…/getting-started/metadata-and-og-images</a></td><td></td></tr>
+<tr><td>◆ <code>output: 'standalone'</code></td><td>Kurulum ve Yayınlama §5.2; <a href="https://nextjs.org/docs/app/guides/self-hosting">nextjs.org/docs/app/guides/self-hosting</a>; Efe 14 "VDS deploy" (11:06) <a href="https://youtu.be/6ghvezD8QnU">6ghvezD8QnU</a> (N3c)</td><td>Kurumun kendi sunucusuna kurulum için</td></tr>
+<tr><td>◆ Turbopack</td><td><a href="https://nextjs.org/docs/app/api-reference/turbopack">nextjs.org/docs/app/api-reference/turbopack</a></td><td>A: zaten varsayılan, var olduğunu bilmek yeter</td></tr>
+</tbody>
+</table></div>
+<p class="tr">Kısaltma: "…/" = <code>nextjs.org/docs/app/</code> (ilk satırlardaki tam adresle aynı kök).</p>
+
+<h2 id="12-esleme-react-native"><span class="h-num">§ 12</span>Anahtar kelime → kaynak: React Native + Expo</h2>
+<p class="ozet">Ana video kaynağı Zafer Ayan "React Native Semester" (ders numarası; süreler 43–106 dk, ders başına süre kaynakta yok). Bilinen ders konuları: 1 Expo Router şablonu, 5 NativeWind, 7 Expo Router, 9–10 TanStack Query, 11–12 SecureStore ve Supabase ile giriş, 14 RHF + Zod. Kısa videolu yedek: Görkemli Yazılım (SDK 54, React Navigation) ve Efe Görkem Ümit (SDK 53); ikisi de isteğe bağlı. Push bildirim, kamera ve EAS için docs.expo.dev.</p>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Anahtar kelime</th><th>Kaynak (süre, kimlik)</th><th>Not</th></tr></thead>
+<tbody>
+<tr><td>★ create-expo-app, Expo Go</td><td>Zafer Ayan 1; <a href="https://docs.expo.dev/get-started/create-a-project/">docs.expo.dev/get-started/create-a-project</a>, <a href="https://docs.expo.dev/get-started/start-developing/">…/start-developing</a>; O: Görkemli 3 (5:26) <a href="https://youtu.be/X4ugRS6TwKg">X4ugRS6TwKg</a>, 5 (12:15) <a href="https://youtu.be/K7EesaMrY00">K7EesaMrY00</a></td><td>Kurs SDK 54, iskelet SDK 58 (<code>src/app</code>). iPhone'da Expo Go, Expo CLI ile aynı hesaba giriş ister.</td></tr>
+<tr><td>★ development build</td><td><a href="https://docs.expo.dev/develop/development-builds/introduction/">docs.expo.dev/develop/development-builds/introduction</a></td><td>Expo Go'da olmayan yerel modül gerekince</td></tr>
+<tr><td>★ View, Text, Image, TextInput, Pressable</td><td>Zafer Ayan 2–3 (konu doğrulanmadı); <a href="https://reactnative.dev/docs/intro-react-native-components">reactnative.dev/docs/intro-react-native-components</a>; O: Görkemli 13 (6:07) <a href="https://youtu.be/Y-vATm7N61Y">Y-vATm7N61Y</a>, 14 (5:54) <a href="https://youtu.be/1yrzKZk-B3M">1yrzKZk-B3M</a>, 16 (5:28) <a href="https://youtu.be/svhPDABntsU">svhPDABntsU</a>, 20 (13:38) <a href="https://youtu.be/xMlgYEQ37z8">xMlgYEQ37z8</a></td><td>Metin yalnız <code>Text</code> içinde</td></tr>
+<tr><td>★ StyleSheet, flexbox, NativeWind</td><td>Zafer Ayan 5 (NativeWind); <a href="https://reactnative.dev/docs/flexbox">reactnative.dev/docs/flexbox</a>; O: Efe RN Part 4 (4:20) <a href="https://youtu.be/rBIZeEopqKo">rBIZeEopqKo</a></td><td>Varsayılan yön <code>column</code>; NativeWind = Tailwind sınıfları</td></tr>
+<tr><td>★ FlatList</td><td><a href="https://reactnative.dev/docs/flatlist">reactnative.dev/docs/flatlist</a>; O: Efe RN Part 12 (4:49) <a href="https://youtu.be/XE0wmRfFNJA">XE0wmRfFNJA</a></td><td><code>keyExtractor</code>, <code>renderItem</code>; ≈ sanallaştırılmış <code>CollectionView</code></td></tr>
+<tr><td>★ Expo Router: <code>_layout</code>, Stack, Tabs, <code>[id]</code></td><td>Zafer Ayan 7; <a href="https://docs.expo.dev/router/introduction/">docs.expo.dev/router/introduction</a>, <a href="https://docs.expo.dev/router/basics/core-concepts/">…/router/basics/core-concepts</a></td><td>≈ Razor Pages <code>Pages/</code>. Görkemli 33–38 React Navigation (54:40) O</td></tr>
+<tr><td>★ Link, router.push, useLocalSearchParams</td><td>Zafer Ayan 7; <a href="https://docs.expo.dev/router/basics/navigation/">…/router/basics/navigation</a>, <a href="https://docs.expo.dev/router/reference/url-parameters/">…/router/reference/url-parameters</a></td><td><code>useLocalSearchParams</code> o ekranın, <code>useGlobalSearchParams</code> genel URL'nin parametresi</td></tr>
+<tr><td>★ TanStack Query, <code>EXPO_PUBLIC_API_URL</code></td><td>Zafer Ayan 9–10; <a href="https://tanstack.com/query/latest/docs/framework/react/react-native">tanstack.com/query/latest/docs/framework/react/react-native</a>; <a href="https://docs.expo.dev/guides/environment-variables/">docs.expo.dev/guides/environment-variables</a>; O: Görkemli 43, 45, 48 (39:04)</td><td><code>EXPO_PUBLIC_</code> derlemede gömülür; sır yazılmaz</td></tr>
+<tr><td>★ expo-secure-store</td><td>Zafer Ayan 11–12; <a href="https://docs.expo.dev/versions/latest/sdk/securestore/">docs.expo.dev/versions/latest/sdk/securestore</a></td><td>AsyncStorage şifresiz, token için değil</td></tr>
+<tr><td>◆ Giriş, korumalı rotalar</td><td>Zafer Ayan 12 (Supabase); <a href="https://docs.expo.dev/router/advanced/protected/">docs.expo.dev/router/advanced/protected</a>, <a href="https://docs.expo.dev/router/advanced/authentication/">…/authentication</a></td><td><code>Stack.Protected guard</code>; <code>redirectTo</code> SDK 58+</td></tr>
+<tr><td>◆ RHF + Zod</td><td>Zafer Ayan 14; zod.dev</td><td>Web'dekiyle aynı API</td></tr>
+<tr><td>◆ Platform, SafeArea</td><td><a href="https://docs.expo.dev/develop/user-interface/safe-areas/">docs.expo.dev/develop/user-interface/safe-areas</a>; <a href="https://reactnative.dev/docs/platform-specific-code">reactnative.dev/docs/platform-specific-code</a>; O: Görkemli 12 (8:19)</td><td>Çekirdek <code>SafeAreaView</code> 0.88'de kullanımdan kalkmış; <code>react-native-safe-area-context</code></td></tr>
+<tr><td>◆ expo-notifications</td><td><a href="https://docs.expo.dev/push-notifications/overview/">docs.expo.dev/push-notifications/overview</a>, <a href="https://docs.expo.dev/push-notifications/push-notifications-setup/">…/push-notifications-setup</a></td><td>Türkçe kaynak yok (randevu hatırlatma)</td></tr>
+<tr><td>◆ EAS Build / Submit / Update</td><td><a href="https://docs.expo.dev/tutorial/eas/introduction/">docs.expo.dev/tutorial/eas/introduction</a>, <a href="https://docs.expo.dev/build-reference/apk/">docs.expo.dev/build-reference/apk</a>; O: Efe RN Part 29 (8:13) <a href="https://youtu.be/S1b8QSQIGOY">S1b8QSQIGOY</a></td><td>Expo hesabı gerekir</td></tr>
+</tbody>
+</table></div>
+
+<p class="grup-baslik">Video listeleri</p>
+
+<h2 id="13-liste-react"><span class="h-num">§ 13</span>Video listesi: React</h2>
+<p class="ozet">Arin Yazılım "React 2025" oynatma listesi 24 video, toplam <b>6 sa 37 dk</b> (YouTube, ücretsiz; liste 27 Kas 2026'da okundu, 21.724 görüntülenme). Planda 18 video çekirdek (5 sa 7 dk), 4 video isteğe bağlı, 2 video atlanıyor. BTK Akademi'deki iki Sadık Turan kursunun bölüm ve ders adları herkese açık, ders süreleri ise giriş yapmadan görünmüyor. Bu yüzden BTK yalnız isteğe bağlı yedek. Plan kodları: R1a–R2c = bölüm 5'teki parça.</p>
+
+<h3>13.1 Arin Yazılım — React 2025</h3>
+<p>Liste: <a href="https://www.youtube.com/playlist?list=PL-Hkw4CrSVq_tK6cWeNnFx_OUs5iOV2Ft">youtube.com/playlist?list=PL-Hkw4CrSVq_tK6cWeNnFx_OUs5iOV2Ft</a> · Video: <code>youtu.be/</code> + kimlik · Başlıklar "React 2025 - NN:" öneki olmadan yazıldı.</p>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>#</th><th>Başlık</th><th>Süre</th><th>Plan</th><th>Kimlik</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Giriş - Fırsat Eşitliği</td><td>2:46</td><td>A</td><td><a href="https://youtu.be/MsTDE565V_Y">MsTDE565V_Y</a></td></tr>
+<tr><td>2</td><td>Çalışma Ortamının Hazırlanması - Vite.js React 19</td><td>10:47</td><td>R1a·H (iskelet hazır)</td><td><a href="https://youtu.be/HNSyO0pI1Eo">HNSyO0pI1Eo</a></td></tr>
+<tr><td>3</td><td>React Nedir? Senaryo düzeyine Component - State - Declarative</td><td>10:28</td><td>R1a·İ</td><td><a href="https://youtu.be/xebGYvYm1os">xebGYvYm1os</a></td></tr>
+<tr><td>4</td><td>Saf React</td><td>19:44</td><td>O (JSX'in altındaki JS)</td><td><a href="https://youtu.be/frGurGuNemA">frGurGuNemA</a></td></tr>
+<tr><td>5</td><td>Çalışma Ortamının Hazırlanması - Vite.js - .JSX vs .JS</td><td>15:55</td><td>R1a·H</td><td><a href="https://youtu.be/YrxCSIS2lGE">YrxCSIS2lGE</a></td></tr>
+<tr><td>6</td><td>Component nedir? - Neden kullanırız?</td><td>15:21</td><td>R1a·İ</td><td><a href="https://youtu.be/URBDkgayMPM">URBDkgayMPM</a></td></tr>
+<tr><td>7</td><td>JSX nedir? - JSX kuralları?</td><td>15:43</td><td>R1a·İ</td><td><a href="https://youtu.be/zx43s6K78OU">zx43s6K78OU</a></td></tr>
+<tr><td>8</td><td>Props nedir? - Map kullanımı</td><td>16:49</td><td>R1b·İ</td><td><a href="https://youtu.be/GbG8yzeU5zg">GbG8yzeU5zg</a></td></tr>
+<tr><td>9</td><td>Props II - Key prop - "One way data flow" - Koşullu Class</td><td>10:44</td><td>R1b·İ</td><td><a href="https://youtu.be/PNHZUZ3WC-c">PNHZUZ3WC-c</a></td></tr>
+<tr><td>10</td><td>State nedir? - Neden ihtiyaç duyarız? - Render nedir?</td><td>12:16</td><td>R1b·İ</td><td><a href="https://youtu.be/zJFMAdcRUQI">zJFMAdcRUQI</a></td></tr>
+<tr><td>11</td><td>State II</td><td>28:14</td><td>R1b·İ (en önemli)</td><td><a href="https://youtu.be/nmmoi3JEw3w">nmmoi3JEw3w</a></td></tr>
+<tr><td>12</td><td>"Parent Child" veri iletimi - "State Lifting Up"</td><td>14:53</td><td>R1c·İ</td><td><a href="https://youtu.be/E2zzcUQtxoo">E2zzcUQtxoo</a></td></tr>
+<tr><td>13</td><td>"State Lifting Up" Kullanımı</td><td>18:48</td><td>R1c·İ</td><td><a href="https://youtu.be/-JhGnp3J-TU">-JhGnp3J-TU</a></td></tr>
+<tr><td>14</td><td>Formlar ile Çalışmak I, React Events, "Controlled Element"</td><td>22:01</td><td>R2a·İ</td><td><a href="https://youtu.be/kFXFi36N3PM">kFXFi36N3PM</a></td></tr>
+<tr><td>15</td><td>Formlar ile Çalışmak II, Dosya Yapısı Düzenlemek</td><td>21:18</td><td>R2a·H</td><td><a href="https://youtu.be/FL0n99QoI7A">FL0n99QoI7A</a></td></tr>
+<tr><td>16</td><td>Edit İşlemi I, "Props Drilling" kavramı</td><td>16:52</td><td>R2b·İ</td><td><a href="https://youtu.be/VIO2w5IVlVw">VIO2w5IVlVw</a></td></tr>
+<tr><td>17</td><td>Edit İşlemi II, Use Effect Kullanımı</td><td>20:10</td><td>R2b·İ</td><td><a href="https://youtu.be/Ntkx11c7IQ8">Ntkx11c7IQ8</a></td></tr>
+<tr><td>18</td><td>Use Effect Detaylı Anlatım</td><td>12:44</td><td>R2b·İ</td><td><a href="https://youtu.be/13Gji7MCqGw">13Gji7MCqGw</a></td></tr>
+<tr><td>19</td><td>Silme İşlemi</td><td>23:15</td><td>R2c·H</td><td><a href="https://youtu.be/AQt6Gz3SBNk">AQt6Gz3SBNk</a></td></tr>
+<tr><td>20</td><td>Local Storage Kullanımı</td><td>14:29</td><td>O (hasta verisi localStorage'a konmaz)</td><td><a href="https://youtu.be/AOQcp_gro9Q">AOQcp_gro9Q</a></td></tr>
+<tr><td>21</td><td>"Component Reusability" Kavramı</td><td>19:59</td><td>O</td><td><a href="https://youtu.be/NxM5hUpAlvs">NxM5hUpAlvs</a></td></tr>
+<tr><td>22</td><td>"Component" Oluşturmak, Derived State, Pagination I</td><td>20:23</td><td>R2c·İ</td><td><a href="https://youtu.be/_mMI5-oI4mA">_mMI5-oI4mA</a></td></tr>
+<tr><td>23</td><td>Pagination II</td><td>22:10</td><td>A</td><td><a href="https://youtu.be/xHtJizNjF3E">xHtJizNjF3E</a></td></tr>
+<tr><td>24</td><td>useMemo Hook Kullanımı</td><td>11:11</td><td>O (React Compiler döneminde ○)</td><td><a href="https://youtu.be/W-BRZPIztNg">W-BRZPIztNg</a></td></tr>
+<tr><th colspan="2">Toplam 24 video · çekirdek 18 video (1.5x: 3 sa 24 dk)</th><th>6:37:00</th><th colspan="2">çekirdek 5:06:41</th></tr>
+</tbody>
+</table></div>
+
+<h3>13.2 BTK Akademi — React JS (Sadık Turan)</h3>
+<p><a href="https://www.btkakademi.gov.tr/portal/course/react-js-39531">btkakademi.gov.tr/portal/course/react-js-39531</a> · toplam 14:09:21, 99 ders, 6.204 katılımcı · ücretsiz, e-Devlet ile giriş · ders süreleri girişsiz görünmüyor.</p>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Bölüm</th><th>Dersler</th><th>Plan</th></tr></thead>
+<tbody>
+<tr><td>1 Giriş</td><td>1.1 Tanıtım · 1.2 Bilgilendirme</td><td>A</td></tr>
+<tr><td>2 React Temelleri</td><td>2.1 Neden React · 2.2 Kurulumsuz React · 2.3 Gerekli Kurulumlar · 2.4 CDN ile React · 2.5 Babel ile JSX · 2.6 Proje Oluşturma · 2.7 Projeyi İnceleme</td><td>A (Arin 02–05 yeter; 2.2–2.5 eski yöntem)</td></tr>
+<tr><td>3 React Components</td><td>3.1–3.9: Component, JSX Expressions, Props, JSX Listeler, Koşullu Durumlar, Stiller, Proje Şablonu, Component Dosyaları</td><td>A (Arin 06–09)</td></tr>
+<tr><td>4 React State &amp; Events</td><td>4.1 Events · 4.2 State · 4.3 useState · 4.4–4.12 Shopping List projesi (Form Data, State Management, Global State, silme, güncelleme, özet)</td><td>O (Arin 10–19'un tekrarı)</td></tr>
+<tr><td>5 Component Compositions</td><td>5.1–5.5 Movie List · 5.6 Prop Drilling · 5.7 Compositions · 5.8 Reusable Components · 5.9–5.11 StarRating · 5.12 PropTypes</td><td>O: 5.6–5.8 · 5.12 A (TS var)</td></tr>
+<tr><td>6 UseEffect &amp; APIs</td><td>6.1 API ile Veri Sorgulama · 6.2 UseEffect · 6.3 Async &amp; Await · 6.4 Loading Icon · 6.5 Handling Errors · 6.6–6.11 Film projesi · 6.12 useEffect Cleanup · 6.13 Pagination · 6.14 Custom Hooks · 6.15 LocalStorage Hooks</td><td>O: 6.1–6.5, 6.12, 6.14 (en değerli yedek bölüm)</td></tr>
+<tr><td>7 React Forms</td><td>7.1 Hazırlık · 7.2 Form Submit · 7.3 useState · 7.4 useRef · 7.5 FormData · 7.6 Resetting</td><td>O: 7.4, 7.5</td></tr>
+<tr><td>8 Form Validations</td><td>8.1 KeyPress · 8.2 Blur · 8.3 Submit · 8.4 Built-in · 8.5 Reusable Input · 8.6 useInput() Hook · 8.7 Validations in useInput()</td><td>O: 8.6–8.7 (custom hook örneği)</td></tr>
+<tr><td>9 Context Api &amp; Reducer</td><td>9.1–9.3 Pizza projesi · 9.4 Context Api Nedir · 9.5 Context Tanımlama · 9.6 ThemeSelector · 9.7 Reducers · 9.8 ModeSelector · 9.9 CartContext · 9.10 CartReducer · 9.11–9.16 modal, sepet, checkout · 9.17 useFetch() · 9.18 Post Request</td><td>O: 9.4–9.7, 9.9–9.10, 9.17</td></tr>
+<tr><td>10 Material UI</td><td>10.1–10.9</td><td>A</td></tr>
+<tr><td>11–12</td><td>İleri Seviye Konulara Giriş · Kapanış</td><td>A</td></tr>
+</tbody>
+</table></div>
+
+<h3>13.3 BTK Akademi — React Js İleri Seviye (Sadık Turan)</h3>
+<p><a href="https://www.btkakademi.gov.tr/portal/course/react-js-ileri-seviye-44054">btkakademi.gov.tr/portal/course/react-js-ileri-seviye-44054</a> · toplam 14:15:08, 99 ders, 3.416 katılımcı · ücretsiz, e-Devlet ile giriş.</p>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Bölüm</th><th>Dersler</th><th>Plan</th></tr></thead>
+<tbody>
+<tr><td>2 React Router</td><td>2.1–2.17: kurulum, Route, Links, Layouts, Nested Routes, Loaders, Route Params, Shared Loader Data, Forms &amp; Actions, useSubmit, Validations &amp; useActionData, Error Handling, ErrorElement</td><td>O: yalnız Vite SPA yaparsan (Next'te gerekmez)</td></tr>
+<tr><td>3 Store App</td><td>3.1–3.10: proje şablonu, Material UI, ürün sayfaları</td><td>A</td></tr>
+<tr><td>4 Error Handling</td><td>4.2 Axios · 4.3 Axios Interceptors · 4.4 React Toastify · 4.5 HTTP Errors · 4.6 Server Errors · 4.7 Not Found Page · 4.8 Validation Errors</td><td>O: .NET API hata yanıtlarını işlemek için</td></tr>
+<tr><td>5 ShoppingCart</td><td>5.1–5.11: Cookie, Axios istekleri, CartContext, sepet güncelleme</td><td>A (Context R3c'de)</td></tr>
+<tr><td>6 Redux Toolkit</td><td>6.1–6.9: Store, Slices, CartSlice, Thunk, createEntityAdapter</td><td>A (kısa sürede proje çıkarmak için TanStack Query + Context yeter)</td></tr>
+<tr><td>7 Authentication</td><td>7.1–7.11: Login formu, Form Data, React Hook Form, Form Validations, AccountSlice, AuthMiddleware, Thunk, initApp</td><td>O: 7.4–7.5 (◆ RHF)</td></tr>
+<tr><td>8 Checkout</td><td>8.1–8.12: AuthGuard, Stepper, adres ve ödeme formları, siparişler</td><td>A</td></tr>
+<tr><td>9 Next.js</td><td>9.1–9.10: Next.js nedir, routing, layouts, navigation, fetching, SQLite, API, blog</td><td>A (Next 15.1.7 + React 19, kurs deposunda; Next.js için N üniteleri)</td></tr>
+<tr><td>10 React Testing</td><td>10.1–10.7: test projesi, component test, user actions, async, mock</td><td>A (○)</td></tr>
+<tr><td>1, 11, 12</td><td>Giriş · Vercel ile yayın · Kapanış</td><td>A (kendi sunucu: Kurulum ve Yayınlama §5)</td></tr>
+</tbody>
+</table></div>
+
+<h2 id="14-liste-nextjs"><span class="h-num">§ 14</span>Video listesi: Next.js</h2>
+<p class="ozet">Can Boz "Next.js 16: Sıfırdan İleri Seviye Modern Web Geliştirme" (Udemy, ücretli) 86 ders, <b>9 sa 52 dk</b>; yayın 5 Mar 2026, son güncelleme 1 Ağu 2026, 1–7. dersler ücretsiz önizleme. 1–3. bölümlerin (1–32. dersler) içeriği ücretsiz YouTube serisinde (14.3); planın N1–N2 çekirdeği bu derslerdir (28 ders, 2:43:59). 33 ve sonrası ücretli ve isteğe bağlı. Efe Görkem Ümit'in 43 videoluk Next 15 serisinden (13 sa 17 dk) 5 video çekirdekte, 8 video isteğe bağlı. Plan kodları bölüm 6'daki parçalardır.</p>
+
+<h3>14.1 Can Boz — Next.js 16 (Udemy, ücretli)</h3>
+<p><a href="https://www.udemy.com/course/nextjs-egitimi/">udemy.com/course/nextjs-egitimi</a> · Müfredat Udemy'nin herkese açık API'sinden alındı (27 Kas 2026). Ders adlarındaki " – " sonrası alt başlıklar kısaltıldı. <b>*</b> Next 16'da değişen konu: 34 ve 36 eski önbellek modelini anlatıyor; 50'deki middleware'in yeni adı <code>proxy.ts</code>.</p>
+<div class="iki-sutun">
+<div class="tablewrap"><table class="data">
+<thead><tr><th>#</th><th>Ders</th><th>Süre</th><th>Plan</th></tr></thead>
+<tbody>
+<tr><th colspan="4">Bölüm 1: Next Js Eğitimi'ne Hoşgeldiniz! (1 ders, 2:22)</th></tr>
+<tr><td>1</td><td>Eğitime Hoş Geldiniz</td><td>2:22</td><td>A</td></tr>
+<tr><th colspan="4">Bölüm 2: Next.js'e Giriş ve Temel Kavramlar (15 ders, 1:01:26)</th></tr>
+<tr><td>2</td><td>Gerekli Kurulumlar</td><td>2:42</td><td>A</td></tr>
+<tr><td>3</td><td>Next.js Kurulumu</td><td>6:39</td><td>N1a·İ</td></tr>
+<tr><td>4</td><td>Route Mantığı</td><td>2:10</td><td>N1a·İ</td></tr>
+<tr><td>5</td><td>İlk Route Örneği</td><td>3:03</td><td>N1a·İ</td></tr>
+<tr><td>6</td><td>Nested Route</td><td>5:11</td><td>N1a·İ</td></tr>
+<tr><td>7</td><td>Dinamik Route</td><td>3:27</td><td>N1a·İ</td></tr>
+<tr><td>8</td><td>Dinamik URL'de Parametre Alma</td><td>3:22</td><td>N1a·İ</td></tr>
+<tr><td>9</td><td>Catch All Segments</td><td>4:15</td><td>N1a·H</td></tr>
+<tr><td>10</td><td>Search Params</td><td>1:54</td><td>N1a·İ</td></tr>
+<tr><td>11</td><td>Next.js Layout Kullanımı</td><td>3:33</td><td>N1b·İ</td></tr>
+<tr><td>12</td><td>Link ve Navigation İşlemleri</td><td>8:41</td><td>N1b·İ</td></tr>
+<tr><td>13</td><td>Component Entegre Edilmesi</td><td>3:31</td><td>N1b·İ</td></tr>
+<tr><td>14</td><td>CSS Verme</td><td>4:17</td><td>N1b·H</td></tr>
+<tr><td>15</td><td>Paralel Route</td><td>5:11</td><td>O</td></tr>
+<tr><td>16</td><td>Route Groups</td><td>3:30</td><td>N1b·İ</td></tr>
+<tr><th colspan="4">Bölüm 3: Next.js Rendering (16 ders, 2:05:46)</th></tr>
+<tr><td>17</td><td>Proje Tanıtımı ve Demo</td><td>2:05</td><td>N2a·H</td></tr>
+<tr><td>18</td><td>Next.js Proje Kurulumu</td><td>6:49</td><td>N2a·H</td></tr>
+<tr><td>19</td><td>Header</td><td>8:54</td><td>N2a·H</td></tr>
+<tr><td>20</td><td>JSON Server Kurulumu ve Kullanımı</td><td>4:45</td><td>N2a·İ</td></tr>
+<tr><td>21</td><td>Öğrencileri Ekrana Bastırma</td><td>12:46</td><td>N2a·İ</td></tr>
+<tr><td>22</td><td>Öğrenci Ekleme</td><td>10:09</td><td>N2b·İ</td></tr>
+<tr><td>23</td><td>Helper Functions → Server Action Entegrasyonu</td><td>5:13</td><td>N2b·İ</td></tr>
+<tr><td>24</td><td>useActionState Hook Kullanımı</td><td>11:06</td><td>N2b·İ</td></tr>
+<tr><td>25</td><td>Next.js Loading Sayfası Oluşturma</td><td>5:31</td><td>N2b·İ</td></tr>
+<tr><td>26</td><td>Öğrenci Detay Sayfası Oluşturma</td><td>7:31</td><td>N2c·İ</td></tr>
+<tr><td>27</td><td>Error Ekranı</td><td>3:20</td><td>N2c·İ</td></tr>
+<tr><td>28</td><td>NotFound Ekranı</td><td>1:59</td><td>N2c·İ</td></tr>
+<tr><td>29</td><td>Edit Form</td><td>6:46</td><td>N2c·İ</td></tr>
+<tr><td>30</td><td>Formik ve Yup Entegrasyonu</td><td>15:20</td><td>A</td></tr>
+<tr><td>31</td><td>Öğrenci Güncelleme İşlemi</td><td>18:56</td><td>N2c·H</td></tr>
+<tr><td>32</td><td>Öğrenci Silme İşlemi</td><td>4:36</td><td>N2c·İ</td></tr>
+<tr><th colspan="4">Bölüm 4: Next.js Caching – Static ve Dynamic Yapılar (4 ders, 14:42)</th></tr>
+<tr><td>33</td><td>npm Run Build &amp; Start Kullanımı</td><td>4:02</td><td>O (ücretli)</td></tr>
+<tr><td>34</td><td>Static Page → Dynamic Page Dönüşümü</td><td>4:27</td><td>O (ücretli)*</td></tr>
+<tr><td>35</td><td>Next.js Revalidate Path Kullanımı</td><td>3:53</td><td>O (ücretli)</td></tr>
+<tr><td>36</td><td>Fetch ile Static</td><td>2:20</td><td>O (ücretli)*</td></tr>
+<tr><th colspan="4">Bölüm 5: Next.js API Routes (5 ders, 28:08)</th></tr>
+<tr><td>37</td><td>Route.js API Yönetimi</td><td>4:46</td><td>O (ücretli; N3b seçeneği)</td></tr>
+<tr><td>38</td><td>GET Request ile Öğrencileri Çekme</td><td>3:13</td><td>O (ücretli; N3b seçeneği)</td></tr>
+<tr><td>39</td><td>POST Request ile Öğrenci Kaydetme</td><td>10:14</td><td>O (ücretli; N3b seçeneği)</td></tr>
+<tr><td>40</td><td>PATCH Request ile Öğrenci Güncelleme</td><td>6:19</td><td>O (ücretli; N3b seçeneği)</td></tr>
+<tr><td>41</td><td>DELETE Request ile Öğrenci Silme</td><td>3:36</td><td>O (ücretli; N3b seçeneği)</td></tr>
+<tr><th colspan="4">Bölüm 6: Next.js Css Kullanımı (4 ders, 12:34)</th></tr>
+<tr><td>42</td><td>Tailwind CSS Kurulumu</td><td>2:01</td><td>O</td></tr>
+<tr><td>43</td><td>Tailwind CSS Class Kullanımı</td><td>2:27</td><td>O</td></tr>
+<tr><td>44</td><td>Sass Kurulumu</td><td>4:00</td><td>A</td></tr>
+<tr><td>45</td><td>Next.js Image Component</td><td>4:06</td><td>O (ücretli)</td></tr>
+<tr><th colspan="4">Bölüm 7: Next.js ile Hero UI (NextUI) Kullanımı (1 ders, 6:52)</th></tr>
+<tr><td>46</td><td>Hero UI</td><td>6:52</td><td>A</td></tr>
+<tr><th colspan="4">Bölüm 8: Next.js Authentication (17 ders, 2:18:06)</th></tr>
+<tr><td>47</td><td>Proje Tanıtım</td><td>1:56</td><td>A</td></tr>
+<tr><td>48</td><td>NextAuth.js Kurulumu ve Auth Route Oluşturma</td><td>11:10</td><td>O</td></tr>
+<tr><td>49</td><td>NextAuth.js Credentials Provider ile Email/Password Login</td><td>7:42</td><td>O</td></tr>
+<tr><td>50</td><td>Next.js Middleware Kullanımı</td><td>6:40</td><td>O (ücretli)*</td></tr>
+<tr><td>51</td><td>NextAuth.js GetServerSession ile Server-Side Session Yönetimi</td><td>7:21</td><td>O (ücretli)</td></tr>
+<tr><td>52</td><td>NextAuth.js useSession ile Client-Side Authentication</td><td>6:32</td><td>O (ücretli)</td></tr>
+<tr><td>53</td><td>NextAuth.js GitHub Provider Kullanımı</td><td>6:22</td><td>A</td></tr>
+<tr><td>54</td><td>Formik ve Yup ile Kayıt Formu ve Doğrulama İşlemleri</td><td>11:51</td><td>A</td></tr>
+<tr><td>55</td><td>Tailwind CSS ile Register Form Tasarımı</td><td>17:24</td><td>A</td></tr>
+<tr><td>56</td><td>Formik ve Yup ile Form Validasyonları</td><td>6:36</td><td>A</td></tr>
+<tr><td>57</td><td>MongoDB Cluster Kurulumu</td><td>4:10</td><td>A</td></tr>
+<tr><td>58</td><td>MongoDB'ye Bağlanma ve Mongoose ile User Model Oluşturma</td><td>10:41</td><td>A</td></tr>
+<tr><td>59</td><td>Register Route Oluşturma (Next.js + MongoDB)</td><td>12:38</td><td>A</td></tr>
+<tr><td>60</td><td>Next.js API Route ile Kullanıcı Kaydetme ve MongoDB Entegrasyonu</td><td>8:22</td><td>A</td></tr>
+<tr><td>61</td><td>Next.js + NextAuth.js ile Kullanıcı Girişi ve Session Yönetimi</td><td>9:35</td><td>O</td></tr>
+<tr><td>62</td><td>Full Stack Auth: Register ve Login Tek Formda (/register route) Login İşlemi</td><td>3:26</td><td>A</td></tr>
+<tr><td>63</td><td>Kullanıcı Çıkışı (Logout) / Sign Out</td><td>5:40</td><td>O</td></tr>
+<tr><th colspan="4">Bölüm 9: Final Projesi: Kurs ve Kategori Yönetim Sistemi Geliştirme (22 ders, 3:21:50)</th></tr>
+<tr><td>64</td><td>Proje Tanıtımı: Neler Geliştireceğiz?</td><td>2:12</td><td>A</td></tr>
+<tr><td>65</td><td>Navbar Tasarımı</td><td>3:34</td><td>A</td></tr>
+<tr><td>66</td><td>Kategori Modelin Oluşturulması</td><td>3:39</td><td>A</td></tr>
+<tr><td>67</td><td>Kategori Formu Oluşturma</td><td>6:08</td><td>A</td></tr>
+<tr><td>68</td><td>Tailwind CSS ile Form Tasarımı ve Düzenlenmesi</td><td>11:15</td><td>A</td></tr>
+<tr><td>69</td><td>MongoDB'ye Kategori Ekleme</td><td>12:18</td><td>A</td></tr>
+<tr><td>70</td><td>Form Validasyonu ve Hata Yönetimi</td><td>13:23</td><td>A</td></tr>
+<tr><td>71</td><td>isPending Durumuna Göre Buton Devre Dışı Bırakma</td><td>4:41</td><td>O</td></tr>
+<tr><td>72</td><td>Kurs Modeli</td><td>7:06</td><td>A</td></tr>
+<tr><td>73</td><td>Course Componentinin Oluşturulması ve Kategorilerin DB'den Çekilmesi</td><td>8:30</td><td>A</td></tr>
+<tr><td>74</td><td>Kurs Formu Tasarımı ve Validasyonu (Formik/Yup)</td><td>17:53</td><td>A</td></tr>
+<tr><td>75</td><td>React DatePicker ile Tarih Seçimi</td><td>8:43</td><td>A</td></tr>
+<tr><td>76</td><td>Özel Tarih Girdisi (Custom Date Input) Oluşturma</td><td>10:04</td><td>A</td></tr>
+<tr><td>77</td><td>Formik/Yup ile Form Validasyonu</td><td>3:06</td><td>A</td></tr>
+<tr><td>78</td><td>MongoDB'ye Kurs Ekleme</td><td>10:20</td><td>A</td></tr>
+<tr><td>79</td><td>React Toastify ile Başarı ve Hata Mesajları</td><td>5:56</td><td>A</td></tr>
+<tr><td>80</td><td>isPending Durumuna Göre Buton Devre Dışı Bırakma</td><td>2:14</td><td>A</td></tr>
+<tr><td>81</td><td>Kursları DB'den Çekme ve Anasayfada Gösterme</td><td>15:04</td><td>A</td></tr>
+<tr><td>82</td><td>React Masonry CSS ile Kursları Listeleme</td><td>21:27</td><td>A</td></tr>
+<tr><td>83</td><td>Load More ile Kursları Yükleme</td><td>12:43</td><td>A</td></tr>
+<tr><td>84</td><td>Kurs Detaylarını Ekranda Gösterme</td><td>9:16</td><td>A</td></tr>
+<tr><td>85</td><td>Tailwind CSS ile Tek Bir Kurs Sayfası Oluşturma</td><td>12:18</td><td>A</td></tr>
+<tr><th colspan="4">Bölüm 10: Bonus (1 ders, 0:17)</th></tr>
+<tr><td>86</td><td>Bonus</td><td>0:17</td><td>A</td></tr>
+</tbody>
+</table></div>
+</div>
+<p><b>Toplam:</b> 86 ders, 9:52:03 · <b>çekirdek</b> (N1–N2) 28 ders, 2:43:59 (1.5x: 1 sa 49 dk) · <b>O</b> 15 paralel route (5:11) · ücretli seçenekler: 33–36 (14:42), 37–41 (28:08), 48–52 (39:25).</p>
+
+<h3>14.2 Efe Görkem Ümit — Next.JS 15 Komple Eğitim Serisi (YouTube, ücretsiz)</h3>
+<p><a href="https://www.youtube.com/playlist?list=PLaZoPjR0BnOG9z5aJ4zudiL3TmfaBZ2Qm">youtube.com/playlist?list=PLaZoPjR0BnOG9z5aJ4zudiL3TmfaBZ2Qm</a> · 43 video, 13:17:02 · Başlıklar kısaltıldı. Kod Next 15.1 ile yazılmış (repoda <code>next 15.1.6</code>, <code>middleware.ts</code>).</p>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>#</th><th>Konu</th><th>Süre</th><th>Plan</th><th>Kimlik</th></tr></thead>
+<tbody>
+<tr><td>4</td><td>Server side / client side data fetching farkları</td><td>18:40</td><td>N1c·İ</td><td><a href="https://youtu.be/u3ij3JjLYrU">u3ij3JjLYrU</a></td></tr>
+<tr><td>5</td><td>Dark/light tema, font ayarları</td><td>15:05</td><td>O (next/font)</td><td><a href="https://youtu.be/pfnhxqn03b8">pfnhxqn03b8</a></td></tr>
+<tr><td>6</td><td>SEO: metadata yönetimi</td><td>28:06</td><td>O</td><td><a href="https://youtu.be/mO8DS_6otcc">mO8DS_6otcc</a></td></tr>
+<tr><td>14</td><td>VDS sunucusuna deploy</td><td>11:06</td><td>N3c·İ</td><td><a href="https://youtu.be/6ghvezD8QnU">6ghvezD8QnU</a></td></tr>
+<tr><td>21</td><td><code>usePathname</code></td><td>3:44</td><td>N3b·İ</td><td><a href="https://youtu.be/1WJu_xjDNoc">1WJu_xjDNoc</a></td></tr>
+<tr><td>22</td><td><code>useSearchParams</code></td><td>11:31</td><td>N3b·İ</td><td><a href="https://youtu.be/TYzP_ym6jQw">TYzP_ym6jQw</a></td></tr>
+<tr><td>23</td><td>Zod + shadcn Forms</td><td>10:22</td><td>N3b·İ</td><td><a href="https://youtu.be/CbDCxGP2pe4">CbDCxGP2pe4</a></td></tr>
+<tr><td>26</td><td>ORM seçimi: Prisma, Mongoose, TypeORM</td><td>6:46</td><td>O</td><td><a href="https://youtu.be/xbQetnBsQC8">xbQetnBsQC8</a></td></tr>
+<tr><td>27</td><td>Prisma + MongoDB: bağlantı, schema</td><td>12:33</td><td>O</td><td><a href="https://youtu.be/YE1MCFn4e84">YE1MCFn4e84</a></td></tr>
+<tr><td>28</td><td>Schema tanımlama, GET istekleri</td><td>24:02</td><td>O</td><td><a href="https://youtu.be/d_kDoldMvFo">d_kDoldMvFo</a></td></tr>
+<tr><td>29</td><td>Prisma: filtreli GET + useState</td><td>20:24</td><td>O</td><td><a href="https://youtu.be/GIqdqTXEuQw">GIqdqTXEuQw</a></td></tr>
+<tr><td>34</td><td>NextAuth ile güvenli login</td><td>39:44</td><td>O (kavram için)</td><td><a href="https://youtu.be/z5dtHrox_Rc">z5dtHrox_Rc</a></td></tr>
+<tr><td>37</td><td>Clerk ile kimlik doğrulama</td><td>15:22</td><td>O</td><td><a href="https://youtu.be/3y9EghSIpCQ">3y9EghSIpCQ</a></td></tr>
+<tr><th colspan="2">13 video</th><th>3:37:25</th><th colspan="2">Çekirdek (4, 14, 21, 22, 23): 55:23</th></tr>
+</tbody>
+</table></div>
+<p><b>Atla:</b> 1–3 (kurulum karşılaştırmaları, Tailwind v3/v4, 53 dk'lık dosya yapısı), 7–13 (state, Zustand, Redux, diğer deploy'lar), 15–20 (Travel sitesi tasarımı, Swiper, animasyon), 24–25 (Resend, reCAPTCHA), 30–33, 35–36, 38–43 (Zustand ile CRUD, admin paneli, çok dillilik).</p>
+<h3>14.3 Ücretsiz YouTube karşılıkları ve tek videolar</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Kaynak</th><th>Süre</th><th>Plan</th><th>Bağlantı</th></tr></thead>
+<tbody>
+<tr><td>Can Boz, "Next.js 15 Eğitim Serisi" (13 Şub – 12 Mar 2026; = Udemy 1–3. bölümler; başlıkta "15", YouTube kopyasında sürüm görülmedi)</td><td>29 video, ~3:01</td><td>N1a–N2c (dersi adıyla eşle)</td><td><a href="https://www.youtube.com/playlist?list=PLcw25A3PHpnK1oTB344XrWY9qQpZniE8W">youtube.com/playlist?list=PLcw25A3PHpnK1oTB344XrWY9qQpZniE8W</a></td></tr>
+<tr><td>Can Boz, "#20 Next.js 15 useActionState Hook" (serinin 20. videosu = Udemy 24)</td><td>8 dk</td><td>N2b</td><td><a href="https://youtu.be/xR9s0R57owk">xR9s0R57owk</a></td></tr>
+<tr><td>Efe Görkem Ümit, "Next.js 16 Tüm Yenilikler: Proxy, Cache, Prefetching, Background Jobs" (4 Kas 2025; repo <code>next 16.0.1</code>, TS)</td><td>50 dk</td><td>N3a</td><td><a href="https://youtu.be/kmQGACqRi6k">kmQGACqRi6k</a></td></tr>
+<tr><td>Furkan Özay, "Next.js ile Modern Form İşlemleri: Server Actions, useActionState, Zod ve Hook Form" (14 Haz 2025; sürüm doğrulanmadı)</td><td>15 dk</td><td>N2c</td><td><a href="https://youtu.be/Nodm7WDy0rs">Nodm7WDy0rs</a></td></tr>
+<tr><td>Efe Görkem Ümit, "Çok Dilli Blog Uygulaması: Next.js 16, Supabase, Auth" (4 Ara 2025; repo <code>next 16.0.6</code>)</td><td>4:36:00</td><td>O (tam proje)</td><td><a href="https://youtu.be/SgTWxqg2kJ0">SgTWxqg2kJ0</a></td></tr>
+</tbody>
+</table></div>
+
+<h2 id="15-liste-react-native"><span class="h-num">§ 15</span>Video listesi: React Native</h2>
+<p class="ozet">Ana kaynak artık Zafer Ayan "React Native Semester" (15.1): Expo Router, TanStack Query, SecureStore, giriş ve RHF + Zod'u kapsıyor. Görkemli Yazılım'ın 54 videoluk listesi (<b>10 sa 49 dk</b>, SDK 54, React Navigation) ve Efe Görkem Ümit'in 29 videoluk serisi (5 sa 42 dk, SDK 53) isteğe bağlı yedek: temel bileşenleri kısa videolarla görmek için. Eski plandaki "19 video çekirdek" işaretleri <b>O</b>'ya çevrildi; veriler korunuyor.</p>
+
+<h3>15.1 Zafer Ayan — React Native Semester (YouTube, ücretsiz)</h3>
+<p><a href="https://www.youtube.com/playlist?list=PLXwLcWYzZHly8jsPSoy-GOmyP8BRnVZq9">youtube.com/playlist?list=PLXwLcWYzZHly8jsPSoy-GOmyP8BRnVZq9</a> · 15 canlı ders, ~21 sa, her ders 43–106 dk · 29 Ara 2025 – Oca 2026 · kod: <a href="https://github.com/zaferayan/ReactSemester">github.com/zaferayan/ReactSemester</a> (<code>N.Ders/</code> klasörleri; <code>expo ~54.0.30</code>, <code>expo-router ~6.0.21</code>, RN 0.81.5, React 19.1, TS 5.9). Ders başına süre ve ders adları bu kitapçığın kaynaklarında yok.</p>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Ders</th><th>Bilinen konu (kaynak: kurs deposu, Türkçe Eğitimler 2. tur)</th><th>Plan</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Proje Expo Router şablonuyla açılıyor (40. dk'da <code>app/(tabs)/_layout.tsx</code>)</td><td>M1a·İ</td></tr>
+<tr><td>2–4</td><td>Doğrulanmadı: açıklamadaki "Bu derste neler yaptık" listesine bak</td><td>M1b, M1c, M2a·İ</td></tr>
+<tr><td>5</td><td>NativeWind</td><td>M2b·İ</td></tr>
+<tr><td>6</td><td>Doğrulanmadı</td><td>M2c·İ</td></tr>
+<tr><td>7</td><td>Expo Router (12 Oca 2026): dosya tabanlı yönlendirme, <code>_layout.tsx</code>, Stack, Tabs</td><td>M2d·İ</td></tr>
+<tr><td>8</td><td>Doğrulanmadı</td><td>M3a·İ</td></tr>
+<tr><td>9–10</td><td>TanStack Query (10. ders <code>@tanstack/react-query ^5.90.17</code>)</td><td>M3b, M3c·İ</td></tr>
+<tr><td>11–12</td><td>SecureStore, AsyncStorage ile karşılaştırma; 12: <code>expo-secure-store ~15.0.8</code> + Supabase ile giriş</td><td>M3d, M4a·İ</td></tr>
+<tr><td>13</td><td>Doğrulanmadı</td><td>M4b·İ</td></tr>
+<tr><td>14</td><td><code>react-hook-form</code> + <code>zod ^4.3.5</code></td><td>M4c·İ</td></tr>
+<tr><td>Final</td><td>Yapay zekâ ajanıyla uçtan uca uygulama, Expo 55 önizlemesi</td><td>O</td></tr>
+</tbody>
+</table></div>
+
+<h3>15.2 Görkemli Yazılım — 2026 React Native Dersleri (YouTube, ücretsiz)</h3>
+<p><a href="https://www.youtube.com/playlist?list=PL6huaSWRtPK9brdeTetHrDvGdZDDDT4zt">youtube.com/playlist?list=PL6huaSWRtPK9brdeTetHrDvGdZDDDT4zt</a> · 27 Kas 2026'da okundu, 7.106 görüntülenme · Başlıklarda "Mini Profile Screen Projesi" ve "Film Projesi" önekleri kısaltıldı. <b>*</b> Çekirdekteki <code>SafeAreaView</code> RN 0.88 dokümanında kullanımdan kalkmış görünüyor; yerine <code>react-native-safe-area-context</code> kullan.</p>
+<div class="iki-sutun">
+<div class="tablewrap"><table class="data">
+<thead><tr><th>#</th><th>Başlık · kimlik</th><th>Süre</th><th>Plan</th></tr></thead>
+<tbody>
+<tr><th colspan="4">1–11 Giriş ve kurulum (1:31:06)</th></tr>
+<tr><td>1</td><td>Kursa Başlamadan Önce Bilinmesi Gerekenler · <a href="https://youtu.be/mAyhjeaF0K8">mAyhjeaF0K8</a></td><td>5:06</td><td>A</td></tr>
+<tr><td>2</td><td>React Native Nedir · <a href="https://youtu.be/Nse3Gdv9Ag4">Nse3Gdv9Ag4</a></td><td>3:27</td><td>O</td></tr>
+<tr><td>3</td><td>Expo ve CLI Arasındaki Farklar · <a href="https://youtu.be/X4ugRS6TwKg">X4ugRS6TwKg</a></td><td>5:26</td><td>O</td></tr>
+<tr><td>4</td><td>Kurulumlar · <a href="https://youtu.be/rLrcRYV3eVA">rLrcRYV3eVA</a></td><td>15:31</td><td>A</td></tr>
+<tr><td>5</td><td>Proje Oluşturma · <a href="https://youtu.be/K7EesaMrY00">K7EesaMrY00</a></td><td>12:15</td><td>O</td></tr>
+<tr><td>6</td><td>Gerçek Android Cihaz ile Çalışmak · <a href="https://youtu.be/ZqnOuibbWKM">ZqnOuibbWKM</a></td><td>3:56</td><td>O</td></tr>
+<tr><td>7</td><td>Gerçek iOS Cihaz ile Çalışmak · <a href="https://youtu.be/U_z7Kq33mZ8">U_z7Kq33mZ8</a></td><td>2:31</td><td>O</td></tr>
+<tr><td>8</td><td>Android Emulator · <a href="https://youtu.be/StJbp3yt0jM">StJbp3yt0jM</a></td><td>16:58</td><td>A</td></tr>
+<tr><td>9</td><td>iOS Simulator · <a href="https://youtu.be/9nz2CqWzgvY">9nz2CqWzgvY</a></td><td>8:05</td><td>A</td></tr>
+<tr><td>10</td><td>Kaynak Kodlar · <a href="https://youtu.be/C2JLd6FCjhE">C2JLd6FCjhE</a></td><td>4:08</td><td>A</td></tr>
+<tr><td>11</td><td>Başlangıç Kodlarını İnceleyelim · <a href="https://youtu.be/KjckAgsI33U">KjckAgsI33U</a></td><td>13:43</td><td>O</td></tr>
+<tr><th colspan="4">12–24 Temel bileşenler (1:15:46)</th></tr>
+<tr><td>12</td><td>SafeAreaView · <a href="https://youtu.be/tRxuOGGmQyY">tRxuOGGmQyY</a></td><td>8:19</td><td>O</td></tr>
+<tr><td>13</td><td>Text Kullanımı · <a href="https://youtu.be/Y-vATm7N61Y">Y-vATm7N61Y</a></td><td>6:07</td><td>O</td></tr>
+<tr><td>14</td><td>Image Kullanımı · <a href="https://youtu.be/1yrzKZk-B3M">1yrzKZk-B3M</a></td><td>5:54</td><td>O</td></tr>
+<tr><td>15</td><td>Button Kullanımı · <a href="https://youtu.be/379zjw9IVDE">379zjw9IVDE</a></td><td>5:00</td><td>O</td></tr>
+<tr><td>16</td><td>Pressable &amp; Touchable Kullanımı · <a href="https://youtu.be/svhPDABntsU">svhPDABntsU</a></td><td>5:28</td><td>O</td></tr>
+<tr><td>17</td><td>ScrollView Kullanımı · <a href="https://youtu.be/7cXLafFSNiQ">7cXLafFSNiQ</a></td><td>4:12</td><td>O</td></tr>
+<tr><td>18</td><td>ActivityIndicator Kullanımı · <a href="https://youtu.be/JsI8CVKom9U">JsI8CVKom9U</a></td><td>2:39</td><td>O</td></tr>
+<tr><td>19</td><td>ImageBackground Kullanımı · <a href="https://youtu.be/n9SVhbqHVTc">n9SVhbqHVTc</a></td><td>4:15</td><td>A</td></tr>
+<tr><td>20</td><td>TextInput Kullanımı · <a href="https://youtu.be/xMlgYEQ37z8">xMlgYEQ37z8</a></td><td>13:38</td><td>O</td></tr>
+<tr><td>21</td><td>Dimensions Kullanımı · <a href="https://youtu.be/9xqtB_FSZFs">9xqtB_FSZFs</a></td><td>6:32</td><td>O</td></tr>
+<tr><td>22</td><td>React Native Size Matters · <a href="https://youtu.be/V6Y7BQxtHZk">V6Y7BQxtHZk</a></td><td>5:22</td><td>A</td></tr>
+<tr><td>23</td><td>Modal Kullanımı · <a href="https://youtu.be/wWD1RMdNneg">wWD1RMdNneg</a></td><td>5:17</td><td>O</td></tr>
+<tr><td>24</td><td>Expo Icons · <a href="https://youtu.be/UTQHNPQId0Y">UTQHNPQId0Y</a></td><td>3:03</td><td>O</td></tr>
+<tr><th colspan="4">25–32 Mini Profile projesi (1:19:26)</th></tr>
+<tr><td>25</td><td>Mini Profile: Tanıtımı · <a href="https://youtu.be/d6hQSHGU6q8">d6hQSHGU6q8</a></td><td>1:58</td><td>A</td></tr>
+<tr><td>26</td><td>Mini Profile: Kurulumlar · <a href="https://youtu.be/JpORItUTYfI">JpORItUTYfI</a></td><td>7:42</td><td>A</td></tr>
+<tr><td>27</td><td>Mini Profile: Ekran Tasarımı · <a href="https://youtu.be/xN2--WApxjs">xN2--WApxjs</a></td><td>11:06</td><td>O</td></tr>
+<tr><td>28</td><td>Mini Profile: Profil Kartı · <a href="https://youtu.be/NztwV7AckqE">NztwV7AckqE</a></td><td>20:16</td><td>O</td></tr>
+<tr><td>29</td><td>Mini Profile: TypeScript · <a href="https://youtu.be/4_IwVmBx0Gs">4_IwVmBx0Gs</a></td><td>8:31</td><td>O</td></tr>
+<tr><td>30</td><td>Mini Profile: Favoriler · <a href="https://youtu.be/rBjGn2-xRC8">rBjGn2-xRC8</a></td><td>9:04</td><td>A</td></tr>
+<tr><td>31</td><td>Mini Profile: Buttonlar · <a href="https://youtu.be/P9scR4mCThk">P9scR4mCThk</a></td><td>10:31</td><td>A</td></tr>
+<tr><td>32</td><td>Mini Profile: Modal · <a href="https://youtu.be/TtsW-TcS6n8">TtsW-TcS6n8</a></td><td>10:18</td><td>A</td></tr>
+<tr><th colspan="4">33–38 Navigation (React Navigation) (54:40)</th></tr>
+<tr><td>33</td><td>Navigation Giriş · <a href="https://youtu.be/-0dVtwRMpvw">-0dVtwRMpvw</a></td><td>6:17</td><td>O</td></tr>
+<tr><td>34</td><td>Stack Navigation · <a href="https://youtu.be/hO5yL8JBWhM">hO5yL8JBWhM</a></td><td>22:25</td><td>O</td></tr>
+<tr><td>35</td><td>Animation &amp; Screen Options · <a href="https://youtu.be/wv2YxG9jpz0">wv2YxG9jpz0</a></td><td>4:35</td><td>O</td></tr>
+<tr><td>36</td><td>useRoute Kullanımı · <a href="https://youtu.be/n0YDK3SEX0E">n0YDK3SEX0E</a></td><td>4:46</td><td>O</td></tr>
+<tr><td>37</td><td>BottomTabs Kullanımı · <a href="https://youtu.be/-lRZ87dGDXY">-lRZ87dGDXY</a></td><td>6:42</td><td>O</td></tr>
+<tr><td>38</td><td>BottomTabs Options · <a href="https://youtu.be/4CalW7COagA">4CalW7COagA</a></td><td>9:55</td><td>O</td></tr>
+<tr><th colspan="4">39–54 Film projesi (5:48:01)</th></tr>
+<tr><td>39</td><td>Film: Tanıtım · <a href="https://youtu.be/gTpWTNDSwsY">gTpWTNDSwsY</a></td><td>6:19</td><td>A</td></tr>
+<tr><td>40</td><td>Film: Kurulumlar · <a href="https://youtu.be/IAboTFjTthE">IAboTFjTthE</a></td><td>6:27</td><td>A</td></tr>
+<tr><td>41</td><td>Film: Navigation · <a href="https://youtu.be/NEPXrpZ-PRQ">NEPXrpZ-PRQ</a></td><td>6:02</td><td>A</td></tr>
+<tr><td>42</td><td>Film: Navigation Style · <a href="https://youtu.be/sA8ktV4frVc">sA8ktV4frVc</a></td><td>17:44</td><td>A</td></tr>
+<tr><td>43</td><td>Film: Api · <a href="https://youtu.be/_wPj26R7OhE">_wPj26R7OhE</a></td><td>8:19</td><td>O</td></tr>
+<tr><td>44</td><td>Film: Search Container · <a href="https://youtu.be/Ez9ciQrR9Bk">Ez9ciQrR9Bk</a></td><td>16:16</td><td>A</td></tr>
+<tr><td>45</td><td>Film: Fetching Movies · <a href="https://youtu.be/m18fS3r9uvs">m18fS3r9uvs</a></td><td>14:33</td><td>O</td></tr>
+<tr><td>46</td><td>Film: Movie Card · <a href="https://youtu.be/gGncG2Uf45I">gGncG2Uf45I</a></td><td>13:02</td><td>A</td></tr>
+<tr><td>47</td><td>Film: Rendering Movie Cards · <a href="https://youtu.be/_PLdUAzZtco">_PLdUAzZtco</a></td><td>25:06</td><td>O</td></tr>
+<tr><td>48</td><td>Film: Loading &amp; Error Handling · <a href="https://youtu.be/-c2tt8zTxOE">-c2tt8zTxOE</a></td><td>16:12</td><td>O</td></tr>
+<tr><td>49</td><td>Film: Pagination · <a href="https://youtu.be/7eP8ltdmmiQ">7eP8ltdmmiQ</a></td><td>44:45</td><td>A</td></tr>
+<tr><td>50</td><td>Film: Categories · <a href="https://youtu.be/M7u5RyrJmnY">M7u5RyrJmnY</a></td><td>38:15</td><td>A</td></tr>
+<tr><td>51</td><td>Film: Fetching Movie Details · <a href="https://youtu.be/u4Yv_yG-dKA">u4Yv_yG-dKA</a></td><td>21:35</td><td>O</td></tr>
+<tr><td>52</td><td>Film: Movie Details Screen · <a href="https://youtu.be/zPeWYK1iooc">zPeWYK1iooc</a></td><td>1:03:43</td><td>A</td></tr>
+<tr><td>53</td><td>Film: Movie AsyncStorage Helper Functions · <a href="https://youtu.be/YT4-PQb-Jfc">YT4-PQb-Jfc</a></td><td>21:23</td><td>O</td></tr>
+<tr><td>54</td><td>Film: Saved · <a href="https://youtu.be/UTHODXuiTqo">UTHODXuiTqo</a></td><td>28:20</td><td>A</td></tr>
+</tbody>
+</table></div>
+</div>
+<p><b>Toplam:</b> 54 video, 10:48:59 · eski planın çekirdeği 19 video, 2:42:34 (artık O) · temel bileşenler bölümü 12–24: 1:15:46.</p>
+
+<h3>15.3 Efe Görkem Ümit — React Native | Baştan Sona Eğitim Serisi (YouTube, ücretsiz)</h3>
+<p><a href="https://www.youtube.com/playlist?list=PLaZoPjR0BnOEKYbXf7T6Ntz_z8Es263PE">youtube.com/playlist?list=PLaZoPjR0BnOEKYbXf7T6Ntz_z8Es263PE</a> · 29 video, 5:42:05 · Expo SDK 53 (seride açılan projenin deposunda <code>expo ~53.0.9</code>; Haz–Tem 2025). Listede son üç videonun sırası karışık: Part 28 (Sentry) ve Part 29 (EAS) önce, Part 27 (Async Storage) en sonda.</p>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>Part</th><th>Konu</th><th>Süre</th><th>Plan</th><th>Kimlik</th></tr></thead>
+<tbody>
+<tr><td>3</td><td>View, Text ile arayüz</td><td>5:23</td><td>O</td><td><a href="https://youtu.be/DLZ94Xd1asA">DLZ94Xd1asA</a></td></tr>
+<tr><td>4</td><td>StyleSheet ile stil ve düzen</td><td>4:20</td><td>O</td><td><a href="https://youtu.be/rBIZeEopqKo">rBIZeEopqKo</a></td></tr>
+<tr><td>8</td><td>Birden fazla stili birleştirme</td><td>3:35</td><td>O</td><td><a href="https://youtu.be/Jeiyvxk-Q7U">Jeiyvxk-Q7U</a></td></tr>
+<tr><td>12</td><td>FlatList ile performanslı listeler</td><td>4:49</td><td>O</td><td><a href="https://youtu.be/XE0wmRfFNJA">XE0wmRfFNJA</a></td></tr>
+<tr><td>17</td><td>NativeWind ve Tailwind CSS kurulumu</td><td>9:28</td><td>O</td><td><a href="https://youtu.be/zTmADXBtF1g">zTmADXBtF1g</a></td></tr>
+<tr><td>29</td><td>Proje build süreci 2: EAS</td><td>8:13</td><td>O</td><td><a href="https://youtu.be/S1b8QSQIGOY">S1b8QSQIGOY</a></td></tr>
+<tr><th colspan="2">6 video</th><th>35:48</th><th colspan="2"></th></tr>
+</tbody>
+</table></div>
+<p><b>Atla:</b> Part 1–2 (ortam, yeni proje), 5–7 ve 9–11 (ölçüler, buton, görsel, Alert, ScrollView: Görkemli'de var), 13–16 ve 18–26 (hook ve bileşen tekrarları, ikonlar, tsc, React Navigation, e-ticaret projesi, Redux sepeti), Part 27 (Async Storage) ve 28 (Sentry).</p>
+
+<p class="grup-baslik">Notlar</p>
+
+<h2 id="16-dogrulama"><span class="h-num">§ 16</span>Doğrulama notları ve açık noktalar</h2>
+<p class="ozet">Plan 27 Kas 2026'da "React / Next.js / React Native videodan" kararına göre yeniden düzenlendi. Video listeleri ve süreler Türkçe Eğitimler raporundan ve bu kitapçığın 13–15. bölümlerinden (YouTube oynatma listeleri, Udemy'nin herkese açık müfredat API'si, BTK'nın herkese açık kurs sayfaları; 27 Kas 2026) alındı; videolar izlenmedi. Sürümler resmî dokümanlarla tutarlı: React 19.3, Next.js 16.4 (dokümanda 16.4.6), React Native 0.88, Expo SDK 58, TypeScript 7.0.2. 1.5x değerleri gerçek sürelerden hesaplandı; okuma ve alıştırma süreleri ayrılmış bloktur.</p>
+
+<h3>16.1 Resmî kaynaktan doğrulananlar</h3>
+<div class="tablewrap"><table class="data">
+<thead><tr><th>İddia</th><th>Kaynak (okuma: 27 Kas 2026)</th></tr></thead>
+<tbody>
+<tr><td>Yeni App Router projesinde Cache Components ve Partial Prefetching açık geliyor. Önbelleksiz okuma ya da <code>cookies()</code>/<code>params</code> erişimi <code>&lt;Suspense&gt;</code> ister, yoksa "blocking-route" uyarısı çıkar.</td><td>nextjs.org/docs/app/getting-started/caching (son güncelleme 18 Kas 2026); yerel iskeletteki <code>next.config.ts</code></td></tr>
+<tr><td><code>updateTag</code> yalnız Server Action'da kullanılır; <code>revalidateTag(tag, 'max')</code> önerilir; <code>refresh()</code> etiketli veriyi tazelemez.</td><td>nextjs.org/docs/app/getting-started/revalidating (18 Kas 2026), nextjs.org/docs/app/getting-started/mutating-data (15 Eki 2026)</td></tr>
+<tr><td>Server Function'lar doğrudan POST isteğiyle çağrılabilir, bu yüzden her birinde yetki kontrolü gerekir.</td><td>nextjs.org/docs/app/getting-started/mutating-data</td></tr>
+<tr><td><code>next dev</code> varsayılan olarak hostname 0.0.0.0 ve port 3000 kullanır; build çıktısında ○ statik, ƒ dinamik demektir.</td><td>nextjs.org/docs/app/api-reference/cli/next (15 Eki 2026)</td></tr>
+<tr><td><code>EXPO_PUBLIC_</code> değişkenleri derlemede koda gömülür ve derlenmiş uygulamada düz metin olarak görünür.</td><td>docs.expo.dev/guides/environment-variables</td></tr>
+<tr><td>Fiziksel iPhone'da Expo Go, Expo CLI ile aynı Expo hesabına giriş ister. Dokümanda Android için böyle bir şart yazmıyor.</td><td>docs.expo.dev/get-started/start-developing</td></tr>
+<tr><td><code>Stack.Protected</code> bir <code>guard</code> alır; <code>redirectTo</code> SDK 58 ve sonrasında var.</td><td>docs.expo.dev/router/advanced/protected (26 Kas 2026)</td></tr>
+<tr><td><code>useLocalSearchParams</code> o ekranın parametrelerini verir, <code>useGlobalSearchParams</code> ise genel URL'yi.</td><td>docs.expo.dev/router/reference/url-parameters</td></tr>
+<tr><td>RN çekirdeğindeki <code>SafeAreaView</code> 0.88 dokümanında kullanımdan kalkmış olarak işaretli.</td><td>reactnative.dev/docs/safeareaview</td></tr>
+<tr><td><code>reset-project</code> örneği <code>example/</code> klasörüne taşır, yeni <code>src/app/index.tsx</code> ve <code>_layout.tsx</code> (Stack) oluşturur.</td><td>Yerel iskelet: <code>ReactNative/ilk-proje/scripts/reset-project.js</code></td></tr>
+<tr><td>tr.react.dev "Öğren" sayfaları (TypeScript, Efektler, Ref, Context, Reducer, Özel Hook'lar dahil) Türkçe. tr.javascript.info ise kısmen Türkçe: async/await ve destructuring sayfaları İngilizce kalmış.</td><td>Sayfaların içeriğine bakıldı</td></tr>
+<tr><td>Bu kitapçıktaki bağlantıların hepsi açıldı: 108 YouTube videosu ve 6 oynatma listesi açılıyor; başlık, kanal ve süre tablolardakiyle tutuyor (fark en çok 1 sn). Arin'in 7 videosu gömülü oynatmaya kapalı, YouTube'da açılıyor. Enes Bayram 41–44 toplamı ~1 sa 26 dk (13:35 + 11:52 + ~25 + ~35 dk; tabloda "~1,5 sa"). Doküman, BTK ve GitHub bağlantıları HTTP 200. Udemy sayfası otomatik isteğe 403 veriyor, bu yüzden oradan doğrulanamadı.</td><td>27 Kas 2026 bağlantı denetimi (2. sürüm)</td></tr>
+<tr><td>Bölüm 5–7'deki dört kod parçası (hasta listesi, sıra ekranı, Server Action, Expo ekranı), ilgili iskeletin paketleriyle (React 19.3, Next 16.4.6, RN 0.88) <code>tsc --strict</code> denetiminden hatasız geçti. Bölüm 4'teki kısa CSS/JS parçaları derlenmedi.</td><td>Geçici klasörde denendi (ilk sürüm)</td></tr>
+</tbody>
+</table></div>
+
+<h3>16.2 Doğrulanmadı</h3>
+<ul>
+<li>Ders başına süreler: Koray Aslan CSS (yalnız "mutlaka" setinin toplamı ~3,5 sa), Koray HTML (yalnız 9 ve 11), PROTOTURK günleri (9–95 dk), Arin "JS Karmaşası", Gökhun Yayla, Zafer Ayan RN Semester (43–106 dk). Bu yüzden ilgili gün satırlarında süre yerine ders numarası var.</li>
+<li>Pekcan'ın 24 videosunun üçe bölünmesi ve Koray CSS ders numarası ↔ konu eşlemesi (ders adlarıyla tek tek karşılaştırılmadı).</li>
+<li>Can Boz YouTube serisi (29 video) ↔ Udemy 1–32 eşlemesi: hangi üç dersin YouTube'da olmadığı ve YouTube kopyasındaki Next sürümü.</li>
+<li>Zafer Ayan RN Semester 2, 3, 4, 6, 8 ve 13. derslerin konusu; EAS'ın seride anlatılıp anlatılmadığı.</li>
+<li>Arin 18'de <code>useEffect</code> temizliği anlatılıyor mu (plan tr.react.dev'e yönlendiriyor).</li>
+<li>BTK derslerinin süreleri (giriş gerekiyor).</li>
+<li>Expo Go'nun Android'de de hesap istediği (doküman bu şartı yalnız iPhone için yazıyor).</li>
+<li>Yoğun yolda React Native günlerinin 6–8 saate sığması: dersler 43–106 dk olduğundan 4 derslik gün 1x'te 7 saati aşabilir.</li>
+</ul>
+
+      </div>
+
+    </div>
+  </main>
+</div>
+
+<script src="../../../assets/app.js"></script>
+</body>
+</html>
