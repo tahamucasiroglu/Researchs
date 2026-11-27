@@ -12,7 +12,7 @@
 6. [Diğer Yapılar](06-diger-yapilar/) — Artikeller, edatlar, gerund-infinitive, karşılaştırma, sayılabilirlik, phrasal verbs ve yazılım İngilizcesi eki.
 7. [Çalışma Yol Haritası](07-yol-haritasi/) — Konuların hangi sırayla çalışılacağı, dört beceri teknikleri, CEFR seviyeleri, kaynak türleri ve ilerlemeyi ölçme.
 8. [Defter Çalışma Rehberi](08-defter-calisma/) — Aynı konuları deftere yazarak çalışmak için 34 sayfalık rehber: her konuda formül kutusu, sık hatalar, karıştırılan çiftler ve cevapları gizli alıştırma; tek sayfa özet ve 4/8 haftalık plan.
-9. [Çalışma Kitabı](09-calisma-kitabi/) — Tek sayfada uçtan uca kitap: Türkçe dil bilgisi köprüsü, İngilizce dil bilgisi, kelime listeleri (genel, yazılım, sağlık, iş görüşmesi), seviye testi ve alıştırma bankası, görüşme İngilizcesi, 4 haftalık plan.
+9. [Çalışma Kitabı](09-calisma-kitabi/) — Tek sayfada uçtan uca kitap (71 bölüm): Türkçe dil bilgisi köprüsü, telaffuz, İngilizce dil bilgisi, örnek cümleli kelime listeleri (genel, yazılım, sağlık, iş görüşmesi), seviye testi ve alıştırma bankası, görüşme İngilizcesi, cümle kurma atölyesi, 28 günlük plan.
 
 HTML anlatım: [index.html](index.html) — yerelde tarayıcıda açılır.
 

@@ -6,6 +6,7 @@ Ne zaman ne çalıştığımın kısa kaydı. Tarihler, çalışmanın yapıldı
 
 ## Kasım 2026
 
+- **27.11.2026** — İngilizce çalışma kitabı güncellendi (56 → 71 bölüm): telaffuz temelleri, 13 yeni dil bilgisi ek bölümü, kelime listelerinde her kelimeye örnek cümle, cümle kurma atölyesi ve alıştırmaları → [Ingilizce/09-calisma-kitabi](Dil/Ingilizce/09-calisma-kitabi/)
 - **27–28.11.2026** — Web temelleri: HTML, CSS, JavaScript, TypeScript için canlı örnekli kitapçık (41 bölüm, 228 çalıştırılabilir örnek); HTML'den React Native'e çalışma planı (yoğun 18 gün / normal 53 gün); Türkçe eğitimler karşılaştırmasına HTML/CSS ve JS/TS eklendi; soru ve kelime kartlı prova uygulaması → [JavaScript-TypeScript](Programlama/JavaScript-TypeScript/)
 - **27.11.2026** — Repolar: Instagram gönderilerinden 13 yeni kayıt (SocketSweep, OmniGet, Prism, Quiet.md, BLA, CrossDesk, Exact, shirudo, Motion Capture, klad, unslop-anything, Garage, KuroCat); 2 yeni kategori (Masaüstü Araçları, Uygulama Çatıları); her kayıt resmî README ve lisans dosyasından doğrulandı → [Repolar](Repolar/)
 - **26.11.2026** — İngilizce: Türkçe anlatımlı çalışma kitabı (Türkçe dil bilgisi köprüsü, İngilizce dil bilgisi, kelime listeleri, alıştırma bankası, görüşme İngilizcesi, 4 haftalık plan; 56 bölüm) → [Ingilizce/09-calisma-kitabi](Dil/Ingilizce/09-calisma-kitabi/)
