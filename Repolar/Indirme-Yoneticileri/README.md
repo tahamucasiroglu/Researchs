@@ -10,6 +10,8 @@ Dosyaları parçalı ve sürdürülebilir indiren, video sayfalarından ve canl�
 | [Ghost Downloader 3](ghost-downloader-3.md) | HTTP, torrent, FTP, eD2k, M3U8/DASH, YouTube; Windows/macOS/Linux/Android. | GPL-3.0 | Ücretsiz | 24.11.2026 |
 | [N_m3u8DL-RE](n-m3u8dl-re.md) | HLS/DASH/MSS akışlarını iz seçerek indiren, canlı kayıt yapan .NET komut satırı aracı. | MIT | Ücretsiz | 24.11.2026 |
 | [Streamlink](streamlink.md) | Canlı yayın akışını çözüp oynatıcıya ya da dosyaya aktaran eklentili araç; Kick için tarayıcı ister. | BSD-2-Clause | Ücretsiz | 24.11.2026 |
+| [OmniGet](omniget.md) | Video, ses, galeri, torrent ve kendi hesabınla erişebildiğin kursları indiren Rust + Tauri masaüstü programı; aynı zamanda kodlama ajanlarına indirme, dosya ve hesap araçları açan yerel MCP sunucusu. | GPL-3.0 | Ücretsiz | 27.11.2026 |
+| [Prism](prism.md) | Dosyayı en çok 32 paralel bağlantıyla indirip yarıda kalınca kaldığı yerden sürdüren, video, torrent ve Hugging Face modeli de indiren Rust + Tauri masaüstü indirme yöneticisi (Windows, macOS, Linux). | MIT | Ücretsiz | 27.11.2026 |
 
 ## İlgili konular
 

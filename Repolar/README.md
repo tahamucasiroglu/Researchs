@@ -27,21 +27,23 @@ Karşılaşılan açık kaynak depoların ve araçların **kategorili, repo repo
 | [Video Üretimi](Video-Uretimi/) | Kodla video, yapay zekâ ajanıyla animasyon ve reklam üretimi, video modelleri: Remotion Agent Skills, raea, ReelMimic, Starpop, rea-video, MiniMax H3, VideoTurko, FreeVideo, Higgsfield. |
 | [Klip Üretimi](Klip-Uretimi/) | Uzun videodan / yayından dikey shorts çıkaran araçlar: OpenShorts, SupoClip, Cutawan, Clips Kitty, SPclips, Void Studio. |
 | [Altyazı](Altyazi/) | Altyazı zamanlama ve eşitleme: FFsubsync. |
-| [İndirme Yöneticileri](Indirme-Yoneticileri/) | Dosya, video, torrent ve canlı akış indiricileri: Mister Download Manager, Ghost Downloader 3, N_m3u8DL-RE, Streamlink. |
+| [İndirme Yöneticileri](Indirme-Yoneticileri/) | Dosya, video, torrent ve canlı akış indiricileri: Mister Download Manager, Ghost Downloader 3, N_m3u8DL-RE, Streamlink, OmniGet, Prism. |
 | [Ses Hizalama](Ses-Hizalama/) | Birden çok kaydı sesinden eşitleme: audalign, syncstart, audio-offset-finder. |
 | [Arayüz ve Tasarım Sistemleri](Arayuz-Tasarim-Sistemleri/) | Hazır arayüz bileşen kütüphaneleri: Astryx. |
-| [Güvenlik](Guvenlik/) | Sızma testi ve güvenlik otomasyonu: Pentest Agent Suite. |
-| [Not ve Bilgi Yönetimi](Not-ve-Bilgi-Yonetimi/) | Notları bağlantılı bilgi tabanına çeviren araçlar: claude-obsidian. |
+| [Güvenlik](Guvenlik/) | Sızma testi, güvenlik otomasyonu, çalışan sistemi yamalama ve tersine mühendisliğe karşı sertleştirme: Pentest Agent Suite, BLA, shirudo. |
+| [Not ve Bilgi Yönetimi](Not-ve-Bilgi-Yonetimi/) | Not uygulamaları ve notları bağlantılı bilgi tabanına çeviren araçlar: claude-obsidian, Quiet.md. |
 | [3B Grafik](3B-Grafik/) | 3B motorlar ve sahne üretimi: Crucible, Estella. |
 | [Harita Verisi](Harita-Verisi/) | Harita ve tarihî sınır veri setleri: Cliopatria, historical-basemaps. |
 | [Yerel Model Çalıştırma](Yerel-Model-Calistirma/) | Dil, görsel ve video modellerini kendi bilgisayarında çalıştıran motorlar: stable-diffusion.cpp, freeimage-local, FreeToken, Edge0, colibri. |
 | [Yeşil Ekran ve Maskeleme](Yesil-Ekran-ve-Maskeleme/) | Chroma key, bölütleme ve matting: SAM 2, BiRefNet, rembg, RobustVideoMatting, MatAnyone, ffmpeg süzgeçleri, Murdoink, CapCut. |
 | [Sosyal Medya Paylaşımı](Paylasim/) | Çok platforma zamanlı paylaşım: Postiz. |
-| [Ajan Araçları](Ajan-Araclari/) | Kodlama ajanlarına yeni yetenek kazandıran araçlar: phone-harness. |
-| [Bulut Altyapı](Bulut-Altyapi/) | Saatlik GPU kiralama ve kalıcı disk: RunPod. |
-| [Ağ Araçları](Ag-Araclari/) | P2P dosya aktarımı ve DPI engeli atlatma: AlterSend, zapret. |
+| [Ajan Araçları](Ajan-Araclari/) | Kodlama ajanlarına yeni yetenek kazandıran araçlar: phone-harness, klad, unslop-anything. |
+| [Bulut Altyapı](Bulut-Altyapi/) | Saatlik GPU kiralama, kalıcı disk ve kendi sunucunda S3 uyumlu nesne deposu: RunPod, Garage. |
+| [Ağ Araçları](Ag-Araclari/) | P2P dosya aktarımı, DPI engeli atlatma ve uzak masaüstü: AlterSend, zapret, CrossDesk. |
 | [Finans](Finans/) | Piyasa takip panelleri: OpenTerminal. |
 | [Sağlık ve Spor](Saglik-ve-Spor/) | Antrenman takibi: openGym. |
+| [Masaüstü Araçları](Masaustu-Araclari/) | Küçük masaüstü yardımcıları (telefon depolama analizi, ekran kaydı, masaüstü süsü): SocketSweep, Motion Capture, KuroCat. |
+| [Uygulama Çatıları](Uygulama-Catilari/) | Tek koddan çok platforma uygulama çatıları: Exact. |
 
 ## Tüm kayıtlar
 
@@ -97,6 +99,19 @@ Karşılaşılan açık kaynak depoların ve araçların **kategorili, repo repo
 | [zapret](Ag-Araclari/zapret.md) | Ağ Araçları | MIT | Ücretsiz | 25.11.2026 |
 | [OpenTerminal](Finans/openterminal.md) | Finans | MIT | Ücretsiz | 25.11.2026 |
 | [openGym](Saglik-ve-Spor/opengym.md) | Sağlık ve Spor | AGPL-3.0 | Ücretsiz | 25.11.2026 |
+| [SocketSweep](Masaustu-Araclari/socketsweep.md) | Masaüstü Araçları | GPL-3.0 | Ücretsiz | 27.11.2026 |
+| [OmniGet](Indirme-Yoneticileri/omniget.md) | İndirme Yöneticileri | GPL-3.0 | Ücretsiz | 27.11.2026 |
+| [Prism](Indirme-Yoneticileri/prism.md) | İndirme Yöneticileri | MIT | Ücretsiz | 27.11.2026 |
+| [Quiet.md](Not-ve-Bilgi-Yonetimi/quiet-md.md) | Not ve Bilgi Yönetimi | MIT (ikonlar ve ad hariç) | Ücretsiz | 27.11.2026 |
+| [BLA](Guvenlik/bla.md) | Güvenlik | MIT | Ücretsiz | 27.11.2026 |
+| [CrossDesk](Ag-Araclari/crossdesk.md) | Ağ Araçları | GPL-3.0-only | Ücretsiz | 27.11.2026 |
+| [Exact](Uygulama-Catilari/exact.md) | Uygulama Çatıları | MIT | Ücretsiz | 27.11.2026 |
+| [shirudo](Guvenlik/shirudo.md) | Güvenlik | BSD-2-Clause | Ücretsiz | 27.11.2026 |
+| [Motion Capture](Masaustu-Araclari/motion-capture.md) | Masaüstü Araçları | MIT | Ücretsiz | 27.11.2026 |
+| [klad](Ajan-Araclari/klad.md) | Ajan Araçları | PolyForm Internal Use (açık kaynak değil) | Kişisel kullanım ücretsiz / büyük şirkete ücretli | 27.11.2026 |
+| [unslop-anything](Ajan-Araclari/unslop-anything.md) | Ajan Araçları | MIT | Ücretsiz | 27.11.2026 |
+| [Garage](Bulut-Altyapi/garage.md) | Bulut Altyapı | AGPL-3.0 | Ücretsiz | 27.11.2026 |
+| [KuroCat](Masaustu-Araclari/kurocat.md) | Masaüstü Araçları | MIT | Ücretsiz | 27.11.2026 |
 
 ## İlgili bölümler
 

@@ -6,6 +6,7 @@ Ne zaman ne çalıştığımın kısa kaydı. Tarihler, çalışmanın yapıldı
 
 ## Kasım 2026
 
+- **27.11.2026** — Repolar: Instagram gönderilerinden 13 yeni kayıt (SocketSweep, OmniGet, Prism, Quiet.md, BLA, CrossDesk, Exact, shirudo, Motion Capture, klad, unslop-anything, Garage, KuroCat); 2 yeni kategori (Masaüstü Araçları, Uygulama Çatıları); her kayıt resmî README ve lisans dosyasından doğrulandı → [Repolar](Repolar/)
 - **26.11.2026** — İngilizce: Türkçe anlatımlı çalışma kitabı (Türkçe dil bilgisi köprüsü, İngilizce dil bilgisi, kelime listeleri, alıştırma bankası, görüşme İngilizcesi, 4 haftalık plan; 56 bölüm) → [Ingilizce/09-calisma-kitabi](Dil/Ingilizce/09-calisma-kitabi/)
 - **26.11.2026** — React · Next.js · React Native çalışması: yol haritası ve anahtar kelimeler, Türkçe eğitim karşılaştırması, kurulum / ilk projeler / yayınlama, kütüphane seçimi (resmî kaynaklardan doğrulanmış araştırma) → [JavaScript-TypeScript](Programlama/JavaScript-TypeScript/)
 - **25.11.2026** — Repolar: X ve Instagram gönderilerinden 28 yeni kayıt (yerel video/görsel/dil modeli motorları, MiniMax H3 lisans incelemesi, rea-video, yeşil ekran ve maskeleme araçları, Postiz, phone-harness, Estella, RunPod, SPclips, Void Studio ve konu dışı birkaç depo); 8 yeni kategori (Yerel Model Çalıştırma, Yeşil Ekran ve Maskeleme, Sosyal Medya Paylaşımı, Ajan Araçları, Bulut Altyapı, Ağ Araçları, Finans, Sağlık ve Spor); OpenShorts, SupoClip, Cutawan, Clips Kitty ve Pentest Agent Suite kayıtlarına güncel notlar → [Repolar](Repolar/)
