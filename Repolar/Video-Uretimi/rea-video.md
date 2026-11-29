@@ -48,7 +48,7 @@ Konseptten ya da referans videodan video üreten araçlar için çekim listesi, 
 
 ## Keşif kaynağı
 
-X gönderisi (@yigitguldall), 04.11.2026; 25.11.2026'da okundu.
+X gönderisi (@yigitguldall), 04.11.2026; 25.11.2026'da okundu. Aynı gönderi 29.11.2026'da yeniden görüldü (kayıt yeniden doğrulanmadı).
 
 ## Kaynaklar
 

@@ -64,26 +64,29 @@ Karşılaşılan açık kaynak depoların ve araçların kategorili, repo repo k
 
 | Kategori | Açıklama |
 |---|---|
-| [Video Üretimi](Repolar/Video-Uretimi/) | Kodla video, yapay zekâ ile animasyon / reklam üretimi ve video modelleri: Remotion Agent Skills, raea, ReelMimic, Starpop, rea-video, MiniMax H3, VideoTurko, FreeVideo, Higgsfield. |
+| [Video Üretimi](Repolar/Video-Uretimi/) | Kodla video, yapay zekâ ile animasyon / reklam üretimi ve video modelleri: Remotion Agent Skills, raea, ReelMimic, Starpop, rea-video, MiniMax H3, VideoTurko, FreeVideo, Higgsfield, cinecode, OpenMotion, H3-Tiny. |
 | [Klip Üretimi](Repolar/Klip-Uretimi/) | Uzun videodan dikey shorts çıkaran araçlar: OpenShorts, SupoClip, Cutawan, Clips Kitty, SPclips, Void Studio. |
 | [Altyazı](Repolar/Altyazi/) | Altyazı zaman eşitleme: FFsubsync. |
 | [İndirme Yöneticileri](Repolar/Indirme-Yoneticileri/) | Dosya, video, torrent ve canlı akış indiricileri: Mister Download Manager, Ghost Downloader 3, N_m3u8DL-RE, Streamlink, OmniGet, Prism. |
 | [Ses Hizalama](Repolar/Ses-Hizalama/) | Birden çok kaydı sesinden eşitleme: audalign, syncstart, audio-offset-finder. |
-| [Arayüz ve Tasarım Sistemleri](Repolar/Arayuz-Tasarim-Sistemleri/) | Hazır arayüz bileşen kütüphaneleri: Astryx. |
-| [Güvenlik](Repolar/Guvenlik/) | Sızma testi, güvenlik otomasyonu, çalışan sistemi yamalama ve tersine mühendisliğe karşı sertleştirme: Pentest Agent Suite, BLA, shirudo. |
-| [Not ve Bilgi Yönetimi](Repolar/Not-ve-Bilgi-Yonetimi/) | Not uygulamaları ve notları bağlantılı bilgi tabanına çeviren araçlar: claude-obsidian, Quiet.md. |
-| [3B Grafik](Repolar/3B-Grafik/) | Ajanla sürülen 3B motorlar: Crucible, Estella. |
+| [Arayüz ve Tasarım Sistemleri](Repolar/Arayuz-Tasarim-Sistemleri/) | Hazır arayüz bileşen kütüphaneleri: Astryx, Jantt. |
+| [Güvenlik](Repolar/Guvenlik/) | Sızma testi, güvenlik otomasyonu, çalışan sistemi yamalama ve tersine mühendisliğe karşı sertleştirme: Pentest Agent Suite, BLA, shirudo, yesitsme, Dorks Eye, reverse-SynthID. |
+| [Not ve Bilgi Yönetimi](Repolar/Not-ve-Bilgi-Yonetimi/) | Not uygulamaları ve notları bağlantılı bilgi tabanına çeviren araçlar: claude-obsidian, Quiet.md, wallabag. |
+| [3B Grafik](Repolar/3B-Grafik/) | Ajanla sürülen 3B motorlar: Crucible, Estella, ABot-Recon. |
 | [Harita Verisi](Repolar/Harita-Verisi/) | Tarihî sınır veri setleri: Cliopatria, historical-basemaps. |
-| [Yerel Model Çalıştırma](Repolar/Yerel-Model-Calistirma/) | Modelleri kendi bilgisayarında çalıştıran motorlar: stable-diffusion.cpp, freeimage-local, FreeToken, Edge0, colibri. |
+| [Yerel Model Çalıştırma](Repolar/Yerel-Model-Calistirma/) | Modelleri kendi bilgisayarında çalıştıran motorlar: stable-diffusion.cpp, freeimage-local, FreeToken, Edge0, colibri, Hob, openset-llm, Hy-MT2, kimi-k3-in-c. |
 | [Yeşil Ekran ve Maskeleme](Repolar/Yesil-Ekran-ve-Maskeleme/) | Chroma key, bölütleme ve matting: SAM 2, BiRefNet, rembg, RVM, MatAnyone, ffmpeg süzgeçleri, Murdoink, CapCut. |
 | [Sosyal Medya Paylaşımı](Repolar/Paylasim/) | Çok platforma zamanlı paylaşım: Postiz. |
-| [Ajan Araçları](Repolar/Ajan-Araclari/) | Kodlama ajanlarına yeni yetenek kazandıran araçlar: phone-harness, klad, unslop-anything. |
-| [Bulut Altyapı](Repolar/Bulut-Altyapi/) | Saatlik GPU kiralama ve kendi sunucunda S3 uyumlu nesne deposu: RunPod, Garage. |
+| [Ajan Araçları](Repolar/Ajan-Araclari/) | Kodlama ajanlarına yeni yetenek kazandıran araçlar: phone-harness, klad, unslop-anything, PI-Desktop, Pi Bot, go-bot, Pi Agent Computer Use, Coucou, API Anything, Hyperresearch, improve, Human Review, Claude SEO, mobile-agent-testers, Opik, yade-mcp. |
+| [Bulut Altyapı](Repolar/Bulut-Altyapi/) | Saatlik GPU kiralama ve kendi sunucunda S3 uyumlu nesne deposu: RunPod, Garage, Kiri. |
 | [Ağ Araçları](Repolar/Ag-Araclari/) | P2P dosya aktarımı, DPI engeli atlatma ve uzak masaüstü: AlterSend, zapret, CrossDesk. |
 | [Finans](Repolar/Finans/) | Piyasa takip panelleri: OpenTerminal. |
 | [Sağlık ve Spor](Repolar/Saglik-ve-Spor/) | Antrenman takibi: openGym. |
-| [Masaüstü Araçları](Repolar/Masaustu-Araclari/) | Küçük masaüstü yardımcıları (telefon depolama analizi, ekran kaydı, masaüstü süsü): SocketSweep, Motion Capture, KuroCat. |
+| [Masaüstü Araçları](Repolar/Masaustu-Araclari/) | Küçük masaüstü yardımcıları (telefon depolama analizi, ekran kaydı, masaüstü süsü): SocketSweep, Motion Capture, KuroCat, Pake. |
 | [Uygulama Çatıları](Repolar/Uygulama-Catilari/) | Tek koddan çok platforma uygulama çatıları: Exact. |
+| [Video Düzenleme](Repolar/Video-Duzenleme/) | Zaman çizelgeli editörler, sabitleme, sahne tespiti ve sıkıştırma: FreeCut, Gyroflow, Editroom, Concat, PySceneDetect, CompressO. |
+| [Mesajlaşma](Repolar/Mesajlasma/) | Kendi sunucunda WhatsApp ve SMS ağ geçitleri (resmî olmayanlar hesap kapatma riski taşır): OpenWA, WA-AKG, httpSMS. |
+| [Oyun Geliştirme](Repolar/Oyun-Gelistirme/) | Ajanla oyun üretme şablonları ve tarayıcı oyunu koleksiyonları: OpenGame, goofyfish. |
 
 ### [Rehberler](Rehberler/)
 

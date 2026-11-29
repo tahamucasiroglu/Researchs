@@ -15,6 +15,9 @@ Videoyu kodla, yapay zekâ ajanıyla ya da yapay zekâ video modelleriyle ürete
 | [VideoTurko](videoturko.md) | MiniMax H3'ü 4 GB kartta çalıştıran stable-diffusion.cpp yamaları ve Windows kurulum betikleri. | MIT (model kısıtlı) | Ücretsiz | 25.11.2026 |
 | [FreeVideo](freevideo.md) | MiniMax H3'ü 8 GB RTX kartta çalıştıran ComfyUI eklentisi ve başlatıcılar. | Apache-2.0 + GPL/ticari-dışı bileşenler | Ücretsiz | 25.11.2026 |
 | [Higgsfield](higgsfield.md) | Birçok video/görsel modelini kredili abonelikte toplayan stüdyo; sınırsız planda otomasyon yasak. | Kapalı | 19 $/ay'dan | 25.11.2026 |
+| [cinecode](cinecode.md) | Kodlama ajanına tek fikirden senaryoyu yazdırıp her kareyi headless Chrome'da kodla çizdiren, sesi tasarlayıp MP4 veren film becerisi. | MIT (giren malzeme kendi lisansında) | Ücretsiz (ajan kullanımı kendi hesabından) | 29.11.2026 |
+| [OpenMotion](openmotion.md) | Referans videoyu çekim çekim çözümleyip kendi marka varlıklarınla HTML olarak yeniden kuran, zaman çizelgesi editörlü ve MP4 çıkaran ajan stüdyosu. | Apache-2.0 (şablon ve medya ayrı lisanslı) | Ücretsiz (ajan ve model kendi hesabından) | 29.11.2026 |
+| [H3-Tiny](minimax-h3-tiny.md) | MiniMax H3 sesli video modelini eğitimsiz yapısal budamayla 33 milyardan 17 milyar parametreye, damıtmayla 14 milyara indirir; ComfyUI dosyaları da var. | Kod Apache-2.0; ağırlıklar bölge kısıtlı | Ücretsiz | 29.11.2026 |
 
 ## İlgili konular
 

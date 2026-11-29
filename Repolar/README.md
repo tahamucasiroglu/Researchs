@@ -24,26 +24,29 @@ Karşılaşılan açık kaynak depoların ve araçların **kategorili, repo repo
 
 | Kategori | İçerik |
 |---|---|
-| [Video Üretimi](Video-Uretimi/) | Kodla video, yapay zekâ ajanıyla animasyon ve reklam üretimi, video modelleri: Remotion Agent Skills, raea, ReelMimic, Starpop, rea-video, MiniMax H3, VideoTurko, FreeVideo, Higgsfield. |
+| [Video Üretimi](Video-Uretimi/) | Kodla video, yapay zekâ ajanıyla animasyon ve reklam üretimi, video modelleri: Remotion Agent Skills, raea, ReelMimic, Starpop, rea-video, MiniMax H3, VideoTurko, FreeVideo, Higgsfield, cinecode, OpenMotion, H3-Tiny. |
 | [Klip Üretimi](Klip-Uretimi/) | Uzun videodan / yayından dikey shorts çıkaran araçlar: OpenShorts, SupoClip, Cutawan, Clips Kitty, SPclips, Void Studio. |
 | [Altyazı](Altyazi/) | Altyazı zamanlama ve eşitleme: FFsubsync. |
 | [İndirme Yöneticileri](Indirme-Yoneticileri/) | Dosya, video, torrent ve canlı akış indiricileri: Mister Download Manager, Ghost Downloader 3, N_m3u8DL-RE, Streamlink, OmniGet, Prism. |
 | [Ses Hizalama](Ses-Hizalama/) | Birden çok kaydı sesinden eşitleme: audalign, syncstart, audio-offset-finder. |
-| [Arayüz ve Tasarım Sistemleri](Arayuz-Tasarim-Sistemleri/) | Hazır arayüz bileşen kütüphaneleri: Astryx. |
-| [Güvenlik](Guvenlik/) | Sızma testi, güvenlik otomasyonu, çalışan sistemi yamalama ve tersine mühendisliğe karşı sertleştirme: Pentest Agent Suite, BLA, shirudo. |
-| [Not ve Bilgi Yönetimi](Not-ve-Bilgi-Yonetimi/) | Not uygulamaları ve notları bağlantılı bilgi tabanına çeviren araçlar: claude-obsidian, Quiet.md. |
-| [3B Grafik](3B-Grafik/) | 3B motorlar ve sahne üretimi: Crucible, Estella. |
+| [Arayüz ve Tasarım Sistemleri](Arayuz-Tasarim-Sistemleri/) | Hazır arayüz bileşen kütüphaneleri ve tek işe odaklı bileşenler: Astryx, Jantt. |
+| [Güvenlik](Guvenlik/) | Sızma testi, güvenlik otomasyonu, çalışan sistemi yamalama ve tersine mühendisliğe karşı sertleştirme: Pentest Agent Suite, BLA, shirudo, yesitsme, Dorks Eye, reverse-SynthID. |
+| [Not ve Bilgi Yönetimi](Not-ve-Bilgi-Yonetimi/) | Not uygulamaları ve notları bağlantılı bilgi tabanına çeviren araçlar: claude-obsidian, Quiet.md, wallabag. |
+| [3B Grafik](3B-Grafik/) | 3B motorlar, sahne üretimi ve videodan 3B yeniden kurma: Crucible, Estella, ABot-Recon. |
 | [Harita Verisi](Harita-Verisi/) | Harita ve tarihî sınır veri setleri: Cliopatria, historical-basemaps. |
-| [Yerel Model Çalıştırma](Yerel-Model-Calistirma/) | Dil, görsel ve video modellerini kendi bilgisayarında çalıştıran motorlar: stable-diffusion.cpp, freeimage-local, FreeToken, Edge0, colibri. |
+| [Yerel Model Çalıştırma](Yerel-Model-Calistirma/) | Dil, görsel ve video modellerini kendi bilgisayarında çalıştıran motorlar: stable-diffusion.cpp, freeimage-local, FreeToken, Edge0, colibri, Hob, openset-llm, Hy-MT2, kimi-k3-in-c. |
 | [Yeşil Ekran ve Maskeleme](Yesil-Ekran-ve-Maskeleme/) | Chroma key, bölütleme ve matting: SAM 2, BiRefNet, rembg, RobustVideoMatting, MatAnyone, ffmpeg süzgeçleri, Murdoink, CapCut. |
 | [Sosyal Medya Paylaşımı](Paylasim/) | Çok platforma zamanlı paylaşım: Postiz. |
-| [Ajan Araçları](Ajan-Araclari/) | Kodlama ajanlarına yeni yetenek kazandıran araçlar: phone-harness, klad, unslop-anything. |
-| [Bulut Altyapı](Bulut-Altyapi/) | Saatlik GPU kiralama, kalıcı disk ve kendi sunucunda S3 uyumlu nesne deposu: RunPod, Garage. |
+| [Ajan Araçları](Ajan-Araclari/) | Kodlama ajanlarına yeni yetenek kazandıran araçlar: phone-harness, klad, unslop-anything, PI-Desktop, Pi Bot, go-bot, Pi Agent Computer Use, Coucou, API Anything, Hyperresearch, improve, Human Review, Claude SEO, mobile-agent-testers, Opik, yade-mcp. |
+| [Bulut Altyapı](Bulut-Altyapi/) | Saatlik GPU kiralama, kalıcı disk ve kendi sunucunda S3 uyumlu nesne deposu: RunPod, Garage, Kiri. |
 | [Ağ Araçları](Ag-Araclari/) | P2P dosya aktarımı, DPI engeli atlatma ve uzak masaüstü: AlterSend, zapret, CrossDesk. |
 | [Finans](Finans/) | Piyasa takip panelleri: OpenTerminal. |
 | [Sağlık ve Spor](Saglik-ve-Spor/) | Antrenman takibi: openGym. |
-| [Masaüstü Araçları](Masaustu-Araclari/) | Küçük masaüstü yardımcıları (telefon depolama analizi, ekran kaydı, masaüstü süsü): SocketSweep, Motion Capture, KuroCat. |
+| [Masaüstü Araçları](Masaustu-Araclari/) | Küçük masaüstü yardımcıları (telefon depolama analizi, ekran kaydı, masaüstü süsü): SocketSweep, Motion Capture, KuroCat, Pake. |
 | [Uygulama Çatıları](Uygulama-Catilari/) | Tek koddan çok platforma uygulama çatıları: Exact. |
+| [Video Düzenleme](Video-Duzenleme/) | Zaman çizelgeli editörler, sabitleme, sahne tespiti ve sıkıştırma: FreeCut, Gyroflow, Editroom, Concat, PySceneDetect, CompressO. |
+| [Mesajlaşma](Mesajlasma/) | Kendi sunucunda WhatsApp ve SMS ağ geçitleri (resmî olmayanlar hesap kapatma riski taşır): OpenWA, WA-AKG, httpSMS. |
+| [Oyun Geliştirme](Oyun-Gelistirme/) | Ajanla oyun üretme şablonları ve tarayıcı oyunu koleksiyonları: OpenGame, goofyfish. |
 
 ## Tüm kayıtlar
 
@@ -112,6 +115,45 @@ Karşılaşılan açık kaynak depoların ve araçların **kategorili, repo repo
 | [unslop-anything](Ajan-Araclari/unslop-anything.md) | Ajan Araçları | MIT | Ücretsiz | 27.11.2026 |
 | [Garage](Bulut-Altyapi/garage.md) | Bulut Altyapı | AGPL-3.0 | Ücretsiz | 27.11.2026 |
 | [KuroCat](Masaustu-Araclari/kurocat.md) | Masaüstü Araçları | MIT | Ücretsiz | 27.11.2026 |
+| [FreeCut](Video-Duzenleme/freecut.md) | Video Düzenleme | MIT | Ücretsiz | 29.11.2026 |
+| [Gyroflow](Video-Duzenleme/gyroflow.md) | Video Düzenleme | GPL-3.0 (ek izinlerle) | Ücretsiz | 29.11.2026 |
+| [Editroom](Video-Duzenleme/editroom.md) | Video Düzenleme | MIT (FFmpeg LGPL ayrı) | Ücretsiz; Claude/ChatGPT kendi planından | 29.11.2026 |
+| [Concat](Video-Duzenleme/concat.md) | Video Düzenleme | AGPL-3.0-or-later (ticari lisans ayrı) | Ücretsiz | 29.11.2026 |
+| [PySceneDetect](Video-Duzenleme/pyscenedetect.md) | Video Düzenleme | BSD-3-Clause | Ücretsiz | 29.11.2026 |
+| [CompressO](Video-Duzenleme/compresso.md) | Video Düzenleme | AGPL-3.0 | Ücretsiz | 29.11.2026 |
+| [cinecode](Video-Uretimi/cinecode.md) | Video Üretimi | MIT (giren malzeme kendi lisansında) | Ücretsiz (ajan kullanımı kendi hesabından) | 29.11.2026 |
+| [OpenMotion](Video-Uretimi/openmotion.md) | Video Üretimi | Apache-2.0 (şablon ve medya ayrı lisanslı) | Ücretsiz (ajan ve model kendi hesabından) | 29.11.2026 |
+| [H3-Tiny](Video-Uretimi/minimax-h3-tiny.md) | Video Üretimi | Kod Apache-2.0; ağırlıklar bölge kısıtlı | Ücretsiz | 29.11.2026 |
+| [ABot-Recon](3B-Grafik/abot-recon.md) | 3B Grafik | Kod Apache-2.0; ağırlıklar CC BY-NC 4.0 | Ücretsiz (ağırlıklar ticari kullanılamaz) | 29.11.2026 |
+| [OpenGame](Oyun-Gelistirme/opengame.md) | Oyun Geliştirme | Apache-2.0 (gömülü parçalar ayrı lisanslı) | Ücretsiz (ajan ve model kendi hesabından) | 29.11.2026 |
+| [goofyfish](Oyun-Gelistirme/goofyfish.md) | Oyun Geliştirme | MIT | Ücretsiz (oyun üretimi Claude Code ile) | 29.11.2026 |
+| [PI-Desktop](Ajan-Araclari/pi-desktop.md) | Ajan Araçları | LGPL-3.0 | Ücretsiz (model kullanımı kendi hesabından) | 29.11.2026 |
+| [Pi Bot](Ajan-Araclari/pibot.md) | Ajan Araçları | Apache-2.0 | Ücretsiz (model kullanımı kendi hesabından) | 29.11.2026 |
+| [go-bot](Ajan-Araclari/go-bot.md) | Ajan Araçları | MIT | Ücretsiz (API'ler kendi hesabından) | 29.11.2026 |
+| [Pi Agent Computer Use](Ajan-Araclari/pi-agent-computer-use.md) | Ajan Araçları | MIT (isteğe bağlı perception: AGPL-3.0) | Ücretsiz (model kullanımı kendi hesabından) | 29.11.2026 |
+| [Coucou](Ajan-Araclari/coucou.md) | Ajan Araçları | Kod MIT; ad, karakter ve sesler saklı | Ücretsiz (sohbet için kendi anahtarın) | 29.11.2026 |
+| [API Anything](Ajan-Araclari/api-anything.md) | Ajan Araçları | MIT | Ücretsiz | 29.11.2026 |
+| [Hyperresearch](Ajan-Araclari/hyperresearch.md) | Ajan Araçları | MIT | Ücretsiz (model kullanımı kendi hesabından) | 29.11.2026 |
+| [improve](Ajan-Araclari/improve.md) | Ajan Araçları | MIT | Ücretsiz (model kullanımı kendi hesabından) | 29.11.2026 |
+| [Human Review](Ajan-Araclari/human-review.md) | Ajan Araçları | MIT | Ücretsiz | 29.11.2026 |
+| [Claude SEO](Ajan-Araclari/claude-seo.md) | Ajan Araçları | MIT (FLOW istemleri CC BY 4.0) | Ücretsiz (Claude Code planı gerekir) | 29.11.2026 |
+| [mobile-agent-testers](Ajan-Araclari/mobile-agent-testers.md) | Ajan Araçları | MIT | Araç ücretsiz; model kullanımı ücretli | 29.11.2026 |
+| [Opik](Ajan-Araclari/opik.md) | Ajan Araçları | Apache-2.0 | Kendi sunucunda ücretsiz; bulut planları var | 29.11.2026 |
+| [yade-mcp](Ajan-Araclari/yade-mcp.md) | Ajan Araçları | MIT | Ücretsiz | 29.11.2026 |
+| [Jantt](Arayuz-Tasarim-Sistemleri/jantt.md) | Arayüz ve Tasarım Sistemleri | MIT | Ücretsiz (yapay zekâ: kendi anahtarınla) | 29.11.2026 |
+| [wallabag](Not-ve-Bilgi-Yonetimi/wallabag.md) | Not ve Bilgi Yönetimi | MIT | Kendi sunucunda ücretsiz | 29.11.2026 |
+| [Pake](Masaustu-Araclari/pake.md) | Masaüstü Araçları | GPL-3.0 + çıktı istisnası | CLI ücretsiz; masaüstü uygulaması ücretli | 29.11.2026 |
+| [Kiri](Bulut-Altyapi/kiri.md) | Bulut Altyapı | Apache-2.0 (ad ve logo hariç) | Ücretsiz | 29.11.2026 |
+| [Hob](Yerel-Model-Calistirma/hob.md) | Yerel Model Çalıştırma | MIT (modeller ayrı) | Ücretsiz | 29.11.2026 |
+| [openset-llm](Yerel-Model-Calistirma/openset-llm.md) | Yerel Model Çalıştırma | MIT (ağırlıklar Apache-2.0) | Ücretsiz | 29.11.2026 |
+| [Hy-MT2](Yerel-Model-Calistirma/hy-mt2.md) | Yerel Model Çalıştırma | Apache-2.0 (kod ve ağırlıklar) | Ücretsiz | 29.11.2026 |
+| [kimi-k3-in-c](Yerel-Model-Calistirma/kimi-k3-in-c.md) | Yerel Model Çalıştırma | Apache-2.0 (model: Kimi K3 License) | Ücretsiz | 29.11.2026 |
+| [OpenWA](Mesajlasma/openwa.md) | Mesajlaşma | MIT | Ücretsiz (sunucu maliyeti sende) | 29.11.2026 |
+| [WA-AKG](Mesajlasma/wa-akg.md) | Mesajlaşma | MIT | Ücretsiz (sunucu maliyeti sende) | 29.11.2026 |
+| [httpSMS](Mesajlasma/httpsms.md) | Mesajlaşma | AGPL-3.0 | Kod ücretsiz; SMS ücreti kendi hattından | 29.11.2026 |
+| [yesitsme](Guvenlik/yesitsme.md) | Güvenlik | Görünmüyor (LICENSE dosyası yok) | Ücretsiz | 29.11.2026 |
+| [Dorks Eye](Guvenlik/dorks-eye.md) | Güvenlik | AGPL-3.0 | Ücretsiz | 29.11.2026 |
+| [reverse-SynthID](Guvenlik/reverse-synthid.md) | Güvenlik | Özel araştırma lisansı (ticari olmayan) | Ücretsiz (ticari kullanım ayrı lisans) | 29.11.2026 |
 
 ## İlgili bölümler
 

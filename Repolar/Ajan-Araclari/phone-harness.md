@@ -46,7 +46,7 @@ Mobil uygulama geliştirenler için ajanla uçtan uca test yöntemi (Android'de 
 
 ## Keşif kaynağı
 
-Instagram gönderisi (@githubsignals), ≈20.11.2026; bir yorumcu "IG/TikTok hesabı ısıtmak için" kullanmayı sormuş. 25.11.2026'da okundu.
+Instagram gönderisi (@githubsignals), ≈20.11.2026; bir yorumcu "IG/TikTok hesabı ısıtmak için" kullanmayı sormuş. 25.11.2026'da okundu. Ayrıca X gönderisi (@GithubProjects), 28.11.2026; 29.11.2026'da görüldü (kayıt yeniden doğrulanmadı).
 
 ## Kaynaklar
 

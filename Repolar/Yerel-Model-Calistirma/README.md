@@ -11,6 +11,10 @@ Yapay zekâ modellerini (dil, görsel, video) bulut API'si yerine kendi bilgisay
 | [FreeToken](freetoken.md) | Büyük MoE dil modellerini oyuncu bilgisayarında sunan OpenAI/Anthropic uyumlu sunucu. | Apache-2.0 | Ücretsiz | 25.11.2026 |
 | [Edge0](edge0.md) | MoE uzmanlarını SSD'den akıtıp önceden tahmin eden çerçeve ve kendi modelleri. | Apache-2.0 (modeller kısıtlı) | Ücretsiz | 25.11.2026 |
 | [colibri](colibri.md) | Dev MoE modellerini GPU'suz çalıştıran saf C motoru; uzmanlar diskten. | Apache-2.0 | Ücretsiz | 25.11.2026 |
+| [Hob](hob.md) | Donanıma göre açık modeli kendisi seçip indiren, dosya, PDF ve kod üzerinde çalışan çevrimdışı masaüstü asistan uygulaması. | MIT (modeller ayrı) | Ücretsiz | 29.11.2026 |
+| [openset-llm](openset-llm.md) | 27B'lik üçlü ağırlıklı Qwen türevini GPU'suz 8 GB'lık x86 makinede OpenAI uyumlu sunucu olarak çalıştıran CPU motoru. | MIT (ağırlıklar Apache-2.0) | Ücretsiz | 29.11.2026 |
+| [Hy-MT2](hy-mt2.md) | Tencent'in Türkçe dahil 33 dilli çeviri modeli ailesi; 1.8B sürümü 1,25 bit nicemlemeyle ≈440 MB'a iner ve llama.cpp ile cihazda çalışır. | Apache-2.0 (kod ve ağırlıklar) | Ücretsiz | 29.11.2026 |
+| [kimi-k3-in-c](kimi-k3-in-c.md) | 2,78 trilyon parametreli Kimi K3'ü uzmanları ve gövdeyi diskten akıtarak 8 GB RAM'li tek CPU'da çalıştıran 176 KB'lık saf C99 motoru. | Apache-2.0 (model: Kimi K3 License) | Ücretsiz | 29.11.2026 |
 
 ## Bu kategoride dikkat edilecekler
 

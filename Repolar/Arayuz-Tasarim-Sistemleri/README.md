@@ -1,12 +1,13 @@
 # Arayüz ve Tasarım Sistemleri
 
-Uygulama arayüzü için hazır bileşen kütüphaneleri ve tasarım sistemleri (düğme, form, tablo, tema, karanlık mod). Bir tasarım sistemi bütün sayfaların aynı görünmesini sağlar ve yapay zekâ ajanlarıyla kod yazarken tutarlılığı artırır. Çoğu belirli bir çatıya (React, Vue, .NET) bağlıdır.
+Uygulama arayüzü için hazır bileşen kütüphaneleri ve tasarım sistemleri (düğme, form, tablo, tema, karanlık mod) ve Gantt şeması gibi tek işe odaklı arayüz bileşenleri. Bir tasarım sistemi bütün sayfaların aynı görünmesini sağlar ve yapay zekâ ajanlarıyla kod yazarken tutarlılığı artırır. Çoğu belirli bir çatıya (React, Vue, .NET) bağlıdır.
 
 ## İçindekiler
 
 | Kayıt | Ne yapar | Lisans | Ücret | Son doğrulama |
 |---|---|---|---|---|
 | [Astryx](astryx.md) | Meta'nın React 19 + StyleX tasarım sistemi; 150+ bileşen, 7 tema, ajan rehberi yazan CLI. Beta. | MIT | Ücretsiz | 24.11.2026 |
+| [Jantt](jantt.md) | Tek bir JSON belgesinden sürüklenebilir, bağımlılıkları kendiliğinden kayan ve kritik yolu gösteren etkileşimli Gantt şeması üreten bileşen ve web uygulamasıdır. | MIT | Ücretsiz (yapay zekâ: kendi anahtarınla) | 29.11.2026 |
 
 ## İlgili konular
 
