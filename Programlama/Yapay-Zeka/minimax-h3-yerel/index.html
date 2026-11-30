@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MiniMax H3 Yerelde — İddia Doğrulaması</title>
+<meta name="description" content="'4 GB RAM + 6 GB VRAM ile nicelenmemiş MiniMax H3' iddiasının birincil kaynaklardan doğrulaması: h3-ncnn-vulkan bellek planı, hız, kullanıcı raporları, MiniMax H3 lisansı, hepsi bir arada araç olarak değerlendirme ve masaüstü programa ekleme tasarımı (Kasım 2026).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <button class="iconbtn" type="button" data-menu-toggle aria-expanded="false" aria-controls="sidebar">İÇİNDEKİLER</button>
+  <span class="topbar__title">MiniMax H3 Yerelde</span>
+</div>
+
+<div class="layout">
+
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="../index.html">
+      <span class="brand__mark">Video · Yerel model</span>
+      <span class="brand__name">MiniMax H3 Yerelde</span>
+      <span class="brand__sub">İddia doğrulaması · Kasım 2026</span>
+    </a>
+
+    <nav aria-label="Bölümler">
+      <div class="nav-group">
+        <div class="nav-group__title">Başlangıç</div>
+        <ul class="nav-list">
+          <li><a class="nav-item" href="../index.html"><span class="nav-num">00</span><span>Genel Bakış</span></a></li>
+        </ul>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-group__title">Konular</div>
+        <ul class="nav-list">
+          <li><a class="nav-item" href="../goruntu-netlestirme/index.html"><span class="nav-num">01</span><span>Görüntü Netleştirme</span></a></li>
+          <li><a class="nav-item" href="../kodla-video/index.html"><span class="nav-num">02</span><span>Kodla Video (Remotion)</span></a></li>
+          <li><a class="nav-item" href="../video-uretim-sistemi/index.html"><span class="nav-num">03</span><span>Video Üretim Sistemi</span></a></li>
+          <li><a class="nav-item" href="../yerel-tts/index.html"><span class="nav-num">04</span><span>Yerel Çok Dilli TTS</span></a></li>
+          <li><a class="nav-item" href="../ai-native-engineering-workspace/index.html"><span class="nav-num">05</span><span>AI-Native Engineering Workspace (ANEW)</span></a></li>
+          <li><a class="nav-item" href="index.html"><span class="nav-num">06</span><span>MiniMax H3 Yerelde</span></a></li>
+        </ul>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-group__title">Bu sayfa</div>
+        <ul class="nav-list">
+          <li><a class="nav-item" href="#kisa-sonuc"><span class="nav-num">§1</span><span>Kısa sonuç</span></a></li>
+          <li><a class="nav-item" href="#gonderiler"><span class="nav-num">§2</span><span>X gönderileri</span></a></li>
+          <li><a class="nav-item" href="#model"><span class="nav-num">§3</span><span>MiniMax H3</span></a></li>
+          <li><a class="nav-item" href="#ncnn"><span class="nav-num">§4</span><span>h3-ncnn-vulkan</span></a></li>
+          <li><a class="nav-item" href="#lisans"><span class="nav-num">§5</span><span>Lisans</span></a></li>
+          <li><a class="nav-item" href="#tek-arac"><span class="nav-num">§6</span><span>Tek araç mı?</span></a></li>
+          <li><a class="nav-item" href="#ekleme"><span class="nav-num">§7</span><span>Programa ekleme</span></a></li>
+          <li><a class="nav-item" href="#kaynakca"><span class="nav-num">§8</span><span>Kaynakça</span></a></li>
+        </ul>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-group__title">Diğer dosyalar</div>
+        <ul class="nav-list">
+          <li><a class="nav-item" href="arastirma.md"><span class="nav-num">&rarr;</span><span>Ham araştırma (arastirma.md)</span></a></li>
+          <li><a class="nav-item" href="../../../Repolar/Video-Uretimi/minimax-h3.md"><span class="nav-num">&rarr;</span><span>MiniMax H3 kaydı (Repolar)</span></a></li>
+          <li><a class="nav-item" href="../../index.html"><span class="nav-num">&larr;</span><span>Programlama</span></a></li>
+          <li><a class="nav-item" href="../../../index.html"><span class="nav-num">&larr;</span><span>Ana Dizin</span></a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="sidebar__foot">
+      30 Kasım 2026'da model kartları, lisans dosyaları, GitHub README / sürüm / sorunları ve haberlerden derlendi; hiçbir dosya indirilmedi, hiçbir şey çalıştırılmadı. Lisans özetleri hukuki görüş değildir.
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="wrap">
+
+      <header class="page-head">
+        <div class="eyebrow">Video üretimi · Yerel model · İddia doğrulaması</div>
+        <h1 class="page-title">"4 GB RAM + 6 GB VRAM ile nicelenmemiş MiniMax H3": <em>kısmen doğru</em></h1>
+        <p class="lede">X'te yayılan iddia, MiniMax H3 sesli video modelinin Python'suz Vulkan portu h3-ncnn-vulkan'a dayanıyor. Nicelenmemiş ve sesli olduğu doğru; düşük bellek rakamları ise ağırlıkları diskten akıtan bir planlama bütçesi. Disk, süre ve lisans tarafı gönderide yok.</p>
+        <div class="head-meta">Araştırma: 30 Kasım 2026 &middot; Yalnız belge okundu, hiçbir şey çalıştırılmadı &middot; Etiketler: <span class="tag tag--ok">RESMÎ</span> <span class="tag tag--info">3. TARAF</span> <span class="tag tag--warn">TAHMİN</span></div>
+      </header>
+
+      <div class="content">
+
+        <!-- ===================================================== -->
+        <h2 id="kisa-sonuc"><span class="h-num">§ 1</span>Kısa sonuç</h2>
+
+        <div class="callout callout--info">
+          <p class="callout__title">İddia</p>
+          <p>"Yalnızca 4GB RAM + 6GB VRAM ile MiniMax H3'ün nicelenmemiş sürümünü yerel olarak çalıştırıp hem video hem de stereo ses oluşturabilirsiniz!"</p>
+        </div>
+
+        <div class="tablewrap">
+          <table class="data">
+            <caption>Parça parça hüküm</caption>
+            <thead><tr><th>Parça</th><th>Hüküm</th><th>Dayanak</th></tr></thead>
+            <tbody>
+              <tr><td>MiniMax H3 var, açık ağırlıklı</td><td><span class="tag tag--ok">DOĞRU</span></td><td>HF <code>MiniMaxAI/MiniMax-H3</code>, 33B Transformer, 28.07.2026</td></tr>
+              <tr><td>Video + stereo ses</td><td><span class="tag tag--ok">DOĞRU</span></td><td>32 kHz stereo, video ve ses birlikte üretiliyor</td></tr>
+              <tr><td>Nicelenmemiş</td><td><span class="tag tag--ok">DOĞRU</span></td><td>Metin kodlayıcı ve DiT BF16; görsel kodlayıcı ve VAE'ler FP32</td></tr>
+              <tr><td>6 GB VRAM yeter</td><td><span class="tag tag--warn">KISMEN</span></td><td>Bellek planı 832×480 / 124 kare için ≈4,9 GiB, ama ağırlık akıtmayla. 6 GB'ta bağımsız başarı raporu yok; Windows'ta 8 GB kart 5 denemede çöktü (sorun #11)</td></tr>
+              <tr><td>4 GB RAM yeter</td><td><span class="tag tag--bad">YANILTICI</span></td><td>≈1,6 GiB planlama bütçesi; eşlenen ağırlık sayfaları belleği aşar. #11'de 4 GiB bütçeyle süreç ≈20 GB'a çıktı</td></tr>
+              <tr><td>Söylenmeyenler</td><td><span class="tag tag--bad">EKSİK</span></td><td>128–206 GB model + ≈40 GB geçici alan; RTX 3060'ta 49 adımda yalnız DiT ≈1 sa 53 dk</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <ul>
+          <li><strong>Kimin işi:</strong> MiniMax'ın değil; ncnn'in yazarı nihui'nin bağımsız portu (<code>nihui/h3-ncnn-vulkan</code>, Apache-2.0 kod, ilk sürüm 27.11.2026).</li>
+          <li><strong>Lisans:</strong> ticari kullanım koşullu serbest; AB, BK, Güney Kore ve ABD'de model ve <strong>çıktıları</strong> kullanılamaz, gösterilemez.</li>
+          <li><strong>Tek araç:</strong> video + sesi + iki görsel arası geçiş evet; görsel, müzik, anlatım hayır; Türkçe diyalog yok.</li>
+        </ul>
+
+        <!-- ===================================================== -->
+        <h2 id="gonderiler"><span class="h-num">§ 2</span>X gönderileri ne diyor</h2>
+
+        <p>X doğrudan okumayı engelledi; metinler bir ayna API'si üzerinden okundu.</p>
+
+        <h3>@oliviscusAI — 29.11.2026</h3>
+        <p><strong>Konu MiniMax H3 değil.</strong> Ant Group'un Robbyant ekibinin <strong>LingBot-Map</strong> modeli: tek kameralı videodan canlı 3B harita, LiDAR yok, tek GPU'da ≈20 FPS, 10.000+ kare izleme, Apache-2.0. Resmî depo <code>Robbyant/lingbot-map</code>, arXiv 2604.14141; model Nisan 2026'da açılmış. Video + ses üretimi konusuyla ilgisi yok.</p>
+
+        <h3>@HeLi8866 — 29.11.2026</h3>
+        <p>Çince gönderi: nihui MiniMax H3'ün ncnn Vulkan sürümünü yayımladı; 4 GB RAM + 6 GB VRAM ile nicelenmemiş model stereo sesli video üretir; BF16, NVIDIA şart değil, CUDA / PyTorch / Python / FFmpeg yok; metinden video, ilk-son kare, çok kipli referans, LoRA ve 2/4 adımlı hızlandırma; Windows / Linux / macOS. <strong>Gönderinin kendi uyarısı:</strong> temel model ≈128 GB disk ister, düşük VRAM hızlı üretim demek değildir. Türkçe iddia bu gönderinin çevirisi; uyarılar çeviride düşmüş.</p>
+
+        <!-- ===================================================== -->
+        <h2 id="model"><span class="h-num">§ 3</span>MiniMax H3 — birincil kaynaklardan</h2>
+
+        <div class="tablewrap">
+          <table class="data">
+            <thead><tr><th>Özellik</th><th>Değer</th></tr></thead>
+            <tbody>
+              <tr><td>Mimari</td><td>33B yoğun tek akışlı Transformer (≈13B'si AdaLN dalları, çıkarımda önceden hesaplanabilir); H3-VisualVAE + H3-AudioVAE; metin kodlayıcı Qwen3-VL-32B tabanlı (BF16 ≈66,7 GB)</td></tr>
+              <tr><td>Kipler</td><td>FL2VA: metinden sesli video, ilk / son / ilk+son kare. Ref2VA: 9 görsel, 3 video, 3 ses</td></tr>
+              <tr><td>Çıktı</td><td>4–15 sn, 24 FPS, kısa kenar 768p; 32 kHz stereo. 2K yalnız API'de</td></tr>
+              <tr><td>Açılmayanlar</td><td>H3-Context-IR (girdi ön işleme, yalnız API), H3-Regenerate-2K, teknik rapor, eğitim verisi</td></tr>
+              <tr><td>Diller</td><td>11 dilde kararlı diyalog; <strong>Türkçe yok</strong></td></tr>
+              <tr><td>Resmî yollar</td><td>Diffusers, SGLang (örnek 4 GPU), vLLM, ComfyUI; model kartında VRAM / hız rakamı yok</td></tr>
+              <tr><td>Kalite</td><td>Artificial Analysis'te video düzenlemede 1., metinden videoda 2., görselden videoda 3. <span class="tag tag--info">3. TARAF</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout callout--warn">
+          <p class="callout__title">Yerel sürüm ≠ liderlik tablosundaki sürüm</p>
+          <p>Yerelde H3-Context-IR ve 2K yeniden üretim yok. Kalite sıralamaları API sürümüne aittir.</p>
+        </div>
+
+        <h3>Kardeş model: MiniMax-H3-Image</h3>
+        <p>Metinden görsel + görsel düzenleme, DiT 33,1B (BF16 ≈68,65 GB) + aynı metin kodlayıcı, ≈16 MP çıktı. Lisansı ayrı (10.11.2026): aynı bölge ve çıktı kısıtı, ticari eşik <strong>yıllık 1 M$</strong> ya da barındırılan hizmet. h3-ncnn-vulkan bu modeli desteklemiyor.</p>
+
+        <!-- ===================================================== -->
+        <h2 id="ncnn"><span class="h-num">§ 4</span>h3-ncnn-vulkan — iddianın asıl kaynağı</h2>
+
+        <p>Tek yürütülebilir dosya, Vulkan GPU yeter. Ağırlıklar HF <code>nihui-szyl/h3-ncnn</code>'de (T2VA ≈128 GB, hepsi ≈206 GB). Çıktı <code>.webm</code> (VP9 + Opus) ya da <code>.mkv</code>. Bellek: <code>--ram-budget</code>, <code>--vram-budget</code>, <code>--estimate-memory</code>, ağırlık akıtma, karolu VAE. 254 yıldız, tek sürüm, 6 açık sorun (30.11.2026).</p>
+
+        <div class="tablewrap">
+          <table class="data">
+            <caption>README bellek planı (seçme satırlar)</caption>
+            <thead><tr><th>Çözünürlük / kare</th><th>RAM planı</th><th>VRAM planı</th></tr></thead>
+            <tbody>
+              <tr><td>832×480 / 124</td><td>≈1664 MiB</td><td>≈4992 MiB</td></tr>
+              <tr><td>1280×736 / 243</td><td>—</td><td>≈19328 MiB</td></tr>
+              <tr><td>1920×1088 / 124</td><td>3072–3200 MiB</td><td>≈21760 MiB</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>Bakımcının sorun #9'daki cevabı: rakamlar "otomatik bütçe altında tahmini tepe, en az ihtiyaç değil"; <strong>"README'deki düşük bellek rakamları kısıtlı bütçelerle ağırlık akıtmadan geliyor."</strong></p>
+
+        <div class="tablewrap">
+          <table class="data">
+            <caption>Hız (README, yalnız DiT, adım başına sn; 832×480 / 124 kare, 14 GiB RAM bütçesi)</caption>
+            <thead><tr><th>Uygulama</th><th>RX 9060 XT</th><th>RTX 3060</th></tr></thead>
+            <tbody>
+              <tr><td>stable-diffusion.cpp (Vulkan)</td><td>83,81</td><td>375,59</td></tr>
+              <tr><td>h3-ncnn-vulkan</td><td>59,98</td><td>138,93</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout callout--def">
+          <p class="callout__title">Hesap <span class="tag tag--warn">TAHMİN</span></p>
+          <p>49 geçiş × 138,93 sn ≈ <strong>1 sa 53 dk</strong> (RTX 3060, yalnız DiT). pi-H3 4 adımlı adaptörle ≈9,3 dk (kalite farkı ölçülmedi). 6 GB kart + 4 GiB RAM'de ağırlıkların çoğu her geçişte diskten okunur: AdaLN dışı ≈20B BF16 parametre ≈40 GB; ölçülen ≈400 MB/sn akıtmayla geçiş başına yalnız okuma ≈100 sn.</p>
+        </div>
+
+        <div class="tablewrap">
+          <table class="data">
+            <caption>Kullanıcı raporları (29.11.2026)</caption>
+            <thead><tr><th>Sorun</th><th>Donanım</th><th>Sonuç</th></tr></thead>
+            <tbody>
+              <tr><td>#11</td><td>Windows 11, RTX 3060 Ti 8 GB, 32 GB RAM</td><td>5 deneme (4096 / 6144 MiB bütçe dahil) metin kodlayıcı yüklenirken çöktü; tahmin 6139/6144 "sığar" dedi, kart ≈7980 MiB doldu, süreç ≈20 GB RAM. Cevapsız</td></tr>
+              <tr><td>#9</td><td>RTX 3090 24 GB</td><td>Otomatik bütçe çöktü; bakımcı elle bütçe önerdi. 384×256 / 56 karede toplam ≈509 sn; akıtma SSD hızının ≈%5'i</td></tr>
+              <tr><td>#10</td><td>RX 9070 (RDNA4)</td><td>AMD Vulkan sürücüsünde erişim ihlali</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p><strong>6 GB kartta uçtan uca başarılı üretim bildiren bağımsız rapor bulunamadı.</strong> Diğer düşük VRAM yolları: <a href="../../../Repolar/Video-Uretimi/videoturko.md">VideoTurko</a> (yamalı sd.cpp, 4 GB, 209 kare 57 dk yazar ölçümü), <a href="../../../Repolar/Video-Uretimi/freevideo.md">FreeVideo</a> (ComfyUI, 8 GB+), GGUF nicelemeler (≈12 GB'tan), <a href="../../../Repolar/Video-Uretimi/minimax-h3-tiny.md">H3-Tiny</a> (17B budama).</p>
+
+        <!-- ===================================================== -->
+        <h2 id="lisans"><span class="h-num">§ 5</span>Lisans: kimin için ne demek</h2>
+
+        <div class="tablewrap">
+          <table class="data">
+            <thead><tr><th>Madde</th><th>Özü</th></tr></thead>
+            <tbody>
+              <tr><td>I.3, I.5, II</td><td>Hak yalnız dünya eksi AB, BK, Güney Kore, ABD</td></tr>
+              <tr><td>V.4</td><td>Model, türevleri ve <strong>çıktıları</strong> bu bölgelerde kullanılamaz, dağıtılamaz, <strong>gösterilemez</strong></td></tr>
+              <tr><td>I.9 / IV</td><td>Her amaç için → ticari dahil; 20 M$ üstü gelirde yazılı izin; ticari üründe arayüzde "MiniMax H3"</td></tr>
+              <tr><td>V.2, V.3</td><td>Alıcıyı aynı kısıtlara bağlama; çıktılarla başka model eğitme yasağı</td></tr>
+              <tr><td>Ek A md. 12</td><td>Kamuya açık içerikte "makine üretimi" beyanı zorunlu</td></tr>
+              <tr><td>Q&amp;A</td><td>Bu bölgelerde açık ağırlık "henüz değil", başvuru formu var; API küresel</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="tablewrap">
+          <table class="data">
+            <caption>Durum → sonuç</caption>
+            <thead><tr><th>Durum</th><th>Sonuç</th></tr></thead>
+            <tbody>
+              <tr><td>Kişisel / araştırma, hariç bölge dışında, çıktı yayımlanmıyor</td><td><span class="tag tag--ok">UYGUN</span></td></tr>
+              <tr><td>Ticari olmayan açık kaynak programa, kullanıcının seçip indirdiği model olarak</td><td><span class="tag tag--warn">DİKKAT</span> bölge ve çıktı kısıtı açıkça gösterilip onay alınmalı; küresel platforma giden çıktı lisansı ihlal edebilir</td></tr>
+              <tr><td>Ücretli kapalı ürüne gömmek</td><td><span class="tag tag--bad">UYGUN DEĞİL</span> çevrimiçi API (ayrı şartlar) ya da bölge kısıtsız model</td></tr>
+              <tr><td>Kullanıcı AB / BK / Güney Kore / ABD'de</td><td><span class="tag tag--bad">KULLANAMAZ</span> (ayrı lisans gerekir)</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>Alternatifler: Wan 2.x (Apache-2.0, sessiz), LTX-2.x (sesli; ≥10 M$ gelirde ücretli lisans <span class="tag tag--info">3. TARAF</span>), HunyuanVideo 1.5 (Tencent topluluk lisansı, doğrulanmadı).</p>
+
+        <!-- ===================================================== -->
+        <h2 id="tek-arac"><span class="h-num">§ 6</span>Hepsi bir arada araç olarak</h2>
+
+        <div class="tablewrap">
+          <table class="data">
+            <thead><tr><th>İhtiyaç</th><th>H3</th><th>Not</th></tr></thead>
+            <tbody>
+              <tr><td>Metinden / görselden video</td><td><span class="tag tag--ok">VAR</span></td><td>4–15 sn</td></tr>
+              <tr><td>İki görsel arası geçiş</td><td><span class="tag tag--ok">VAR</span></td><td>FL2VA ilk + son kare; en güçlü kullanım, ama her geçiş ayrı ve uzun üretim</td></tr>
+              <tr><td>Videoya ait ortam sesi / efekt</td><td><span class="tag tag--ok">VAR</span></td><td>Birlikte üretilir; ayrı dosyaya çıkarılabilir</td></tr>
+              <tr><td>Diyalog / anlatım</td><td><span class="tag tag--warn">DİKKAT</span></td><td>11 dil, Türkçe yok, ≤15 sn; TTS yerine geçmez</td></tr>
+              <tr><td>Yalnız ses, müzik, TTS</td><td><span class="tag tag--bad">YOK</span></td><td>Çıktı hep video + ses</td></tr>
+              <tr><td>Görsel üretimi</td><td><span class="tag tag--bad">YOK</span></td><td>H3-Image ayrı model, bu motorda yok</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- ===================================================== -->
+        <h2 id="ekleme"><span class="h-num">§ 7</span>Bir masaüstü video programına ekleme</h2>
+
+        <p>Sahne görsellerini yerel ya da çevrimiçi modelle üretip videoyu kodla kuran, yerel modelleri <strong>arayüz → soyut taban → mühürlü sınıf</strong> düzeninde ve DI ile tutan bir program varsayılır; ilke düzeyindedir.</p>
+
+        <ul>
+          <li><strong>Neden ncnn yolu:</strong> tek dosya, Python ortamı gerekmez; <code>sd-cli</code> ya da <code>Real-ESRGAN-ncnn-vulkan</code> gibi süreç olarak çağrılır; Vulkan ile NVIDIA dışı kartlar; her üretim tek süreç (boşaltma = süreci kapatma). Yedek arka uç: stable-diffusion.cpp (≈2,7× yavaş).</li>
+          <li><strong>Parçalar:</strong> yeni "video klip" yetenek bayrağı; görsel motoru arayüzünün eşi bir video klip motoru arayüzü (<code>GenerateAsync</code> + ücretli adımdan önce <code>Problem</code>); soyut yerel taban → mühürlü H3-ncnn sınıfı (<code>--estimate-memory</code> ile plan, bütçeleri programın bellek planlayıcısından verir, iptalde süreci öldürür); GPU kilidi içinde tek model; araç bileşeni (sabit sürüm + SHA-256) ve ağırlık bileşeni (yalnız gereken küme, önce disk denetimi, geçici klasör programın veri klasöründe); uygunluk sınıfı (kırmızı: disk / kart yetmez, sarı: saatler sürer); lisans onayı sınıfı (bölge + çıktı + "makine üretimi"); DI'dan "sahne geçiş klibi" video adımı; birleştirmede klip sesi için yeni filtre parçası; varsayılan model yok.</li>
+        </ul>
+
+        <div class="callout callout--danger">
+          <p class="callout__title">Riskler</p>
+          <p>6 GB'ta kanıtlanmadı, 8 GB Windows raporu çöküyor · 128–206 GB disk + ≈40 GB geçici · klip başına saatler (yalnız gece kuyruğuna uygun) · lisansın çıktı gösterim yasağı ve kullanıcı bölgesi · 11 günlük, tek bakımcılı depo, üçüncü kişinin çevirdiği ağırlıklar · yerelde H3-Context-IR yok, rough modları hareket ve sesi değiştirir · Türkçe diyalog yok.</p>
+        </div>
+
+        <div class="tablewrap">
+          <table class="data">
+            <caption>Durum → öneri</caption>
+            <thead><tr><th>Durum</th><th>Öneri</th></tr></thead>
+            <tbody>
+              <tr><td>Ticari olmayan modelleri onayla kabul eden açık kaynak program, ≥16–24 GB kart, geniş disk</td><td>Deneysel "geçiş klibi" adımı (lisans onayı + uygunluk renkleri)</td></tr>
+              <tr><td>Aynı program, 6–8 GB kart</td><td>"Deneysel, saatler sürer, kanıtlanmadı" uyarısıyla; asla varsayılan değil</td></tr>
+              <tr><td>Ücretli kapalı ürün</td><td>Yerel H3 yok; çevrimiçi MiniMax API ya da Wan 2.x / LTX-2</td></tr>
+              <tr><td>Görsel / müzik / anlatım</td><td>H3 yerine geçmez; mevcut modeller kalır</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- ===================================================== -->
+        <h2 id="kaynakca"><span class="h-num">§ 8</span>Kaynakça</h2>
+
+        <p>Tam liste <a href="arastirma.md">arastirma.md</a> § 8'de.</p>
+
+        <ul class="sources">
+          <li><span class="src-n">01</span><span><strong>h3-ncnn-vulkan:</strong> <a href="https://github.com/nihui/h3-ncnn-vulkan">depo</a> · <a href="https://raw.githubusercontent.com/nihui/h3-ncnn-vulkan/master/README.md">README</a> · <a href="https://github.com/nihui/h3-ncnn-vulkan/releases">sürümler</a> · <a href="https://github.com/nihui/h3-ncnn-vulkan/issues/9">#9</a> · <a href="https://github.com/nihui/h3-ncnn-vulkan/issues/10">#10</a> · <a href="https://github.com/nihui/h3-ncnn-vulkan/issues/11">#11</a> · <a href="https://huggingface.co/nihui-szyl/h3-ncnn">HF ağırlıklar</a></span></li>
+          <li><span class="src-n">02</span><span><strong>MiniMax:</strong> <a href="https://huggingface.co/MiniMaxAI/MiniMax-H3">H3 model kartı</a> · <a href="https://huggingface.co/MiniMaxAI/MiniMax-H3/raw/main/LICENSE">H3 LICENSE</a> · <a href="https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/docs/QA-about-License.md">Lisans Q&amp;A</a> · <a href="https://huggingface.co/MiniMaxAI/MiniMax-H3-Image">H3-Image</a> · <a href="https://huggingface.co/MiniMaxAI/MiniMax-H3-Image/raw/main/LICENSE">H3-Image LICENSE</a> · <a href="https://huggingface.co/Comfy-Org/MiniMax-H3">Comfy-Org/MiniMax-H3</a></span></li>
+          <li><span class="src-n">03</span><span><strong>Haber ve topluluk:</strong> <a href="https://www.deeplearning.ai/the-batch/minimaxs-state-of-the-art-video-model-is-only-minimally-open">The Batch</a> · <a href="https://the-decoder.com/chinas-minimax-h3-is-the-first-open-model-to-top-an-ai-video-ranking/">the-decoder</a> · <a href="https://cryptobriefing.com/minimax-h3-outperforms-hunyuanvideo/">cryptobriefing</a> · <a href="https://hermes-ai.net/news/minimax-h3-shrinks-to-8-9-gb-so-consumer-gpus-can-run-it/">hermes-ai</a> · <a href="https://www.mindstudio.ai/blog/minimax-h3-run-locally-guide">mindstudio</a> · <a href="https://dev.to/tf6cool/i-compared-minimax-h3-runs-from-6gb-to-20gb-vram-heres-what-i-learned-2jpj">dev.to</a></span></li>
+          <li><span class="src-n">04</span><span><strong>X gönderileri:</strong> <a href="https://x.com/oliviscusAI/status/2126923903138226401">@oliviscusAI</a> · <a href="https://x.com/HeLi8866/status/2127016217055732062">@HeLi8866</a> · <strong>LingBot-Map:</strong> <a href="https://github.com/Robbyant/lingbot-map">depo</a> · <a href="https://arxiv.org/pdf/2604.14141">arXiv 2604.14141</a></span></li>
+        </ul>
+
+      </div>
+
+    </div>
+  </main>
+</div>
+
+<script src="../../../assets/app.js"></script>
+</body>
+</html>

@@ -18,6 +18,7 @@ Videoyu kodla, yapay zekâ ajanıyla ya da yapay zekâ video modelleriyle ürete
 | [cinecode](cinecode.md) | Kodlama ajanına tek fikirden senaryoyu yazdırıp her kareyi headless Chrome'da kodla çizdiren, sesi tasarlayıp MP4 veren film becerisi. | MIT (giren malzeme kendi lisansında) | Ücretsiz (ajan kullanımı kendi hesabından) | 29.11.2026 |
 | [OpenMotion](openmotion.md) | Referans videoyu çekim çekim çözümleyip kendi marka varlıklarınla HTML olarak yeniden kuran, zaman çizelgesi editörlü ve MP4 çıkaran ajan stüdyosu. | Apache-2.0 (şablon ve medya ayrı lisanslı) | Ücretsiz (ajan ve model kendi hesabından) | 29.11.2026 |
 | [H3-Tiny](minimax-h3-tiny.md) | MiniMax H3 sesli video modelini eğitimsiz yapısal budamayla 33 milyardan 17 milyar parametreye, damıtmayla 14 milyara indirir; ComfyUI dosyaları da var. | Kod Apache-2.0; ağırlıklar bölge kısıtlı | Ücretsiz | 29.11.2026 |
+| [h3-ncnn-vulkan](h3-ncnn-vulkan.md) | MiniMax H3'ü Python'suz, Vulkan'lı tek dosyayla BF16 çalıştırır; ağırlık akıtmayla düşük VRAM planı (6 GB iddiası kanıtlanmadı), 128–206 GB disk. | Kod Apache-2.0; ağırlıklar bölge kısıtlı | Ücretsiz | 30.11.2026 |
 
 ## İlgili konular
 

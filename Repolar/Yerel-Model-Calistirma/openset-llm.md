@@ -1,6 +1,6 @@
 # openset-llm (opensetlabs/openset-llm)
 
-> Yazılma tarihi: 29 Kasım 2026 · Son doğrulama: 29 Kasım 2026 · Durum: aktif, çok yeni (depo 13.11.2026; son sürüm v0.3.4, 27.11.2026)
+> Yazılma tarihi: 29 Kasım 2026 · Son doğrulama: 30 Kasım 2026 · Durum: aktif, çok yeni (depo 13.11.2026; son sürüm v0.3.4, 27.11.2026)
 
 | Künye | |
 |---|---|
@@ -71,6 +71,32 @@ Docker: `docker run --rm -p 127.0.0.1:8080:8080 -v openset-llm-models:/data/mode
   - Sunucuda kimlik doğrulama yok; yalnız 127.0.0.1'e bağlanmalı.
   - Depo iki haftalık (13.11.2026), ölçümlerin tamamı tek ekibin; `bench/` ile yeniden üretilebilir deniyor ama kayıtlı ajan oturumu ve geniş istem kümesi yayımlanmamış. Bağımsız doğrulama bu kayıt için bulunmadı.
 
+## 30.11.2026 eki: X gönderisi doğrulaması ve modelin kalite kaybı
+
+**Gönderi** (@TeksEdge, 29.11.2026, ≈43 bin görüntülenme): "27B model, 8 GB RAM'li GPU'suz PC'de 17–20 tok/sn"; Bonsai-2-27B (5,95 GB), 8 çekirdek / 8 GB, ik_llama.cpp'den ≈4×, PrismML çatalından ≈6× hızlı; üçlü CPU çekirdekleri, MTP spekülatif çözme, OpenAI uyumlu API, Linux / WSL2, MIT, hazır ikili ve Docker; "ucuz mini PC'ler ve eski bilgisayarlar GPU'suz yerel yapay zekâ sunucusu olur". Metin `api.fxtwitter.com` aynasından okundu (X doğrudan okumayı engelliyor).
+
+| İddia | Hüküm | Dayanak |
+|---|---|---|
+| 8 GB RAM, GPU yok, 27B | ✅ DOĞRU | README; ama çalışan model Qwen3.8-27B'nin üçlü (≈1,72 bit) türevi |
+| 17–20 tok/sn | ⚠ KOŞULLU | Yazarın kendi ölçümü, **AVX-512'li Ice Lake Xeon bulut makinesinde** (8 vCPU = 8 fiziksel çekirdek gibi). README hâlâ: "gerçek AVX2'li masaüstü ve dizüstü yongalarında ölçüm sırada" — AVX2 yolu sunucuda 6–9 tok/sn |
+| ≈4× / ≈6× hızlı | ⚠ KOŞULLU | Ice Lake'te 4,2–4,3× / 5,9–6,1×; Zen 4'te 2,77× / 5,46×. Bağımsız ölçüm yok (sorunlarda da yok) |
+| "Eski bilgisayarlar, mini PC'ler" | ❌ ABARTI | Ölçülmemiş; çoğu tüketici işlemcisinde AVX-512 yok; 8 GB'ta model belleğin neredeyse tamamını alır |
+| Hazır ikili + Docker | ✅ DOĞRU | v0.3.3 / v0.3.4'te yalnız `openset-llm-linux-x86_64.tar.gz` + `SHA256SUMS`, GHCR imajı; **Windows'a doğal ikili yok**, yalnız WSL2 (glibc ≥2.35) |
+| MIT | ✅ DOĞRU | Motor MIT; model Apache-2.0 |
+
+**Modelin kalite kaybı** (PrismML model kartı, düşünme kipi, 14 ölçüt, kendi raporu): ortalama 84,78 / tam hassasiyet 86,32 (≈%98,2). Matematik 96,57 / 97,06, kodlama 89,42 / 89,07, talimat izleme 82,66 / 81,25, ajan / araç çağırma 74,92 / 76,74; en büyük kayıp bilgi ve akıl yürütmede (79,86 / 85,55) ve görmede (66,19 / 71,36). Karşılaştırma: 4 bit UD-Q4_K_XL 85,18, 2 bit IQ2_XXS 72,59. Paketler: PTQ1_0 5,95 GB ve PQ2_0 7,21 GB yalnız PrismML çatalında; **Q2_0 7,63 GB standart llama.cpp'de (b11556 ve sonrası) çalışır**. Model kartı dil listesi vermiyor (Türkçe doğrulanmadı). [RESMÎ — model kartı]
+
+**Bakım:** 13.11.2026'dan beri çok hızlı: 27.11.2026'da tek günde 5 sürüm (v0.3.0–v0.3.4), 29.11.2026'da hâlâ açılan sorunlar ve düzeltme PR'ları (güncelleyicinin özel kurulum klasörünü yok sayması #151, yeni mimari desteği isteği #156). İndirilen dosyanın GGUF olup olmadığını denetlemeyen kurulum açığı (#146) 27.11.2026'da kapatıldı. [RESMÎ — GitHub]
+
+**Masaüstü programlar için durum → öneri:**
+
+| Durum | Öneri |
+|---|---|
+| OpenAI uyumlu yerel sunucu adresi kabul eden program | Kod gerekmez; kullanıcı WSL2'de ya da Linux'ta `./serve` açar, adresi ayara yazar. Lisans (MIT + Apache-2.0) ticari üründe de engel değil |
+| Programın kendisi motoru indirip kuracaksa (Windows) | Uygun değil: doğal Windows ikilisi yok, WSL2 kurulumu ve bellek ayarı kullanıcıdan istenir |
+| GPU'lu Windows makine | Aynı modelin Q2_0 dosyası standart llama.cpp (Vulkan / CUDA) ile çalışır; ya da 6–8 GB kartta daha küçük bir model GPU'da çok daha hızlı olur |
+| GPU'suz Linux sunucu / bulut | En güçlü kullanım: toplu özet, sınıflandırma, konsept/metin taslağı gibi işlerde token ücretsiz uç nokta (AVX-512'li işlemci tercih) |
+
 ## Alternatifler
 
 - [colibri](colibri.md) — çok daha büyük MoE modelleri diskten akıtarak çalıştırır; büyük modellerde çok daha yavaş (Apache-2.0).
@@ -84,7 +110,7 @@ OpenAI uyumlu uç nokta kabul eden her uygulamaya kod değişikliği olmadan "ku
 
 ## Keşif kaynağı
 
-Instagram gönderisi (@githunt.sh), 27.11.2026; depo arama ile bulundu. 29.11.2026'da okundu. Gönderideki "ekran kartsız 8 GB'ta çalışır, mevcut araçlarla uyumlu" iddiası README ile uyuşuyor; "sıradan bilgisayar" ve "tam model" kısımları yukarıdaki koşullarla (AVX-512 hızı, üçlü ağırlıklı türev) okunmalı.
+Instagram gönderisi (@githunt.sh), 27.11.2026; depo arama ile bulundu. 29.11.2026'da okundu. X gönderisi (@TeksEdge), 29.11.2026; 30.11.2026'da okundu (yukarıdaki ek). Gönderideki "ekran kartsız 8 GB'ta çalışır, mevcut araçlarla uyumlu" iddiası README ile uyuşuyor; "sıradan bilgisayar" ve "tam model" kısımları yukarıdaki koşullarla (AVX-512 hızı, üçlü ağırlıklı türev) okunmalı.
 
 ## Kaynaklar
 
@@ -92,7 +118,10 @@ Instagram gönderisi (@githunt.sh), 27.11.2026; depo arama ile bulundu. 29.11.20
 - [LICENSE](https://raw.githubusercontent.com/opensetlabs/openset-llm/main/LICENSE) — MIT [RESMÎ]
 - [NOTICE](https://raw.githubusercontent.com/opensetlabs/openset-llm/main/NOTICE) — dayandığı projeler ve model lisansları [RESMÎ]
 - [Sürüm akışı](https://github.com/opensetlabs/openset-llm/releases.atom) — v0.3.4, 27.11.2026; son commit 28.11.2026 [RESMÎ]
-- [prism-ml/Ternary-Bonsai-2-27B-gguf](https://huggingface.co/prism-ml/Ternary-Bonsai-2-27B-gguf) — model; Hugging Face kaydında lisans apache-2.0 [RESMÎ]
+- [prism-ml/Ternary-Bonsai-2-27B-gguf](https://huggingface.co/prism-ml/Ternary-Bonsai-2-27B-gguf) — model; lisans Apache-2.0, ölçüt tablosu [RESMÎ]
+- [Sürümler (GitHub API)](https://api.github.com/repos/opensetlabs/openset-llm/releases) — yalnız Linux x86-64 ikilisi [RESMÎ]
+- [Sorunlar](https://github.com/opensetlabs/openset-llm/issues) — #146, #151, #156 [RESMÎ]
+- [X gönderisi (@TeksEdge)](https://x.com/TeksEdge/status/2126851638811910328) [3. TARAF]
 
 ---
 

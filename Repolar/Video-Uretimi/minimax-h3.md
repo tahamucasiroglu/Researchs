@@ -25,6 +25,8 @@ Genel amaçlı "omni-modal" üretici: metin, görsel, video ve ses bağlamından
 
 Topluluk yolları: OpenVDN'in 8 adımlı damıtılmış VDN-H3'ü, [FreeVideo](freevideo.md) (≥8 GB), [VideoTurko](videoturko.md) (4 GB iddiası), [stable-diffusion.cpp](../Yerel-Model-Calistirma/stable-diffusion-cpp.md).
 
+30.11.2026 eki: Python'suz Vulkan portu [h3-ncnn-vulkan](h3-ncnn-vulkan.md) (BF16, ağırlık akıtma); "4 GB RAM + 6 GB VRAM" iddiasının doğrulaması [MiniMax H3 yerelde](../../Programlama/Yapay-Zeka/minimax-h3-yerel/) araştırmasında. Kardeş görsel modeli MiniMax-H3-Image'ın lisansı orada okundu: aynı bölge ve çıktı kısıtı, ticari eşik yıllık 1 M$ ya da barındırılan hizmet.
+
 ## Lisansın önemli maddeleri
 
 Lisans metni doğrudan okundu (25.11.2026). [RESMÎ — LICENSE]

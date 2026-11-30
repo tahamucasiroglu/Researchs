@@ -24,7 +24,7 @@ Karşılaşılan açık kaynak depoların ve araçların **kategorili, repo repo
 
 | Kategori | İçerik |
 |---|---|
-| [Video Üretimi](Video-Uretimi/) | Kodla video, yapay zekâ ajanıyla animasyon ve reklam üretimi, video modelleri: Remotion Agent Skills, raea, ReelMimic, Starpop, rea-video, MiniMax H3, VideoTurko, FreeVideo, Higgsfield, cinecode, OpenMotion, H3-Tiny. |
+| [Video Üretimi](Video-Uretimi/) | Kodla video, yapay zekâ ajanıyla animasyon ve reklam üretimi, video modelleri: Remotion Agent Skills, raea, ReelMimic, Starpop, rea-video, MiniMax H3, VideoTurko, FreeVideo, Higgsfield, cinecode, OpenMotion, H3-Tiny, h3-ncnn-vulkan. |
 | [Klip Üretimi](Klip-Uretimi/) | Uzun videodan / yayından dikey shorts çıkaran araçlar: OpenShorts, SupoClip, Cutawan, Clips Kitty, SPclips, Void Studio. |
 | [Altyazı](Altyazi/) | Altyazı zamanlama ve eşitleme: FFsubsync. |
 | [İndirme Yöneticileri](Indirme-Yoneticileri/) | Dosya, video, torrent ve canlı akış indiricileri: Mister Download Manager, Ghost Downloader 3, N_m3u8DL-RE, Streamlink, OmniGet, Prism. |
@@ -34,7 +34,7 @@ Karşılaşılan açık kaynak depoların ve araçların **kategorili, repo repo
 | [Not ve Bilgi Yönetimi](Not-ve-Bilgi-Yonetimi/) | Not uygulamaları ve notları bağlantılı bilgi tabanına çeviren araçlar: claude-obsidian, Quiet.md, wallabag. |
 | [3B Grafik](3B-Grafik/) | 3B motorlar, sahne üretimi ve videodan 3B yeniden kurma: Crucible, Estella, ABot-Recon. |
 | [Harita Verisi](Harita-Verisi/) | Harita ve tarihî sınır veri setleri: Cliopatria, historical-basemaps. |
-| [Yerel Model Çalıştırma](Yerel-Model-Calistirma/) | Dil, görsel ve video modellerini kendi bilgisayarında çalıştıran motorlar: stable-diffusion.cpp, freeimage-local, FreeToken, Edge0, colibri, Hob, openset-llm, Hy-MT2, kimi-k3-in-c. |
+| [Yerel Model Çalıştırma](Yerel-Model-Calistirma/) | Dil, görsel ve video modellerini kendi bilgisayarında çalıştıran motorlar: stable-diffusion.cpp, freeimage-local, FreeToken, Edge0, colibri, Hob, openset-llm, Hy-MT2, kimi-k3-in-c, USB-Uncensored-LLM. |
 | [Yeşil Ekran ve Maskeleme](Yesil-Ekran-ve-Maskeleme/) | Chroma key, bölütleme ve matting: SAM 2, BiRefNet, rembg, RobustVideoMatting, MatAnyone, ffmpeg süzgeçleri, Murdoink, CapCut. |
 | [Sosyal Medya Paylaşımı](Paylasim/) | Çok platforma zamanlı paylaşım: Postiz. |
 | [Ajan Araçları](Ajan-Araclari/) | Kodlama ajanlarına yeni yetenek kazandıran araçlar: phone-harness, klad, unslop-anything, PI-Desktop, Pi Bot, go-bot, Pi Agent Computer Use, Coucou, API Anything, Hyperresearch, improve, Human Review, Claude SEO, mobile-agent-testers, Opik, yade-mcp. |
@@ -145,7 +145,7 @@ Karşılaşılan açık kaynak depoların ve araçların **kategorili, repo repo
 | [Pake](Masaustu-Araclari/pake.md) | Masaüstü Araçları | GPL-3.0 + çıktı istisnası | CLI ücretsiz; masaüstü uygulaması ücretli | 29.11.2026 |
 | [Kiri](Bulut-Altyapi/kiri.md) | Bulut Altyapı | Apache-2.0 (ad ve logo hariç) | Ücretsiz | 29.11.2026 |
 | [Hob](Yerel-Model-Calistirma/hob.md) | Yerel Model Çalıştırma | MIT (modeller ayrı) | Ücretsiz | 29.11.2026 |
-| [openset-llm](Yerel-Model-Calistirma/openset-llm.md) | Yerel Model Çalıştırma | MIT (ağırlıklar Apache-2.0) | Ücretsiz | 29.11.2026 |
+| [openset-llm](Yerel-Model-Calistirma/openset-llm.md) | Yerel Model Çalıştırma | MIT (ağırlıklar Apache-2.0) | Ücretsiz | 30.11.2026 |
 | [Hy-MT2](Yerel-Model-Calistirma/hy-mt2.md) | Yerel Model Çalıştırma | Apache-2.0 (kod ve ağırlıklar) | Ücretsiz | 29.11.2026 |
 | [kimi-k3-in-c](Yerel-Model-Calistirma/kimi-k3-in-c.md) | Yerel Model Çalıştırma | Apache-2.0 (model: Kimi K3 License) | Ücretsiz | 29.11.2026 |
 | [OpenWA](Mesajlasma/openwa.md) | Mesajlaşma | MIT | Ücretsiz (sunucu maliyeti sende) | 29.11.2026 |
@@ -154,6 +154,8 @@ Karşılaşılan açık kaynak depoların ve araçların **kategorili, repo repo
 | [yesitsme](Guvenlik/yesitsme.md) | Güvenlik | Görünmüyor (LICENSE dosyası yok) | Ücretsiz | 29.11.2026 |
 | [Dorks Eye](Guvenlik/dorks-eye.md) | Güvenlik | AGPL-3.0 | Ücretsiz | 29.11.2026 |
 | [reverse-SynthID](Guvenlik/reverse-synthid.md) | Güvenlik | Özel araştırma lisansı (ticari olmayan) | Ücretsiz (ticari kullanım ayrı lisans) | 29.11.2026 |
+| [h3-ncnn-vulkan](Video-Uretimi/h3-ncnn-vulkan.md) | Video Üretimi | Kod Apache-2.0; ağırlıklar bölge kısıtlı | Ücretsiz | 30.11.2026 |
+| [USB-Uncensored-LLM](Yerel-Model-Calistirma/usb-uncensored-llm.md) | Yerel Model Çalıştırma | Lisans dosyası yok (modeller kendi lisansında) | Ücretsiz | 30.11.2026 |
 
 ## İlgili bölümler
 

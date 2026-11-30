@@ -35,7 +35,7 @@ Dile ve platforma göre ayrılmış anahtar kelime listeleri: her başlık için
 | [Go](Programlama/Go/) | Sade sözdizimi, goroutine/channel eşzamanlılık modeli, standart kütüphane ve bulut araçlarındaki yeri. |
 | [Rust](Programlama/Rust/) | Sahiplik ve ödünç alma modeli, tip sistemi, güvenli eşzamanlılık ve öğrenme maliyeti. |
 | [Blockchain](Programlama/Blockchain/) | Dil değil alan: temeller, Solidity ve akıllı sözleşmeler, JS/.NET ile dApp geliştirme, diğer zincirler, güvenlik ve proje fikirleri. |
-| [Yapay Zekâ](Programlama/Yapay-Zeka/) | Dil değil alan: hazır yapay zekâ modellerini kullanmak; görüntü netleştirme (super-resolution, yüz düzeltme) kodla video üretimi (Remotion), Claude ile video üretim sistemi ve yerel çok dilli TTS modelleri; modeller, lisanslar, ölçümler. Ayrıca yapay zekâ kodlama ajanlarıyla geliştirme şablonu (ANEW). |
+| [Yapay Zekâ](Programlama/Yapay-Zeka/) | Dil değil alan: hazır yapay zekâ modellerini kullanmak; görüntü netleştirme (super-resolution, yüz düzeltme) kodla video üretimi (Remotion), Claude ile video üretim sistemi, yerel çok dilli TTS modelleri ve MiniMax H3 yerel çalıştırma iddiası doğrulaması; modeller, lisanslar, ölçümler. Ayrıca yapay zekâ kodlama ajanlarıyla geliştirme şablonu (ANEW). |
 | [Veritabanı ve SQL](Programlama/Veritabani-SQL/) | Dil değil alan: SQL dili ve ilişkisel veritabanları. İlk konu: mülakat ve online kodlama sınavları için SQL mülakat rehberi (JOIN'ler, NULL, gruplama, window fonksiyonları, SQLite / PostgreSQL / SQL Server / MySQL farkları). |
 | [Proje Fikirleri](Programlama/proje-fikirleri/) | Öğrenileni kanıtlamak için tek dosyalık denemelerden portfolyo projelerine kadar seviyeli proje kataloğu. |
 
@@ -64,7 +64,7 @@ Karşılaşılan açık kaynak depoların ve araçların kategorili, repo repo k
 
 | Kategori | Açıklama |
 |---|---|
-| [Video Üretimi](Repolar/Video-Uretimi/) | Kodla video, yapay zekâ ile animasyon / reklam üretimi ve video modelleri: Remotion Agent Skills, raea, ReelMimic, Starpop, rea-video, MiniMax H3, VideoTurko, FreeVideo, Higgsfield, cinecode, OpenMotion, H3-Tiny. |
+| [Video Üretimi](Repolar/Video-Uretimi/) | Kodla video, yapay zekâ ile animasyon / reklam üretimi ve video modelleri: Remotion Agent Skills, raea, ReelMimic, Starpop, rea-video, MiniMax H3, VideoTurko, FreeVideo, Higgsfield, cinecode, OpenMotion, H3-Tiny, h3-ncnn-vulkan. |
 | [Klip Üretimi](Repolar/Klip-Uretimi/) | Uzun videodan dikey shorts çıkaran araçlar: OpenShorts, SupoClip, Cutawan, Clips Kitty, SPclips, Void Studio. |
 | [Altyazı](Repolar/Altyazi/) | Altyazı zaman eşitleme: FFsubsync. |
 | [İndirme Yöneticileri](Repolar/Indirme-Yoneticileri/) | Dosya, video, torrent ve canlı akış indiricileri: Mister Download Manager, Ghost Downloader 3, N_m3u8DL-RE, Streamlink, OmniGet, Prism. |
@@ -74,7 +74,7 @@ Karşılaşılan açık kaynak depoların ve araçların kategorili, repo repo k
 | [Not ve Bilgi Yönetimi](Repolar/Not-ve-Bilgi-Yonetimi/) | Not uygulamaları ve notları bağlantılı bilgi tabanına çeviren araçlar: claude-obsidian, Quiet.md, wallabag. |
 | [3B Grafik](Repolar/3B-Grafik/) | Ajanla sürülen 3B motorlar: Crucible, Estella, ABot-Recon. |
 | [Harita Verisi](Repolar/Harita-Verisi/) | Tarihî sınır veri setleri: Cliopatria, historical-basemaps. |
-| [Yerel Model Çalıştırma](Repolar/Yerel-Model-Calistirma/) | Modelleri kendi bilgisayarında çalıştıran motorlar: stable-diffusion.cpp, freeimage-local, FreeToken, Edge0, colibri, Hob, openset-llm, Hy-MT2, kimi-k3-in-c. |
+| [Yerel Model Çalıştırma](Repolar/Yerel-Model-Calistirma/) | Modelleri kendi bilgisayarında çalıştıran motorlar: stable-diffusion.cpp, freeimage-local, FreeToken, Edge0, colibri, Hob, openset-llm, Hy-MT2, kimi-k3-in-c, USB-Uncensored-LLM. |
 | [Yeşil Ekran ve Maskeleme](Repolar/Yesil-Ekran-ve-Maskeleme/) | Chroma key, bölütleme ve matting: SAM 2, BiRefNet, rembg, RVM, MatAnyone, ffmpeg süzgeçleri, Murdoink, CapCut. |
 | [Sosyal Medya Paylaşımı](Repolar/Paylasim/) | Çok platforma zamanlı paylaşım: Postiz. |
 | [Ajan Araçları](Repolar/Ajan-Araclari/) | Kodlama ajanlarına yeni yetenek kazandıran araçlar: phone-harness, klad, unslop-anything, PI-Desktop, Pi Bot, go-bot, Pi Agent Computer Use, Coucou, API Anything, Hyperresearch, improve, Human Review, Claude SEO, mobile-agent-testers, Opik, yade-mcp. |
