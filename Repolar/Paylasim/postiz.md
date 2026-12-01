@@ -45,6 +45,8 @@ README'deki Docker kurulum belgesiyle kurulur; ardından her platform için geli
 
 X gönderisi (@Avenoxai, "ücretli iş ortaklığı" etiketli; Postiz kurucusunun 5 M$ ARR postunu alıntılıyor — rakam doğrulanmadı), 24.11.2026; 25.11.2026'da okundu.
 
+Yeniden karşılaşma: X gönderisi (@Avenoxai, 30.11.2026, yine "ücretli iş ortaklığı" etiketli), 1.12.2026'da okundu. Alıntılanan makale, dil modelinin JSON ile slayt metni yazdığı, bir Python/Pillow betiğinin 1080x1920 slaytları çizdiği ve Postiz'in bunları TikTok'a taslak olarak zamanladığı bir hattı anlatıyor; gönderideki kullanıcı ve müşteri sayıları doğrulanamaz. 1.12.2026'da ≈42,8k yıldız, AGPL-3.0. Hattın teknik çözümlemesi: [Three.js ile video üretimi](../../Programlama/Yapay-Zeka/kodla-video/threejs-ile-video.md).
+
 ## Kaynaklar
 
 - [Postiz GitHub README](https://github.com/gitroomhq/postiz-app) [RESMÎ]

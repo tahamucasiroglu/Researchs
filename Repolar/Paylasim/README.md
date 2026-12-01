@@ -7,6 +7,7 @@ Videoyu ve gönderiyi birden çok sosyal platforma zamanlayıp paylaşan araçla
 | Kayıt | Ne yapar | Lisans | Ücret | Son doğrulama |
 |---|---|---|---|---|
 | [Postiz](postiz.md) | Zamanlama, otomasyon, analiz; MCP/CLI ile ajan yüzeyi, yapay zekâ klip kesme. | AGPL-3.0 | Ücretsiz (kendin barındır) / bulut ücretli | 25.11.2026 |
+| [AutoSocial Studio](autosocial-studio.md) | TikTok, Instagram ve YouTube'a kısa videoları yerel kuyruktan zamanlayıp resmî API yerine Playwright tarayıcı otomasyonuyla yükleyen panel. | MIT | Ücretsiz | 01.12.2026 |
 
 ## İlgili konular
 

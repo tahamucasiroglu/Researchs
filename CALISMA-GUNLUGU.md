@@ -4,6 +4,9 @@ Ne zaman ne çalıştığımın kısa kaydı. Tarihler, çalışmanın yapıldı
 
 ← [Ana sayfa](README.md)
 
+## Aralık 2026
+
+- **01.12.2026** — Sosyal medya araştırması (21 Instagram + 2 X gönderisi): 20 yeni katalog kaydı (ajan araçları, ağ araçları, video üretimi/düzenleme, klip, paylaşım, güvenlik…); FreeVideo ve Postiz kayıtlarına yeniden karşılaşma notu; Three.js ile video üretimi notu → [Repolar](Repolar/), [Yapay-Zeka/kodla-video](Programlama/Yapay-Zeka/kodla-video/threejs-ile-video.md)
 ## Kasım 2026
 
 - **30.11.2026** — YouTube API sayfası baştan yazıldı: masaüstü uygulamasından kendi kanalına yükleme rehberi (API listesi, sıfırdan hesap adımları, kanal kademeleri, para kazanmanın etkisi, kapak ve Shorts kapağı, kota birimleri, denetim, ortak istemci / kendi istemcini getir, yasaklanmamak için politikalar, 2025–2026 değişiklikleri); takip bilgileri ek bölümde → [API/Canli-Yayin-ve-Video/YouTube.md](API/Canli-Yayin-ve-Video/YouTube.md)

@@ -12,6 +12,7 @@ Uzun bir videodan (podcast, yayın, VOD, röportaj) kısa dikey klipler (Shorts,
 | [Clips Kitty](clips-kitty.md) | Windows'ta tamamen yerel (Whisper + Ollama) yayın klipçisi; 19 dil, dublaj, MCP, eklentiler. | AGPL-3.0 | Ücretsiz | 24.11.2026 |
 | [SPclips](spclips.md) | Twitch/Kick klibini tarayıcıda kamera + oyun düzeninde dikey videoya çeviren SaaS; karaoke altyazı, sohbet katmanı. | Kapalı | 0 / 4,99 / 9,99 €/ay | 25.11.2026 |
 | [Void Studio](void-studio.md) | Klipleme, kayıt, gürültü temizleme ve kapağı toplayan yerel Windows uygulaması; çok erken sürüm. | Kapalı | Ücretsiz katman / 25 $ ömür boyu | 25.11.2026 |
+| [AutoClip](autoclip.md) | Uzun videodan, bağlantıdan veya canlı yayın tekrarından en iyi anları bulup altyazılı, yeniden çerçevelenmiş kısa klipler üreten yerel öncelikli araç. | MIT | Ücretsiz; bulut model API'si kendi hesabından | 01.12.2026 |
 
 ## Bu kategoride dikkat edilecekler
 

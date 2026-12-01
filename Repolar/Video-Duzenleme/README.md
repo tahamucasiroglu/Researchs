@@ -12,6 +12,7 @@
 | [Concat](concat.md) | Çevrimdışı çalışan, yerel yapay zekâ ile altyazı, ses ayırma ve arka plan kaldırma yapan, filigransız 4K dışa aktaran çok platformlu video editörü. | AGPL-3.0-or-later (ticari lisans ayrı) | Ücretsiz | 29.11.2026 |
 | [PySceneDetect](pyscenedetect.md) | Videodaki kesimleri bulup sahne listesini çıkaran, videoyu sahnelere bölen ve her sahneden kare kaydeden komut satırı aracı ve Python kütüphanesi. | BSD-3-Clause | Ücretsiz | 29.11.2026 |
 | [CompressO](compresso.md) | Video, görsel ve ses dosyalarını kalite düzeyine ya da hedef boyuta göre çevrimdışı sıkıştıran, CLI ve MCP sunucusu da olan masaüstü uygulaması. | AGPL-3.0 | Ücretsiz | 29.11.2026 |
+| [Drift](drift.md) | Qt 6 ve FFmpeg tabanlı, cihazda altyazı ve nesne ayırma sunan, MCP ile pencere olmadan sürülebilen açık kaynak masaüstü video editörü. | GPL-3.0 | Ücretsiz | 01.12.2026 |
 
 ## İlgili konular
 

@@ -61,6 +61,8 @@ Yerel model çalıştıran araçlar için "donanıma göre biçim ve çekirdek s
 
 Instagram gönderisi (@githubsignals), 29.10.2026; 25.11.2026'da okundu.
 
+Yeniden karşılaşma: Instagram gönderisi (@githubprojects, "8 GB VRAM'li ev kartında MiniMax H3"), 1.12.2026'da okundu. O tarihteki GitHub değerleri: ≈5,6k yıldız, son sürüm v0.6.19 (30.11.2026); README'ye göre v0.4.0'dan beri kodlama ajanlarıyla (Claude Code, Codex) üretim, 1 dakikayı aşan video ve zaman çizelgesi düzenleme, v0.5.0'da H3 Image (16 MP'ye kadar görsel) eklenmiş; toplam indirme ≈82 GB [RESMÎ — README, 1.12.2026]. Bu kaydın geri kalanı 25.11.2026 durumunu anlatır.
+
 ## Kaynaklar
 
 - [FreeVideo GitHub README](https://github.com/FlashML-org/FreeVideo) [RESMÎ]

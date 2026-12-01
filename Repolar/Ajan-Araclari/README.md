@@ -22,6 +22,11 @@ Yapay zekâ kodlama ajanlarına (Claude Code, Codex vb.) yeni bir yetenek kazand
 | [mobile-agent-testers](mobile-agent-testers.md) | GitHub Actions üzerinde her biri kendi iOS simülatörü ya da Android emülatörü olan Claude Code ajanlarıyla mobil uygulamayı persona bazlı keşif testinden geçirir. | MIT | Araç ücretsiz; model kullanımı ücretli | 29.11.2026 |
 | [Opik](opik.md) | LLM uygulamalarının ve ajanların her adımını iz ağacı olarak kaydeden, puanlayan ve üretimde izleyen, kendi sunucunda barındırılabilen gözlemlenebilirlik ve değerlendirme platformudur. | Apache-2.0 | Kendi sunucunda ücretsiz; bulut planları var | 29.11.2026 |
 | [yade-mcp](yade-mcp.md) | Yapay zekâ ajanının sohbet üzerinden YADE ayrık eleman (taneli malzeme) simülasyonu kurup çalıştırmasını sağlayan MCP sunucusudur. | MIT | Ücretsiz | 29.11.2026 |
+| [last30days](last30days.md) | Bir konuda Reddit, X, YouTube, HN, Polymarket ve web'de son 30 günü tarayıp etkileşime göre puanlayan ve kaynaklı özet yazan ajan becerisi. | MIT | Ücretsiz; bazı kaynaklar ücretli API anahtarı | 01.12.2026 |
+| [Switch](switch.md) | Claude Code, Codex, Cursor gibi kodlama ajanlarını Slack, Teams, Discord, Telegram ve Mattermost kanallarına ekip arkadaşı olarak bağlayan, kendi sunucunda çalışan orkestrasyon aracı. | Apache-2.0 + Commons Clause (OSI değil) | Kendi sunucunda ücretsiz; satış yasak | 01.12.2026 |
+| [Nod](nod.md) | n8n ekibinin, gerçek sitelerde kişisel işleri yapan ve beklenmeyen her eylemden önce onay isteyen, kendi bilgisayarında çalışan kişisel ajanı. | Apache-2.0 | Ücretsiz; ChatGPT Plus/Pro ya da API anahtarı | 01.12.2026 |
+| [AgentTrail](agenttrail.md) | Claude Code ve Codex oturumlarının planını, araç çağrılarını ve dokunduğu dosyaları proje haritası üzerinde canlı gösteren yerel, salt okunur gözlem panosu. | MIT | Ücretsiz | 01.12.2026 |
+| [It](it-ajan-ekranlari.md) | Ajanın kullanıcının dizüstü, telefon ya da TV ekranına beyaz tahta, plan ya da inceleme panosu gibi canlı sayfa koyup her dokunuşu konuşmaya geri taşıdığı yerel araç. | Source-available (OSI değil) | Ücretsiz | 01.12.2026 |
 
 ## İlgili konular
 

@@ -19,6 +19,8 @@ Videoyu kodla, yapay zekâ ajanıyla ya da yapay zekâ video modelleriyle ürete
 | [OpenMotion](openmotion.md) | Referans videoyu çekim çekim çözümleyip kendi marka varlıklarınla HTML olarak yeniden kuran, zaman çizelgesi editörlü ve MP4 çıkaran ajan stüdyosu. | Apache-2.0 (şablon ve medya ayrı lisanslı) | Ücretsiz (ajan ve model kendi hesabından) | 29.11.2026 |
 | [H3-Tiny](minimax-h3-tiny.md) | MiniMax H3 sesli video modelini eğitimsiz yapısal budamayla 33 milyardan 17 milyar parametreye, damıtmayla 14 milyara indirir; ComfyUI dosyaları da var. | Kod Apache-2.0; ağırlıklar bölge kısıtlı | Ücretsiz | 29.11.2026 |
 | [h3-ncnn-vulkan](h3-ncnn-vulkan.md) | MiniMax H3'ü Python'suz, Vulkan'lı tek dosyayla BF16 çalıştırır; ağırlık akıtmayla düşük VRAM planı (6 GB iddiası kanıtlanmadı), 128–206 GB disk. | Kod Apache-2.0; ağırlıklar bölge kısıtlı | Ücretsiz | 30.11.2026 |
+| [motionmaxxing](motionmaxxing.md) | Ajana HTML, GSAP ve Three.js ile hareketli grafik filmi yazdırıp Chrome ve ffmpeg ile deterministik render eden ve betiklerle denetleyen beceri. | Apache-2.0 (GSAP özel lisanslı) | Ücretsiz; ElevenLabs isteğe bağlı | 01.12.2026 |
+| [ManimGX](manimgx.md) | Manim CE uyumlu Python API'sini Rust ve wgpu çekirdeğiyle çalıştırarak ajanın yazdığı 2B/3B sahneyi hızla MP4'e çeviren motor. | MIT (x264'lü wheel GPL-3.0+) | README'de fiyat yok; çelişkili bilgi | 01.12.2026 |
 
 ## İlgili konular
 

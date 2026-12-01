@@ -12,6 +12,8 @@ Sızma testi (pentest), zafiyet tarama ve güvenlik otomasyonu araçları; ayrı
 | [yesitsme](yesitsme.md) | Ad ile e-posta ya da telefonun bilinen parçalarından olası Instagram hesaplarını üç düzeyli eşleşmeyle listeleyen, hesabın ne kadar bilgi sızdırdığını gösteren OSINT betiği. | Görünmüyor (LICENSE dosyası yok) | Ücretsiz | 29.11.2026 |
 | [Dorks Eye](dorks-eye.md) | Verilen dork sorgusunu beş arama motorunda çalıştırıp sonuç bağlantılarını listeleyen ve dosyaya kaydeden Python 3 betiği. | AGPL-3.0 | Ücretsiz | 29.11.2026 |
 | [reverse-SynthID](reverse-synthid.md) | Google SynthID görsel filigranının yapısını sinyal işlemeyle inceleyen ve buna dayalı bir dedektör sunan bağımsız araştırma projesi. | Özel araştırma lisansı (ticari olmayan) | Ücretsiz (ticari kullanım ayrı lisans) | 29.11.2026 |
+| [CloakBrowser](cloakbrowser.md) | Otomasyonla sürülen tarayıcının bot tespit sistemlerine gerçek kullanıcı gibi görünmesi için parmak izi yamalı kapalı bir Chromium ikilisi ve Python/JS/.NET sarmalayıcısı. | Sarmalayıcı MIT; Chromium ikilisi kısıtlı | Ücretsiz anahtar tek oturum; fazlası ücretli | 01.12.2026 |
+| [Yapay zekâ jailbreak koleksiyonu (togg53192-cmd/jailbreaks)](jailbreak-koleksiyonu.md) | Çok sayıda dil modelinin güvenlik önlemlerini istem yoluyla aşmaya yönelik sistem istemi ve Modelfile koleksiyonu; yalnız yapay zekâ güvenliği bağlamında bilinmesi gereken bir tehdit örneği. | Yok (tanımlanmamış) | Ücretsiz | 01.12.2026 |
 
 ## İlgili konular
 

@@ -4,6 +4,8 @@ React kodundan video üreten Remotion'un kısa başvurusu: nasıl çalışır (R
 
 HTML anlatım: [index.html](index.html) (yerelde tarayıcıda açılır)
 
+Ek not: [Three.js ile video üretimi](threejs-ile-video.md) (1 Aralık 2026) — aynı sahnenin matplotlib, Remotion, Three.js ve Blender ile yapıldığı X gönderisinden yola çıkarak Three.js sahnesini kare kare videoya çevirme rotaları (Remotion + @remotion/three, başsız tarayıcı + ffmpeg, sistem Edge/WebView2, headless-gl, WebGPU), lisanslar, "model yalnız sahne JSON'u yazar, sabit şablon çizer" kalıbı ve Durum → Öneri.
+
 > Araştırma tarihi: 12 Ekim 2026. Fiyat, lisans, sürüm ve model boyutları sık değişir; kullanmadan önce resmî sayfadan teyit et. Doğrulanmayan bilgiler sayfada **TAHMİN** / **ÇELİŞKİLİ** etiketli. Hukuki danışmanlık değildir. Hiçbir model veya render bu araştırmada denenmedi; yalnız belgeler okundu (aksi yazılmadıkça).
 
 ## Bölümler

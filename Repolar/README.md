@@ -24,27 +24,27 @@ Karşılaşılan açık kaynak depoların ve araçların **kategorili, repo repo
 
 | Kategori | İçerik |
 |---|---|
-| [Video Üretimi](Video-Uretimi/) | Kodla video, yapay zekâ ajanıyla animasyon ve reklam üretimi, video modelleri: Remotion Agent Skills, raea, ReelMimic, Starpop, rea-video, MiniMax H3, VideoTurko, FreeVideo, Higgsfield, cinecode, OpenMotion, H3-Tiny, h3-ncnn-vulkan. |
-| [Klip Üretimi](Klip-Uretimi/) | Uzun videodan / yayından dikey shorts çıkaran araçlar: OpenShorts, SupoClip, Cutawan, Clips Kitty, SPclips, Void Studio. |
+| [Video Üretimi](Video-Uretimi/) | Kodla video, yapay zekâ ajanıyla animasyon ve reklam üretimi, video modelleri: Remotion Agent Skills, raea, ReelMimic, Starpop, rea-video, MiniMax H3, VideoTurko, FreeVideo, Higgsfield, cinecode, OpenMotion, H3-Tiny, h3-ncnn-vulkan, motionmaxxing, ManimGX. |
+| [Klip Üretimi](Klip-Uretimi/) | Uzun videodan / yayından dikey shorts çıkaran araçlar: OpenShorts, SupoClip, Cutawan, Clips Kitty, SPclips, Void Studio, AutoClip. |
 | [Altyazı](Altyazi/) | Altyazı zamanlama ve eşitleme: FFsubsync. |
-| [İndirme Yöneticileri](Indirme-Yoneticileri/) | Dosya, video, torrent ve canlı akış indiricileri: Mister Download Manager, Ghost Downloader 3, N_m3u8DL-RE, Streamlink, OmniGet, Prism. |
+| [İndirme Yöneticileri](Indirme-Yoneticileri/) | Dosya, video, torrent ve canlı akış indiricileri: Mister Download Manager, Ghost Downloader 3, N_m3u8DL-RE, Streamlink, OmniGet, Prism, GeZi (Güvercin İndirici). |
 | [Ses Hizalama](Ses-Hizalama/) | Birden çok kaydı sesinden eşitleme: audalign, syncstart, audio-offset-finder. |
-| [Arayüz ve Tasarım Sistemleri](Arayuz-Tasarim-Sistemleri/) | Hazır arayüz bileşen kütüphaneleri ve tek işe odaklı bileşenler: Astryx, Jantt. |
-| [Güvenlik](Guvenlik/) | Sızma testi, güvenlik otomasyonu, çalışan sistemi yamalama ve tersine mühendisliğe karşı sertleştirme: Pentest Agent Suite, BLA, shirudo, yesitsme, Dorks Eye, reverse-SynthID. |
+| [Arayüz ve Tasarım Sistemleri](Arayuz-Tasarim-Sistemleri/) | Hazır arayüz bileşen kütüphaneleri ve tek işe odaklı bileşenler: Astryx, Jantt, material-expressive-skill. |
+| [Güvenlik](Guvenlik/) | Sızma testi, güvenlik otomasyonu, çalışan sistemi yamalama ve tersine mühendisliğe karşı sertleştirme: Pentest Agent Suite, BLA, shirudo, yesitsme, Dorks Eye, reverse-SynthID, CloakBrowser, Yapay zekâ jailbreak koleksiyonu (togg53192-cmd/jailbreaks). |
 | [Not ve Bilgi Yönetimi](Not-ve-Bilgi-Yonetimi/) | Not uygulamaları ve notları bağlantılı bilgi tabanına çeviren araçlar: claude-obsidian, Quiet.md, wallabag. |
 | [3B Grafik](3B-Grafik/) | 3B motorlar, sahne üretimi ve videodan 3B yeniden kurma: Crucible, Estella, ABot-Recon. |
 | [Harita Verisi](Harita-Verisi/) | Harita ve tarihî sınır veri setleri: Cliopatria, historical-basemaps. |
-| [Yerel Model Çalıştırma](Yerel-Model-Calistirma/) | Dil, görsel ve video modellerini kendi bilgisayarında çalıştıran motorlar: stable-diffusion.cpp, freeimage-local, FreeToken, Edge0, colibri, Hob, openset-llm, Hy-MT2, kimi-k3-in-c, USB-Uncensored-LLM. |
+| [Yerel Model Çalıştırma](Yerel-Model-Calistirma/) | Dil, görsel ve video modellerini kendi bilgisayarında çalıştıran motorlar: stable-diffusion.cpp, freeimage-local, FreeToken, Edge0, colibri, Hob, openset-llm, Hy-MT2, kimi-k3-in-c, USB-Uncensored-LLM, Opera (MaestroAI). |
 | [Yeşil Ekran ve Maskeleme](Yesil-Ekran-ve-Maskeleme/) | Chroma key, bölütleme ve matting: SAM 2, BiRefNet, rembg, RobustVideoMatting, MatAnyone, ffmpeg süzgeçleri, Murdoink, CapCut. |
-| [Sosyal Medya Paylaşımı](Paylasim/) | Çok platforma zamanlı paylaşım: Postiz. |
-| [Ajan Araçları](Ajan-Araclari/) | Kodlama ajanlarına yeni yetenek kazandıran araçlar: phone-harness, klad, unslop-anything, PI-Desktop, Pi Bot, go-bot, Pi Agent Computer Use, Coucou, API Anything, Hyperresearch, improve, Human Review, Claude SEO, mobile-agent-testers, Opik, yade-mcp. |
+| [Sosyal Medya Paylaşımı](Paylasim/) | Çok platforma zamanlı paylaşım: Postiz, AutoSocial Studio. |
+| [Ajan Araçları](Ajan-Araclari/) | Kodlama ajanlarına yeni yetenek kazandıran araçlar: phone-harness, klad, unslop-anything, PI-Desktop, Pi Bot, go-bot, Pi Agent Computer Use, Coucou, API Anything, Hyperresearch, improve, Human Review, Claude SEO, mobile-agent-testers, Opik, yade-mcp, last30days, Switch, Nod, AgentTrail, It. |
 | [Bulut Altyapı](Bulut-Altyapi/) | Saatlik GPU kiralama, kalıcı disk ve kendi sunucunda S3 uyumlu nesne deposu: RunPod, Garage, Kiri. |
-| [Ağ Araçları](Ag-Araclari/) | P2P dosya aktarımı, DPI engeli atlatma ve uzak masaüstü: AlterSend, zapret, CrossDesk. |
+| [Ağ Araçları](Ag-Araclari/) | P2P dosya aktarımı, DPI engeli atlatma ve uzak masaüstü: AlterSend, zapret, CrossDesk, Wiretap, FlClash, Perfect-Rules. |
 | [Finans](Finans/) | Piyasa takip panelleri: OpenTerminal. |
 | [Sağlık ve Spor](Saglik-ve-Spor/) | Antrenman takibi: openGym. |
-| [Masaüstü Araçları](Masaustu-Araclari/) | Küçük masaüstü yardımcıları (telefon depolama analizi, ekran kaydı, masaüstü süsü): SocketSweep, Motion Capture, KuroCat, Pake. |
+| [Masaüstü Araçları](Masaustu-Araclari/) | Küçük masaüstü yardımcıları (telefon depolama analizi, ekran kaydı, masaüstü süsü): SocketSweep, Motion Capture, KuroCat, Pake, Clipy, rustyfiles. |
 | [Uygulama Çatıları](Uygulama-Catilari/) | Tek koddan çok platforma uygulama çatıları: Exact. |
-| [Video Düzenleme](Video-Duzenleme/) | Zaman çizelgeli editörler, sabitleme, sahne tespiti ve sıkıştırma: FreeCut, Gyroflow, Editroom, Concat, PySceneDetect, CompressO. |
+| [Video Düzenleme](Video-Duzenleme/) | Zaman çizelgeli editörler, sabitleme, sahne tespiti ve sıkıştırma: FreeCut, Gyroflow, Editroom, Concat, PySceneDetect, CompressO, Drift. |
 | [Mesajlaşma](Mesajlasma/) | Kendi sunucunda WhatsApp ve SMS ağ geçitleri (resmî olmayanlar hesap kapatma riski taşır): OpenWA, WA-AKG, httpSMS. |
 | [Oyun Geliştirme](Oyun-Gelistirme/) | Ajanla oyun üretme şablonları ve tarayıcı oyunu koleksiyonları: OpenGame, goofyfish. |
 
@@ -156,6 +156,26 @@ Karşılaşılan açık kaynak depoların ve araçların **kategorili, repo repo
 | [reverse-SynthID](Guvenlik/reverse-synthid.md) | Güvenlik | Özel araştırma lisansı (ticari olmayan) | Ücretsiz (ticari kullanım ayrı lisans) | 29.11.2026 |
 | [h3-ncnn-vulkan](Video-Uretimi/h3-ncnn-vulkan.md) | Video Üretimi | Kod Apache-2.0; ağırlıklar bölge kısıtlı | Ücretsiz | 30.11.2026 |
 | [USB-Uncensored-LLM](Yerel-Model-Calistirma/usb-uncensored-llm.md) | Yerel Model Çalıştırma | Lisans dosyası yok (modeller kendi lisansında) | Ücretsiz | 30.11.2026 |
+| [Drift](Video-Duzenleme/drift.md) | Video Düzenleme | GPL-3.0 | Ücretsiz | 01.12.2026 |
+| [motionmaxxing](Video-Uretimi/motionmaxxing.md) | Video Üretimi | Apache-2.0 (GSAP özel lisanslı) | Ücretsiz; ElevenLabs isteğe bağlı | 01.12.2026 |
+| [ManimGX](Video-Uretimi/manimgx.md) | Video Üretimi | MIT (x264'lü wheel GPL-3.0+) | README'de fiyat yok; çelişkili bilgi | 01.12.2026 |
+| [AutoClip](Klip-Uretimi/autoclip.md) | Klip Üretimi | MIT | Ücretsiz; bulut model API'si kendi hesabından | 01.12.2026 |
+| [last30days](Ajan-Araclari/last30days.md) | Ajan Araçları | MIT | Ücretsiz; bazı kaynaklar ücretli API anahtarı | 01.12.2026 |
+| [Switch](Ajan-Araclari/switch.md) | Ajan Araçları | Apache-2.0 + Commons Clause (OSI değil) | Kendi sunucunda ücretsiz; satış yasak | 01.12.2026 |
+| [Nod](Ajan-Araclari/nod.md) | Ajan Araçları | Apache-2.0 | Ücretsiz; ChatGPT Plus/Pro ya da API anahtarı | 01.12.2026 |
+| [AgentTrail](Ajan-Araclari/agenttrail.md) | Ajan Araçları | MIT | Ücretsiz | 01.12.2026 |
+| [It](Ajan-Araclari/it-ajan-ekranlari.md) | Ajan Araçları | Source-available (OSI değil) | Ücretsiz | 01.12.2026 |
+| [material-expressive-skill](Arayuz-Tasarim-Sistemleri/material-expressive-skill.md) | Arayüz ve Tasarım Sistemleri | MIT | Ücretsiz (model kullanımı kendi hesabından) | 01.12.2026 |
+| [Clipy](Masaustu-Araclari/clipy.md) | Masaüstü Araçları | Apache-2.0 (AREC tanımı CC0) | Yerel araçlar ücretsiz; barındırılan sürüm de | 01.12.2026 |
+| [rustyfiles](Masaustu-Araclari/rustyfiles.md) | Masaüstü Araçları | MIT | Ücretsiz | 01.12.2026 |
+| [Wiretap](Ag-Araclari/wiretap.md) | Ağ Araçları | AGPL-3.0 | Ücretsiz | 01.12.2026 |
+| [FlClash](Ag-Araclari/flclash.md) | Ağ Araçları | GPL-3.0 | Ücretsiz (proxy aboneliği ayrı) | 01.12.2026 |
+| [Perfect-Rules](Ag-Araclari/perfect-rules.md) | Ağ Araçları | Yok (belirtilmemiş) | Ücretsiz (README'de ücretli proxy reklamı) | 01.12.2026 |
+| [CloakBrowser](Guvenlik/cloakbrowser.md) | Güvenlik | Sarmalayıcı MIT; Chromium ikilisi kısıtlı | Ücretsiz anahtar tek oturum; fazlası ücretli | 01.12.2026 |
+| [Yapay zekâ jailbreak koleksiyonu (togg53192-cmd/jailbreaks)](Guvenlik/jailbreak-koleksiyonu.md) | Güvenlik | Yok (tanımlanmamış) | Ücretsiz | 01.12.2026 |
+| [GeZi (Güvercin İndirici)](Indirme-Yoneticileri/gezi-downloader.md) | İndirme Yöneticileri | AGPL-3.0 | Ücretsiz | 01.12.2026 |
+| [Opera (MaestroAI)](Yerel-Model-Calistirma/opera-maestroai.md) | Yerel Model Çalıştırma | AGPL-3.0 | Ücretsiz | 01.12.2026 |
+| [AutoSocial Studio](Paylasim/autosocial-studio.md) | Paylaşım | MIT | Ücretsiz | 01.12.2026 |
 
 ## İlgili bölümler
 
