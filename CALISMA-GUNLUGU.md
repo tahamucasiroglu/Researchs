@@ -6,6 +6,7 @@ Ne zaman ne çalıştığımın kısa kaydı. Tarihler, çalışmanın yapıldı
 
 ## Aralık 2026
 
+- **01–02.12.2026** — avenoxai depoları: avenoxbeyin (kodlama ajanları için Markdown tabanlı kalıcı hafıza; kod okunarak ayrıntılı inceleme, risk tablosu ve "kurmak yerine fikirlerini al" önerisi), sessizkes ve avenox-video-kurgu-notlari kayıtları; hesabın diğer depoları özetlendi → [Repolar](Repolar/)
 - **01.12.2026** — Sosyal medya araştırması (21 Instagram + 2 X gönderisi): 20 yeni katalog kaydı (ajan araçları, ağ araçları, video üretimi/düzenleme, klip, paylaşım, güvenlik…); FreeVideo ve Postiz kayıtlarına yeniden karşılaşma notu; Three.js ile video üretimi notu → [Repolar](Repolar/), [Yapay-Zeka/kodla-video](Programlama/Yapay-Zeka/kodla-video/threejs-ile-video.md)
 ## Kasım 2026
 

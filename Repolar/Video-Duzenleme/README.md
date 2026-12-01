@@ -13,6 +13,8 @@
 | [PySceneDetect](pyscenedetect.md) | Videodaki kesimleri bulup sahne listesini çıkaran, videoyu sahnelere bölen ve her sahneden kare kaydeden komut satırı aracı ve Python kütüphanesi. | BSD-3-Clause | Ücretsiz | 29.11.2026 |
 | [CompressO](compresso.md) | Video, görsel ve ses dosyalarını kalite düzeyine ya da hedef boyuta göre çevrimdışı sıkıştıran, CLI ve MCP sunucusu da olan masaüstü uygulaması. | AGPL-3.0 | Ücretsiz | 29.11.2026 |
 | [Drift](drift.md) | Qt 6 ve FFmpeg tabanlı, cihazda altyazı ve nesne ayırma sunan, MCP ile pencere olmadan sürülebilen açık kaynak masaüstü video editörü. | GPL-3.0 | Ücretsiz | 01.12.2026 |
+| [sessizkes](sessizkes.md) | Konuşma videolarındaki sessiz aralıkları ffmpeg silencedetect ile bulup dalga formunda gösteren ve keserek dışa aktaran macOS uygulaması. | MIT | Ücretsiz | 02.12.2026 |
+| [avenox-video-kurgu-notlari](avenox-video-kurgu-notlari.md) | Claude Code ve Codex ile video kurgu için rol dağılımı, kalite kapıları, pano haritası ve marka kilidi tarif eden kod içermeyen bir SKILL.md paketi. | MIT | Ücretsiz; tarif ettiği bazı araçlar ücretli | 02.12.2026 |
 
 ## İlgili konular
 

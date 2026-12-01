@@ -37,14 +37,14 @@ Karşılaşılan açık kaynak depoların ve araçların **kategorili, repo repo
 | [Yerel Model Çalıştırma](Yerel-Model-Calistirma/) | Dil, görsel ve video modellerini kendi bilgisayarında çalıştıran motorlar: stable-diffusion.cpp, freeimage-local, FreeToken, Edge0, colibri, Hob, openset-llm, Hy-MT2, kimi-k3-in-c, USB-Uncensored-LLM, Opera (MaestroAI). |
 | [Yeşil Ekran ve Maskeleme](Yesil-Ekran-ve-Maskeleme/) | Chroma key, bölütleme ve matting: SAM 2, BiRefNet, rembg, RobustVideoMatting, MatAnyone, ffmpeg süzgeçleri, Murdoink, CapCut. |
 | [Sosyal Medya Paylaşımı](Paylasim/) | Çok platforma zamanlı paylaşım: Postiz, AutoSocial Studio. |
-| [Ajan Araçları](Ajan-Araclari/) | Kodlama ajanlarına yeni yetenek kazandıran araçlar: phone-harness, klad, unslop-anything, PI-Desktop, Pi Bot, go-bot, Pi Agent Computer Use, Coucou, API Anything, Hyperresearch, improve, Human Review, Claude SEO, mobile-agent-testers, Opik, yade-mcp, last30days, Switch, Nod, AgentTrail, It. |
+| [Ajan Araçları](Ajan-Araclari/) | Kodlama ajanlarına yeni yetenek kazandıran araçlar: phone-harness, klad, unslop-anything, PI-Desktop, Pi Bot, go-bot, Pi Agent Computer Use, Coucou, API Anything, Hyperresearch, improve, Human Review, Claude SEO, mobile-agent-testers, Opik, yade-mcp, last30days, Switch, Nod, AgentTrail, It, AvenoxBeyin. |
 | [Bulut Altyapı](Bulut-Altyapi/) | Saatlik GPU kiralama, kalıcı disk ve kendi sunucunda S3 uyumlu nesne deposu: RunPod, Garage, Kiri. |
 | [Ağ Araçları](Ag-Araclari/) | P2P dosya aktarımı, DPI engeli atlatma ve uzak masaüstü: AlterSend, zapret, CrossDesk, Wiretap, FlClash, Perfect-Rules. |
 | [Finans](Finans/) | Piyasa takip panelleri: OpenTerminal. |
 | [Sağlık ve Spor](Saglik-ve-Spor/) | Antrenman takibi: openGym. |
 | [Masaüstü Araçları](Masaustu-Araclari/) | Küçük masaüstü yardımcıları (telefon depolama analizi, ekran kaydı, masaüstü süsü): SocketSweep, Motion Capture, KuroCat, Pake, Clipy, rustyfiles. |
 | [Uygulama Çatıları](Uygulama-Catilari/) | Tek koddan çok platforma uygulama çatıları: Exact. |
-| [Video Düzenleme](Video-Duzenleme/) | Zaman çizelgeli editörler, sabitleme, sahne tespiti ve sıkıştırma: FreeCut, Gyroflow, Editroom, Concat, PySceneDetect, CompressO, Drift. |
+| [Video Düzenleme](Video-Duzenleme/) | Zaman çizelgeli editörler, sabitleme, sahne tespiti ve sıkıştırma: FreeCut, Gyroflow, Editroom, Concat, PySceneDetect, CompressO, Drift, sessizkes, avenox-video-kurgu-notlari. |
 | [Mesajlaşma](Mesajlasma/) | Kendi sunucunda WhatsApp ve SMS ağ geçitleri (resmî olmayanlar hesap kapatma riski taşır): OpenWA, WA-AKG, httpSMS. |
 | [Oyun Geliştirme](Oyun-Gelistirme/) | Ajanla oyun üretme şablonları ve tarayıcı oyunu koleksiyonları: OpenGame, goofyfish. |
 
@@ -176,6 +176,9 @@ Karşılaşılan açık kaynak depoların ve araçların **kategorili, repo repo
 | [GeZi (Güvercin İndirici)](Indirme-Yoneticileri/gezi-downloader.md) | İndirme Yöneticileri | AGPL-3.0 | Ücretsiz | 01.12.2026 |
 | [Opera (MaestroAI)](Yerel-Model-Calistirma/opera-maestroai.md) | Yerel Model Çalıştırma | AGPL-3.0 | Ücretsiz | 01.12.2026 |
 | [AutoSocial Studio](Paylasim/autosocial-studio.md) | Paylaşım | MIT | Ücretsiz | 01.12.2026 |
+| [sessizkes](Video-Duzenleme/sessizkes.md) | Video Düzenleme | MIT | Ücretsiz | 02.12.2026 |
+| [avenox-video-kurgu-notlari](Video-Duzenleme/avenox-video-kurgu-notlari.md) | Video Düzenleme | MIT | Ücretsiz; tarif ettiği bazı araçlar ücretli | 02.12.2026 |
+| [AvenoxBeyin](Ajan-Araclari/avenoxbeyin.md) | Ajan Araçları | MIT | Ücretsiz; bağlam token maliyeti artırır | 02.12.2026 |
 
 ## İlgili bölümler
 

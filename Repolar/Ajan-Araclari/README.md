@@ -27,6 +27,7 @@ Yapay zekâ kodlama ajanlarına (Claude Code, Codex vb.) yeni bir yetenek kazand
 | [Nod](nod.md) | n8n ekibinin, gerçek sitelerde kişisel işleri yapan ve beklenmeyen her eylemden önce onay isteyen, kendi bilgisayarında çalışan kişisel ajanı. | Apache-2.0 | Ücretsiz; ChatGPT Plus/Pro ya da API anahtarı | 01.12.2026 |
 | [AgentTrail](agenttrail.md) | Claude Code ve Codex oturumlarının planını, araç çağrılarını ve dokunduğu dosyaları proje haritası üzerinde canlı gösteren yerel, salt okunur gözlem panosu. | MIT | Ücretsiz | 01.12.2026 |
 | [It](it-ajan-ekranlari.md) | Ajanın kullanıcının dizüstü, telefon ya da TV ekranına beyaz tahta, plan ya da inceleme panosu gibi canlı sayfa koyup her dokunuşu konuşmaya geri taşıdığı yerel araç. | Source-available (OSI değil) | Ücretsiz | 01.12.2026 |
+| [AvenoxBeyin](avenoxbeyin.md) | Obsidian uyumlu bir Markdown klasörünü hook'larla Claude Code, Codex ve benzeri kodlama ajanlarının oturumlar arası kalıcı hafızası yapar. | MIT | Ücretsiz; bağlam token maliyeti artırır | 02.12.2026 |
 
 ## İlgili konular
 

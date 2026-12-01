@@ -77,14 +77,14 @@ Karşılaşılan açık kaynak depoların ve araçların kategorili, repo repo k
 | [Yerel Model Çalıştırma](Repolar/Yerel-Model-Calistirma/) | Modelleri kendi bilgisayarında çalıştıran motorlar: stable-diffusion.cpp, freeimage-local, FreeToken, Edge0, colibri, Hob, openset-llm, Hy-MT2, kimi-k3-in-c, USB-Uncensored-LLM, Opera (MaestroAI). |
 | [Yeşil Ekran ve Maskeleme](Repolar/Yesil-Ekran-ve-Maskeleme/) | Chroma key, bölütleme ve matting: SAM 2, BiRefNet, rembg, RVM, MatAnyone, ffmpeg süzgeçleri, Murdoink, CapCut. |
 | [Sosyal Medya Paylaşımı](Repolar/Paylasim/) | Çok platforma zamanlı paylaşım: Postiz, AutoSocial Studio. |
-| [Ajan Araçları](Repolar/Ajan-Araclari/) | Kodlama ajanlarına yeni yetenek kazandıran araçlar: phone-harness, klad, unslop-anything, PI-Desktop, Pi Bot, go-bot, Pi Agent Computer Use, Coucou, API Anything, Hyperresearch, improve, Human Review, Claude SEO, mobile-agent-testers, Opik, yade-mcp, last30days, Switch, Nod, AgentTrail, It. |
+| [Ajan Araçları](Repolar/Ajan-Araclari/) | Kodlama ajanlarına yeni yetenek kazandıran araçlar: phone-harness, klad, unslop-anything, PI-Desktop, Pi Bot, go-bot, Pi Agent Computer Use, Coucou, API Anything, Hyperresearch, improve, Human Review, Claude SEO, mobile-agent-testers, Opik, yade-mcp, last30days, Switch, Nod, AgentTrail, It, AvenoxBeyin. |
 | [Bulut Altyapı](Repolar/Bulut-Altyapi/) | Saatlik GPU kiralama ve kendi sunucunda S3 uyumlu nesne deposu: RunPod, Garage, Kiri. |
 | [Ağ Araçları](Repolar/Ag-Araclari/) | P2P dosya aktarımı, DPI engeli atlatma ve uzak masaüstü: AlterSend, zapret, CrossDesk, Wiretap, FlClash, Perfect-Rules. |
 | [Finans](Repolar/Finans/) | Piyasa takip panelleri: OpenTerminal. |
 | [Sağlık ve Spor](Repolar/Saglik-ve-Spor/) | Antrenman takibi: openGym. |
 | [Masaüstü Araçları](Repolar/Masaustu-Araclari/) | Küçük masaüstü yardımcıları (telefon depolama analizi, ekran kaydı, masaüstü süsü): SocketSweep, Motion Capture, KuroCat, Pake, Clipy, rustyfiles. |
 | [Uygulama Çatıları](Repolar/Uygulama-Catilari/) | Tek koddan çok platforma uygulama çatıları: Exact. |
-| [Video Düzenleme](Repolar/Video-Duzenleme/) | Zaman çizelgeli editörler, sabitleme, sahne tespiti ve sıkıştırma: FreeCut, Gyroflow, Editroom, Concat, PySceneDetect, CompressO, Drift. |
+| [Video Düzenleme](Repolar/Video-Duzenleme/) | Zaman çizelgeli editörler, sabitleme, sahne tespiti ve sıkıştırma: FreeCut, Gyroflow, Editroom, Concat, PySceneDetect, CompressO, Drift, sessizkes, avenox-video-kurgu-notlari. |
 | [Mesajlaşma](Repolar/Mesajlasma/) | Kendi sunucunda WhatsApp ve SMS ağ geçitleri (resmî olmayanlar hesap kapatma riski taşır): OpenWA, WA-AKG, httpSMS. |
 | [Oyun Geliştirme](Repolar/Oyun-Gelistirme/) | Ajanla oyun üretme şablonları ve tarayıcı oyunu koleksiyonları: OpenGame, goofyfish. |
 
