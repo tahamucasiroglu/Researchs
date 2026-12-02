@@ -65,7 +65,7 @@ npm run dev
 
 - **WhatsApp Business Platform (Cloud API)** — resmî ve koşullara uygun tek yol; işletme doğrulaması ve mesaj başı ücret ister. Depoda: [API → WhatsApp](../../API/Mesajlasma/WhatsApp.md), [Rehberler → Mesajlaşma Altyapıları](../../Rehberler/Mesajlasma-Altyapilari/) (02 · WhatsApp Business API sayfası; İYS ve 6563 için 04 · SMS Hizmetleri sayfası).
 - [OpenWA](openwa.md) — iki motorlu (whatsapp-web.js / Baileys), riskleri README'sinde ayrıntılı anlatan daha büyük proje (MIT).
-- WAHA, Evolution API — benzer resmî olmayan ağ geçitleri (lisans bu kayıtta doğrulanmadı).
+- [Evolution API](evolution-api.md) — benzer ağ geçidi; Apache-2.0 + ek koşullar. WAHA — benzer resmî olmayan ağ geçidi (lisans bu kayıtta doğrulanmadı).
 
 ## Projelerle ilgisi
 

@@ -15,6 +15,8 @@
 | [Drift](drift.md) | Qt 6 ve FFmpeg tabanlı, cihazda altyazı ve nesne ayırma sunan, MCP ile pencere olmadan sürülebilen açık kaynak masaüstü video editörü. | GPL-3.0 | Ücretsiz | 01.12.2026 |
 | [sessizkes](sessizkes.md) | Konuşma videolarındaki sessiz aralıkları ffmpeg silencedetect ile bulup dalga formunda gösteren ve keserek dışa aktaran macOS uygulaması. | MIT | Ücretsiz | 02.12.2026 |
 | [avenox-video-kurgu-notlari](avenox-video-kurgu-notlari.md) | Claude Code ve Codex ile video kurgu için rol dağılımı, kalite kapıları, pano haritası ve marka kilidi tarif eden kod içermeyen bir SKILL.md paketi. | MIT | Ücretsiz; tarif ettiği bazı araçlar ücretli | 02.12.2026 |
+| [Video2X](video2x.md) | Videoyu Real-ESRGAN, Real-CUGAN ve Anime4K ile büyüten, RIFE ile ara kare üreten, Vulkan destekli her GPU'da çalışan Windows ve Linux uygulaması. | AGPL-3.0 (motorlar MIT, FFmpeg LGPL) | Ücretsiz | 02.12.2026 |
+| [NTSCRT](ntscrt.md) | Video ve görselleri simüle edilmiş kamera, NTSC sinyali, VHS kaset, TV ve CRT ekrandan geçirip anahtar kareli retro efekt veren, MCP ile yapay zekâdan yönetilebilen Mac ve Windows uygulaması. | MIT (gömülü shader'lar kısmen GPL) | Ücretsiz | 02.12.2026 |
 
 ## İlgili konular
 

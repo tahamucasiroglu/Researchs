@@ -28,6 +28,8 @@ Yapay zekâ kodlama ajanlarına (Claude Code, Codex vb.) yeni bir yetenek kazand
 | [AgentTrail](agenttrail.md) | Claude Code ve Codex oturumlarının planını, araç çağrılarını ve dokunduğu dosyaları proje haritası üzerinde canlı gösteren yerel, salt okunur gözlem panosu. | MIT | Ücretsiz | 01.12.2026 |
 | [It](it-ajan-ekranlari.md) | Ajanın kullanıcının dizüstü, telefon ya da TV ekranına beyaz tahta, plan ya da inceleme panosu gibi canlı sayfa koyup her dokunuşu konuşmaya geri taşıdığı yerel araç. | Source-available (OSI değil) | Ücretsiz | 01.12.2026 |
 | [AvenoxBeyin](avenoxbeyin.md) | Obsidian uyumlu bir Markdown klasörünü hook'larla Claude Code, Codex ve benzeri kodlama ajanlarının oturumlar arası kalıcı hafızası yapar. | MIT | Ücretsiz; bağlam token maliyeti artırır | 02.12.2026 |
+| [PPT Master](ppt-master.md) | Kodlama ajanının içinden PDF, Word ya da metinden yerel şekil, grafik ve tablolarla düzenlenebilir PowerPoint sunumu ve konuşmacı notlarından sesli anlatım üreten iş akışıdır. | MIT (isteğe bağlı PyMuPDF: AGPL-3.0) | Ücretsiz (model API'si kendi hesabından) | 02.12.2026 |
+| [SkillOpt](skillopt.md) | Ajan beceri dosyasını model ağırlıklarına dokunmadan, doğrulama kapısından geçen ekle/sil/değiştir düzenlemeleriyle eğitip tek bir best_skill.md üreten Microsoft Research optimizer'ıdır. | MIT | Ücretsiz (model çağrıları kendi hesabından) | 02.12.2026 |
 
 ## İlgili konular
 

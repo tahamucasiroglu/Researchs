@@ -21,6 +21,11 @@ Videoyu kodla, yapay zekâ ajanıyla ya da yapay zekâ video modelleriyle ürete
 | [h3-ncnn-vulkan](h3-ncnn-vulkan.md) | MiniMax H3'ü Python'suz, Vulkan'lı tek dosyayla BF16 çalıştırır; ağırlık akıtmayla düşük VRAM planı (6 GB iddiası kanıtlanmadı), 128–206 GB disk. | Kod Apache-2.0; ağırlıklar bölge kısıtlı | Ücretsiz | 30.11.2026 |
 | [motionmaxxing](motionmaxxing.md) | Ajana HTML, GSAP ve Three.js ile hareketli grafik filmi yazdırıp Chrome ve ffmpeg ile deterministik render eden ve betiklerle denetleyen beceri. | Apache-2.0 (GSAP özel lisanslı) | Ücretsiz; ElevenLabs isteğe bağlı | 01.12.2026 |
 | [ManimGX](manimgx.md) | Manim CE uyumlu Python API'sini Rust ve wgpu çekirdeğiyle çalıştırarak ajanın yazdığı 2B/3B sahneyi hızla MP4'e çeviren motor. | MIT (x264'lü wheel GPL-3.0+) | README'de fiyat yok; çelişkili bilgi | 01.12.2026 |
+| [OpenMontage](openmontage.md) | Kodlama ajanını araştırmadan senaryo, varlık, kurgu ve render'a uzanan, referans videodan maliyet tahminli konsept çıkaran video yapım hattına çevirir. | AGPL-3.0 | Ücretsiz (modeller kendi hesabından) | 02.12.2026 |
+| [LumReels](lumreels.md) | Metni 100'ü aşkın stilden birinde, Claude'un kodladığı HTML/SVG/WebGL sahneyle müzikli ve seslendirmeli 1080x1920 dikey videoya çevirir. | MIT | Ücretsiz (Claude kullanımı kendi hesabından) | 02.12.2026 |
+| [Hypit](hypit.md) | Viral bir videoyu ajanla kelimelere bağlı düzenlenebilir bir iş akışı olarak klonlayıp sunucu, metin, ürün ya da dil değiştirilmiş çok sayıda varyant üretir. | Değiştirilmiş Apache-2.0 (SaaS kısıtlı) | Ücretsiz (modeller kendi hesabından) | 02.12.2026 |
+| [HyperFrames](hyperframes.md) | HTML, CSS ve geri sarılabilir animasyonlarla tanımlanan videoyu başsız Chrome ve FFmpeg ile deterministik MP4'e render eden, ajan becerili HeyGen motoru. | Apache-2.0 | Ücretsiz (Studio Pro 25 $/ay isteğe bağlı) | 02.12.2026 |
+| [Lemo-Opuscar](lemo.md) | Claude Code'a 99 hazır film stili verip hikâyeden video modeli kullanmadan Canvas/WebGL ile kodla çizilmiş, bestelenmiş ve seslendirilmiş film yaptırır. | Kod MIT; stil belgeleri CC BY-NC 4.0 | Ücretsiz (ajan kullanımı kendi hesabından) | 02.12.2026 |
 
 ## İlgili konular
 

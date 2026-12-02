@@ -7,6 +7,7 @@ Altyazı üretme, çevirme ve zamanlama araçları. Altyazı bir videonun sesind
 | Kayıt | Ne yapar | Lisans | Ücret | Son doğrulama |
 |---|---|---|---|---|
 | [FFsubsync](ffsubsync.md) | Kaymış SRT altyazıyı sesteki konuşmaya ya da başka bir altyazıya göre otomatik eşitler; dil bilmez, tarayıcıda da çalışır. | MIT | Ücretsiz | 24.11.2026 |
+| [GLM-ASR](glm-asr.md) | Kısık sesli ve gürültülü Çince kayıtlarda güçlü, 17 dili destekleyen ama Türkçeyi desteklemeyen 1,5 milyar parametreli açık konuşma tanıma modeli. | Kod Apache-2.0 · ağırlık MIT | Ücretsiz | 02.12.2026 |
 
 ## İlgili konular
 

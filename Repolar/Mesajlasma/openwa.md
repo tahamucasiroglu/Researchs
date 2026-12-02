@@ -63,7 +63,7 @@ docker compose -f docker-compose.dev.yml up -d
 
 - **WhatsApp Business Platform (Cloud API)** — resmî ve koşullara uygun tek yol; işletme doğrulaması ve mesaj başı ücret ister. Depoda: [API → WhatsApp](../../API/Mesajlasma/WhatsApp.md), [Rehberler → Mesajlaşma Altyapıları](../../Rehberler/Mesajlasma-Altyapilari/) (02 · WhatsApp Business API sayfası).
 - [WA-AKG](wa-akg.md) — aynı fikrin yalnız Baileys'e dayanan, Next.js tabanlı daha küçük örneği (MIT).
-- WAHA, Evolution API — benzer resmî olmayan ağ geçitleri (lisans bu kayıtta doğrulanmadı); aynı riskleri taşırlar.
+- [Evolution API](evolution-api.md) — benzer ağ geçidi; Apache-2.0 + ek koşullar (logo/telif koruma, kullanım bildirimi); resmî Cloud API desteği de var. WAHA — benzer resmî olmayan ağ geçidi (lisans bu kayıtta doğrulanmadı). Resmî olmayan kipte aynı riskleri taşırlar.
 - Doğrudan `whatsapp-web.js` ya da Baileys — ağ geçidi katmanı olmadan kütüphane olarak (lisans bu kayıtta doğrulanmadı).
 
 ## Projelerle ilgisi

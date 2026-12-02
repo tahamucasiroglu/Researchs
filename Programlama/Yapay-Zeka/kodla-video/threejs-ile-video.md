@@ -113,6 +113,8 @@ Yapay zekâyla üretilmiş sahne görselleri derinlik haritasıyla Three.js'te y
 
 ## İlgili kayıtlar
 
+- [Galata Kulesi (Three.js gösterisi)](../../../Repolar/3B-Grafik/sonnet-next-galata-tower.md): aynı X dizisinde paylaşılan, tek istemle kodla üretildiği söylenen Three.js sahnesi ve tanıtım videosu; sayfa kaynağının incelemesi.
+- [HyperFrames](../../../Repolar/Video-Uretimi/hyperframes.md), [Lemo-Opuscar](../../../Repolar/Video-Uretimi/lemo.md), [LumReels](../../../Repolar/Video-Uretimi/lumreels.md): HTML/WebGL sahnesini başsız tarayıcıda kare kare MP4'e çeviren hazır araçlar (B rotasının örnekleri).
 - [motionmaxxing](../../../Repolar/Video-Uretimi/motionmaxxing.md): HTML + GSAP + Three.js r186 ile Chrome'da deterministik kare kare render; B rotasının hazır bir örneği (GSAP açık kaynak değil).
 - [ManimGX](../../../Repolar/Video-Uretimi/manimgx.md): tarayıcısız, Rust/wgpu ile 3B animasyon; Python 3.13+, wheel'ler GPL (x264).
 - [Drift](../../../Repolar/Video-Duzenleme/drift.md): Lottie ve 3B efekt varlıkları (Drift-Assets, CC0).
